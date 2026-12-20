@@ -1,0 +1,38 @@
+{
+ "version": 1,
+ "packs": [
+  {
+   "id": "impressionnistes",
+   "name": "Impressionnistes",
+   "desc": "Monet, Renoir, Degas, Pissarro, Cézanne, Morisot : jardins, régates, bals et lumière d'été.",
+   "count": 30,
+   "size": 17894179,
+   "free": true,
+   "version": 1,
+   "cover": "impressionnistes/thumbs/01-impression-soleil-levant.jpg",
+   "index": "impressionnistes.json"
+  },
+  {
+   "id": "estampes-japonaises",
+   "name": "Estampes japonaises",
+   "desc": "Hokusai et Hiroshige : la Grande Vague, le Fuji rouge, Edo sous la neige et les cerisiers.",
+   "count": 25,
+   "size": 10655614,
+   "free": true,
+   "version": 1,
+   "cover": "estampes-japonaises/thumbs/01-la-grande-vague-de-kanagawa.jpg",
+   "index": "estampes-japonaises.json"
+  },
+  {
+   "id": "botanique",
+   "name": "Botanique & nature",
+   "desc": "Les roses de Redouté et les planches d'Ernst Haeckel : orchidées, fougères, méduses, colibris.",
+   "count": 23,
+   "size": 9668969,
+   "free": true,
+   "version": 1,
+   "cover": "botanique/thumbs/01-rose-de-provence.jpg",
+   "index": "botanique.json"
+  }
+ ]
+}
