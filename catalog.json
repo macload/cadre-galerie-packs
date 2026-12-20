@@ -42,10 +42,10 @@
    "kind": "walls",
    "name": "Murs",
    "desc": "Des murs de galerie pour l'accueil et le verrouillage : enduits, brique, lambris, moulures, bois, couleurs douces ou sombres.",
-   "count": 12,
-   "size": 3056206,
+   "count": 13,
+   "size": 3322650,
    "free": true,
-   "version": 1,
+   "version": 2,
    "cover": "murs/thumbs/01-mur-blanc-au-soleil.jpg",
    "index": "murs.json"
   },
@@ -60,6 +60,18 @@
    "version": 1,
    "cover": "murs-cartoon/thumbs/03-jaune-pop.jpg",
    "index": "murs-cartoon.json"
+  },
+  {
+   "id": "surfaces",
+   "kind": "walls",
+   "name": "Liège, ardoise & frigo",
+   "desc": "Des surfaces où l'on épingle ses souvenirs : liège clair ou sombre, tableau noir, porte de frigo rétro. Parfait avec les cadres Polaroid.",
+   "count": 4,
+   "size": 2231316,
+   "free": true,
+   "version": 1,
+   "cover": "surfaces/thumbs/01-liege.jpg",
+   "index": "surfaces.json"
   }
  ]
 }
