@@ -91,4 +91,4 @@ Toutes les œuvres sont dans le domaine public (artistes morts depuis plus de 70
 
 ## Murs
 
-Images générées par IA pour Cadre Galerie (pas d'œuvre d'un tiers). Fonds d'écran du pack `murs` (`kind: walls` dans `catalog.json`).
+Images générées par IA pour Cadre Galerie (pas d'œuvre d'un tiers). Fonds d'écran des packs `murs` et `murs-cartoon` (`kind: walls` dans `catalog.json`).

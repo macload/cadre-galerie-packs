@@ -48,6 +48,18 @@
    "version": 1,
    "cover": "murs/thumbs/01-mur-blanc-au-soleil.jpg",
    "index": "murs.json"
+  },
+  {
+   "id": "murs-cartoon",
+   "kind": "walls",
+   "name": "Murs cartoon",
+   "desc": "Des murs dessinés en aplats, avec contours et lumière de fenêtre : à marier avec la matière et le relief « Cartoon » des cadres.",
+   "count": 6,
+   "size": 918422,
+   "free": true,
+   "version": 1,
+   "cover": "murs-cartoon/thumbs/03-jaune-pop.jpg",
+   "index": "murs-cartoon.json"
   }
  ]
 }
