@@ -88,3 +88,7 @@ Toutes les œuvres sont dans le domaine public (artistes morts depuis plus de 70
 - Mousses — Ernst Haeckel, 1904 · Public domain · https://commons.wikimedia.org/wiki/File:Haeckel_Muscinae.jpg
 - Méduses — Ernst Haeckel, 1904 · Public domain · https://commons.wikimedia.org/wiki/File:Haeckel_Discomedusae_8.jpg
 - Colibris — Ernst Haeckel, 1904 · Public domain · https://commons.wikimedia.org/wiki/File:Haeckel_Trochilidae.jpg
+
+## Murs
+
+Images générées par IA pour Cadre Galerie (pas d'œuvre d'un tiers). Fonds d'écran du pack `murs` (`kind: walls` dans `catalog.json`).

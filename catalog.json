@@ -10,7 +10,8 @@
    "free": true,
    "version": 1,
    "cover": "impressionnistes/thumbs/01-impression-soleil-levant.jpg",
-   "index": "impressionnistes.json"
+   "index": "impressionnistes.json",
+   "kind": "art"
   },
   {
    "id": "estampes-japonaises",
@@ -21,7 +22,8 @@
    "free": true,
    "version": 1,
    "cover": "estampes-japonaises/thumbs/01-la-grande-vague-de-kanagawa.jpg",
-   "index": "estampes-japonaises.json"
+   "index": "estampes-japonaises.json",
+   "kind": "art"
   },
   {
    "id": "botanique",
@@ -32,7 +34,20 @@
    "free": true,
    "version": 1,
    "cover": "botanique/thumbs/01-rose-de-provence.jpg",
-   "index": "botanique.json"
+   "index": "botanique.json",
+   "kind": "art"
+  },
+  {
+   "id": "murs",
+   "kind": "walls",
+   "name": "Murs",
+   "desc": "Des murs de galerie pour l'accueil et le verrouillage : enduits, brique, lambris, moulures, bois, couleurs douces ou sombres.",
+   "count": 12,
+   "size": 3056206,
+   "free": true,
+   "version": 1,
+   "cover": "murs/thumbs/01-mur-blanc-au-soleil.jpg",
+   "index": "murs.json"
   }
  ]
 }
