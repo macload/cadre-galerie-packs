@@ -177,3 +177,214 @@ Tous les packs générés par IA ont `"ai": true` dans `catalog.json` : l'appli 
 - Le Père Tanguy — Vincent van Gogh, 1887 · Public domain · https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Portrait_of_Pere_Tanguy_1887-8.JPG
 - La Mousmé — Vincent van Gogh, 1888 · Public domain · https://commons.wikimedia.org/wiki/File:Vangogh_mousme.jpg
 - Le Facteur Roulin — Vincent van Gogh, 1888 · Public domain · https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Portret_van_de_postbode_Joseph_Roulin.jpg
+
+## Klimt & Mucha
+
+- Le Baiser — Gustav Klimt, 1907 · Public domain · https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg
+- Portrait d'Adele Bloch-Bauer I — Gustav Klimt, 1907 · Public domain · https://commons.wikimedia.org/wiki/File:Gustav_Klimt%2C_1907%2C_Adele_Bloch-Bauer_I%2C_Neue_Galerie_New_York.jpg
+- L'Arbre de Vie, Frise Stoclet — Gustav Klimt, 1909 · Public domain · https://commons.wikimedia.org/wiki/File:Klimt_-_Nine_Cartoons_for_the_Stoclet_Frieze-_Part_4%2C_Part_of_the_tree_of_life_%281910-11%29.jpg
+- Les Trois Âges de la femme — Gustav Klimt, 1905 · Public domain · https://commons.wikimedia.org/wiki/File:Klimt_-_The_Three_Ages_of_Woman_%281905%29_Google_Art_Project.jpg
+- Judith I — Gustav Klimt, 1901 · Public domain · https://commons.wikimedia.org/wiki/File:Judith_1_%28cropped%29.jpg
+- Danaé — Gustav Klimt, 1907 · Public domain · https://commons.wikimedia.org/wiki/File:Gustav_Klimt_010.jpg
+- La Femme à l'éventail — Gustav Klimt, 1917 · Public domain · https://commons.wikimedia.org/wiki/File:Gustav_Klimt_-_Dame_mit_F%C3%A4cher.jpeg
+- Poirier — Gustav Klimt, 1903 · Public domain · https://commons.wikimedia.org/wiki/File:Gustav_Klimt_-_Pear_Tree_-_BR66.4_-_Busch%E2%80%93Reisinger_Museum.jpg
+- Rosiers sous les arbres — Gustav Klimt, 1905 · Public domain · https://commons.wikimedia.org/wiki/File:Gustav_Klimt_-_Rosebushes_under_the_Trees_-_Google_Art_Project.jpg
+- Le Parc — Gustav Klimt, 1909 · Public domain · https://commons.wikimedia.org/wiki/File:Klimt_-_Park.jpg
+- Jardin aux tournesols — Gustav Klimt, 1906 · Public domain · https://commons.wikimedia.org/wiki/File:Klimt_-_Bauerngarten_mit_Sonnenblumen_-_ca1907.jpeg
+- Pommier II — Gustav Klimt, 1916 · Public domain · https://commons.wikimedia.org/wiki/File:Gustav_Klimt_013.jpg
+- Le Tournesol — Gustav Klimt, 1907 · Public domain · https://commons.wikimedia.org/wiki/File:Gustav_Klimt_-_Sonnenblume_-_10500_-_%C3%96sterreichische_Galerie_Belvedere.jpg
+- Champ de coquelicots — Gustav Klimt, 1907 · Public domain · https://commons.wikimedia.org/wiki/File:Gustav_Klimt_-_Bl%C3%BChender_Mohn_-_5166_-_%C3%96sterreichische_Galerie_Belvedere.jpg
+- Sur le lac Attersee — Gustav Klimt, 1900 · Public domain · https://commons.wikimedia.org/wiki/File:Gustav_Klimt_-_Attersee_-_Google_Art_Project.jpg
+- Avenue dans le parc de Schloss Kammer — Gustav Klimt, 1912 · Public domain · https://commons.wikimedia.org/wiki/File:Gustav_Klimt_-_Allee_zum_Schloss_Kammer_-_2892_-_%C3%96sterreichische_Galerie_Belvedere.jpg
+- Portrait d'Emilie Flöge — Gustav Klimt, 1902 · Public domain · https://commons.wikimedia.org/wiki/File:Klimt_-_Portr%C3%A4t_Emilie_Fl%C3%B6ge_-_1902.jpeg
+- Mäda Primavesi — Gustav Klimt, 1912 · CC0 · https://commons.wikimedia.org/wiki/File:M%C3%A4da_Primavesi_%281903%E2%80%932000%29_MET_DP243354.jpg
+- Zodiaque — Alphonse Mucha, 1897 · Public domain · https://commons.wikimedia.org/wiki/File:Alphonse_Mucha_-_Zodiac%2C_1869.jpg
+- Médée — Alphonse Mucha, 1898 · Public domain · https://commons.wikimedia.org/wiki/File:Alfons_Mucha_-_Medea.jpg
+- La Dame aux Camélias — Alphonse Mucha, 1896 · Public domain · https://commons.wikimedia.org/wiki/File:Alfons_Mucha_-_1896_-_La_Dame_aux_Cam%C3%A9lias_-_Sarah_Bernhardt.jpg
+- Biscuits Lefèvre-Utile — Alphonse Mucha, 1896 · Public domain · https://commons.wikimedia.org/wiki/File:Alfons_Mucha_-_1896_-_Biscuits_Lef%C3%A8vre-Utile.jpg
+- Rêverie — Alphonse Mucha, 1897 · Public domain · https://commons.wikimedia.org/wiki/File:Reverie_1897.jpg
+- Cycles Perfecta — Alphonse Mucha, 1897 · Public domain · https://commons.wikimedia.org/wiki/File:Alfons_Mucha_-_1902_-_Cycles_Perfecta.jpg
+- Salon des cent — Alphonse Mucha, 1897 · Public domain · https://commons.wikimedia.org/wiki/File:Salon_des_cent_1897.jpg
+- JOB — Alphonse Mucha, 1896 · Public domain · https://commons.wikimedia.org/wiki/File:Mucha-job.jpg
+- Têtes Byzantines : Brunette — Alphonse Mucha, 1897 · Public domain · https://commons.wikimedia.org/wiki/File:The_brunette_1897.png
+- Têtes Byzantines : Blonde — Alphonse Mucha, 1897 · Public domain · https://commons.wikimedia.org/wiki/File:Byzantine_Head_Blonde_by_Alphonse_Mucha.png
+- Bénédictine — Alphonse Mucha, 1898 · Public domain · https://commons.wikimedia.org/wiki/File:Mucha-B%C3%A9n%C3%A9dictine-1898.jpg
+- La Madone aux lys — Alphonse Mucha, 1905 · Public domain · https://commons.wikimedia.org/wiki/File:Alfons_Mucha_-_Madonna_of_the_Lilies_%281905%29.jpg
+
+## Maîtres hollandais
+
+- La Jeune Fille à la perle — Johannes Vermeer, 1665 · Public domain · https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg
+- La Laitière — Johannes Vermeer, 1660 · Public domain · https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg
+- Vue de Delft — Johannes Vermeer, 1661 · Public domain · https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_View_of_Delft_-_92_-_Mauritshuis.jpg
+- L'Art de la peinture — Johannes Vermeer, 1667 · Public domain · https://commons.wikimedia.org/wiki/File:Jan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg
+- L'Astronome — Johannes Vermeer, 1664 · Public domain · https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Astronomer_-_1668.jpg
+- Le Géographe — Johannes Vermeer, 1668 · Public domain · https://commons.wikimedia.org/wiki/File:Johannes_Vermeer%2C_Der_Geograf%2C_1669.png
+- La Ruelle — Johannes Vermeer, 1658 · Public domain · https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Gezicht_op_huizen_in_Delft%2C_bekend_als_%27Het_straatje%27_-_Google_Art_Project.jpg
+- La Femme à la balance — Johannes Vermeer, 1665 · Public domain · https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Woman_Holding_a_Balance_-_Google_Art_Project.jpg
+- La Liseuse à la fenêtre — Johannes Vermeer, 1658 · Public domain · https://commons.wikimedia.org/wiki/File:Jan_Vermeer_van_Delft_-_Brieflezend_meisje_bij_het_venster_%28ca._1657-59%29.jpg
+- La Femme en bleu lisant une lettre — Johannes Vermeer, 1664 · Public domain · https://commons.wikimedia.org/wiki/File:Vermeer%2C_Johannes_-_Woman_reading_a_letter_-_ca._1662-1663.jpg
+- La Leçon de musique — Johannes Vermeer, 1662 · Public domain · https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Lady_at_the_Virginal_with_a_Gentleman%2C_%27The_Music_Lesson%27_-_Google_Art_Project.jpg
+- La Dentellière — Johannes Vermeer, 1669 · Public domain · https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_lacemaker_%28c.1669-1671%29.jpg
+- La Lettre d'amour — Johannes Vermeer, 1668 · Public domain · https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_%27De_liefdesbrief%27_-_Google_Art_Project.jpg
+- Jeune femme au collier de perles — Johannes Vermeer, 1664 · Public domain · https://commons.wikimedia.org/wiki/File:Jan_Vermeer_van_Delft_-_Young_Woman_with_a_Pearl_Necklace_-_Google_Art_Project.jpg
+- La Fille au chapeau rouge — Johannes Vermeer, 1669 · Public domain · https://commons.wikimedia.org/wiki/File:Vermeer_-_Girl_with_a_Red_Hat.JPG
+- Jeune Femme à l'aiguière — Johannes Vermeer, 1660 · Public domain · https://commons.wikimedia.org/wiki/File:Jan_Vermeer_van_Delft_019.jpg
+- La Ronde de nuit — Rembrandt, 1642 · Public domain · https://commons.wikimedia.org/wiki/File:La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg
+- La Fiancée juive — Rembrandt, 1667 · Public domain · https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_-_Portret_van_een_paar_als_oudtestamentische_figuren%2C_genaamd_%27Het_Joodse_bruidje%27_-_Google_Art_Project.jpg
+- La Tempête sur la mer de Galilée — Rembrandt, 1633 · Public domain · https://commons.wikimedia.org/wiki/File:Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg
+- Le Retour du fils prodigue — Rembrandt, 1668 · Public domain · https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg
+- Le Syndic de la guilde des drapiers — Rembrandt, 1662 · Public domain · https://commons.wikimedia.org/wiki/File:Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_%28waardijns%29_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg
+- Aristote contemplant le buste d’Homère — Rembrandt, 1653 · Public domain · https://commons.wikimedia.org/wiki/File:Rembrandt_-_Aristotle_with_a_Bust_of_Homer_-_WGA19232.jpg
+- Le Joyeux Buveur — Frans Hals, 1629 · Public domain · https://commons.wikimedia.org/wiki/File:Frans_Hals_002.jpg
+- Le Cavalier riant — Frans Hals, 1624 · Public domain · https://commons.wikimedia.org/wiki/File:Frans_Hals_%E2%80%93_The_Laughing_Cavalier.jpg
+
+## Renaissance italienne
+
+- La Naissance de Vénus — Sandro Botticelli, 1485 · Public domain · https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg
+- Le Printemps — Sandro Botticelli, 1480 · Public domain · https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_Primavera_-_Google_Art_Project.jpg
+- Vénus et Mars — Sandro Botticelli, 1485 · Public domain · https://commons.wikimedia.org/wiki/File:Botticelli_-_Venus_and_Mars2.jpeg
+- La Madone du Magnificat — Sandro Botticelli, 1483 · Public domain · https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Madonna_del_Magnificat_C.jpg
+- Portrait idéal d'une jeune femme — Sandro Botticelli, 1482 · Public domain · https://commons.wikimedia.org/wiki/File:Idealised_Portrait_of_a_Lady_%28Portrait_of_Simonetta_Vespucci_as_Nymph%29_%28SM_936%29.png
+- Pallas et le Centaure — Sandro Botticelli, 1482 · Public domain · https://commons.wikimedia.org/wiki/File:Pallade_col_Centauro%2C_Sandro_Botticelli_%281482%29.jpg
+- La Nativité mystique — Sandro Botticelli, 1500 · Public domain · https://commons.wikimedia.org/wiki/File:Mystic_Nativity%2C_Sandro_Botticelli.jpg
+- L'Adoration des mages — Sandro Botticelli, 1475 · Public domain · https://commons.wikimedia.org/wiki/File:Zanobi-Altar.jpg
+- La Madone Sixtine — Raphaël, 1512 · Public domain · https://commons.wikimedia.org/wiki/File:Raphael_-_The_Sistine_Madonna_-_Google_Arts_%26_Culture.jpg
+- La Fornarina — Raphaël, 1519 · Public domain · https://commons.wikimedia.org/wiki/File:Raffaello_Sanzio_-_La_Fornarina_%28ca._1519-1520%29.jpg
+- La Vierge au chardonneret — Raphaël, 1505 · Public domain · https://commons.wikimedia.org/wiki/File:Madonna_of_the_Goldfinch_%28by_Raffaello_Sanzio%29_%E2%80%93_Galleria_degli_Uffizi%2C_Florence.jpg
+- Le Mariage de la Vierge — Raphaël, 1504 · Public domain · https://commons.wikimedia.org/wiki/File:Raffaello_-_Spozalizio_-_Web_Gallery_of_Art.jpg
+- Les Trois Grâces — Raphaël, 1500 · Public domain · https://commons.wikimedia.org/wiki/File:Rapha%C3%ABl_-_Les_Trois_Gr%C3%A2ces_-_Google_Art_Project.jpg
+- La donna velata — Raphaël, 1513 · Public domain · https://commons.wikimedia.org/wiki/File:La_velada%2C_por_Rafael.jpg
+- La Madone d'Alba — Raphaël, 1510 · CC0 · https://commons.wikimedia.org/wiki/File:Raphael%2C_The_Alba_Madonna%2C_c._1510%2C_NGA_26.jpg
+- La Vierge à la chaise — Raphaël, 1513 · Public domain · https://commons.wikimedia.org/wiki/File:Raphael_Madonna_della_seggiola.jpg
+- La Belle Jardinière — Raphaël, 1507 · Public domain · https://commons.wikimedia.org/wiki/File:La_Vierge_%C3%A0_l%27Enfant_avec_le_petit_saint_Jean_Baptiste_-_Rapha%C3%ABl_-_Mus%C3%A9e_du_Louvre_Peintures_INV_602_%3B_MR_433.jpg
+- Le Songe du chevalier — Raphaël, 1504 · Public domain · https://commons.wikimedia.org/wiki/File:Sanzio_Raffaello_-_Visione_del_cavaliere_%28circa_1504%29.jpg
+- La Dame à la licorne — Raphaël, 1505 · Public domain · https://commons.wikimedia.org/wiki/File:Portrait_of_a_Lady_with_a_Unicorn_by_Raphael.jpg
+- Autoportrait de Raphaël — Raphaël, 1505 · Public domain · https://commons.wikimedia.org/wiki/File:Raffaello_Sanzio.jpg
+- Portrait de Baldassare Castiglione — Raphaël, 1515 · Public domain · https://commons.wikimedia.org/wiki/File:Baldassare_Castiglione%2C_by_Raffaello_Sanzio%2C_from_C2RMF_retouched.jpg
+- Tondo Doni — Michel-Ange, 1500 · Public domain · https://commons.wikimedia.org/wiki/File:Tondo_Doni_2015.png
+- Le Tourment de saint Antoine — Michel-Ange, 1487 · Public domain · https://commons.wikimedia.org/wiki/File:Michelangelo_Buonarroti_-_The_Torment_of_Saint_Anthony_-_Google_Art_Project.jpg
+- La Création d'Adam — Michel-Ange, 1512 · Public domain · https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg
+
+## Paysages romantiques
+
+- Le Voyageur contemplant une mer de nuages — Caspar David Friedrich, 1817 · Public domain · https://commons.wikimedia.org/wiki/File:Friedrich%2C_Caspar_David_-_Wanderer_%C3%BCber_dem_Nebelmeer.jpg
+- L'Abbaye dans une forêt de chênes — Caspar David Friedrich, 1809 · Public domain · https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Abtei_im_Eichwald_-_Google_Art_Project.jpg
+- La Mer de glace — Caspar David Friedrich, 1823 · Public domain · https://commons.wikimedia.org/wiki/File:1823_Friedrich_Das_Eismeer_anagoria.JPG
+- Falaises de craie sur l'île de Rügen — Caspar David Friedrich, 1818 · Public domain · https://commons.wikimedia.org/wiki/File:Friedrich%2C_Caspar_David_-_Kreidefelsen_auf_R%C3%BCgen.jpg
+- Le Moine au bord de la mer — Caspar David Friedrich, 1809 · Public domain · https://commons.wikimedia.org/wiki/File:Friedrich%2C_Caspar_David_-_M%C3%B6nch_am_Meer_-_Alte_Nationalgalerie_in_Berlin.jpg
+- Les Âges de la vie — Caspar David Friedrich, 1834 · Public domain · https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_The_Stages_of_Life_%28Die_Lebensstufen%2C_c._1834%29_-_Museum_der_bildenden_K%C3%BCnste_Leipzig_-_AI-enlarged.jpg
+- Deux Hommes contemplant la lune — Caspar David Friedrich, 1819 · Public domain · https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Two_Men_Contemplating_the_Moon_-_Google_Art_Project.jpg
+- Paysage de montagne avec arc-en-ciel — Caspar David Friedrich, 1809 · Public domain · https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Gebirgslandschaft_mit_Regenbogen.jpg
+- Lever de lune sur la mer — Caspar David Friedrich, 1822 · Public domain · https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Mondaufgang_am_Meer_%281822%29.jpg
+- Femme à la fenêtre — Caspar David Friedrich, 1822 · Public domain · https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Frau_am_Fenster_-_Google_Art_Project.jpg
+- Le Watzmann — Caspar David Friedrich, 1824 · Public domain · https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_The_Watzmann_%281824-25%29.jpg
+- Corbeaux sur un arbre — Caspar David Friedrich, 1822 · Public domain · https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Rabenbaum_%28ca._1822%29.jpg
+- Coucher de soleil — Caspar David Friedrich, 1837 · Public domain · https://commons.wikimedia.org/wiki/File:Sunset_by_Caspar_David_Friedrich.jpg
+- Pluie, Vapeur et Vitesse — William Turner, 1844 · Public domain · https://commons.wikimedia.org/wiki/File:J._M._W._Turner_-_Rain%2C_Steam_and_Speed_%E2%80%93_The_Great_Western_Railway.jpg
+- Le Dernier Voyage du Téméraire — William Turner, 1839 · Public domain · https://commons.wikimedia.org/wiki/File:Turner%2C_J._M._W._-_The_Fighting_T%C3%A9m%C3%A9raire_tugged_to_her_last_Berth_to_be_broken.jpg
+- Hannibal traversant les Alpes — William Turner, 1812 · Public domain · https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_081.jpg
+- Rome Moderne – Campo Vaccino — William Turner, 1839 · Public domain · https://commons.wikimedia.org/wiki/File:JMW_Turner_-_Modern_Rome_-_Campo_Vacino.jpg
+- Canal de Chichester — William Turner, 1828 · Public domain · https://commons.wikimedia.org/wiki/File:Chichester_Canal_%281828%29.jpg
+- Regulus — William Turner, 1837 · Public domain · https://commons.wikimedia.org/wiki/File:Turner_-_Regulus%2C_1828%2C_reworked_1837%2C_N00519.jpg
+- Pêcheurs en mer — William Turner, 1796 · Public domain · https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Fishermen_at_Sea_-_Google_Art_Project.jpg
+- Le Rameau d'or — William Turner, 1834 · Public domain · https://commons.wikimedia.org/wiki/File:%28Barcelona%29_The_Golden_Bough_-_Joseph_Mallord_William_Turner_-_Tate_Britain.jpg
+- La Charrette de foin — John Constable, 1821 · Public domain · https://commons.wikimedia.org/wiki/File:John_Constable_-_The_Hay_Wain_%281821%29.jpg
+- La Cathédrale de Salisbury — John Constable, 1823 · Public domain · https://commons.wikimedia.org/wiki/File:John_Constable_-_Salisbury_Cathedral_from_the_Bishop%27s_Grounds.jpg
+- Le Champ de blé — John Constable, 1826 · Public domain · https://commons.wikimedia.org/wiki/File:Constable_-_The_Cornfield.jpg
+- Wivenhoe Park — John Constable, 1816 · Public domain · https://commons.wikimedia.org/wiki/File:John_Constable_-_Wivenhoe_Park%2C_Essex_-_Google_Art_Project.jpg
+- Moulin de Flatford — John Constable, 1816 · CC0 · https://commons.wikimedia.org/wiki/File:Flatford_Mill_%28Scene_on_a_Navigable_River%29_by_John_Constable%2C_Tate_Britain.JPG
+
+## Affiches de la Belle Époque
+
+- Moulin-Rouge, La Goulue — Henri de Toulouse-Lautrec, 1891 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec_049.jpg
+- Divan Japonais — Henri de Toulouse-Lautrec, 1893 · Public domain · https://commons.wikimedia.org/wiki/File:%28Albi%29_Le_Divan_japonais_1893_lithographie_-_Toulouse-Lautrec_MTH.A3.jpg
+- Aristide Bruant aux Ambassadeurs — Henri de Toulouse-Lautrec, 1892 · Public domain · https://commons.wikimedia.org/wiki/File:Lautrec_ambassadeurs%2C_aristide_bruant_%28poster%29_1892.jpg
+- Au Moulin-Rouge — Henri de Toulouse-Lautrec, 1892 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec_-_At_the_Moulin_Rouge_-_1928.610_-_Art_Institute_of_Chicago.jpg
+- La Danse au Moulin-Rouge — Henri de Toulouse-Lautrec, 1890 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec%2C_French_-_At_the_Moulin_Rouge-_The_Dance_-_Google_Art_Project.jpg
+- La clownesse Cha-U-Kao — Henri de Toulouse-Lautrec, 1895 · Public domain · https://commons.wikimedia.org/wiki/File:Lautrec_the_clownesse_cha-u-kao_at_the_moulin_rouge_ii_1895.jpg
+- Au cirque Fernando, l'écuyère — Henri de Toulouse-Lautrec, 1888 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec_-_Equestrienne_%28At_the_Cirque_Fernando%29_-_1925.523_-_Art_Institute_of_Chicago.jpg
+- Jane Avril dansant — Henri de Toulouse-Lautrec, 1892 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec_-_Jane_Avril_Dancing_-_Google_Art_Project.jpg
+- Jane Avril sortant du Moulin-Rouge — Henri de Toulouse-Lautrec, 1892 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec%2C_1892%2C_Wadsworth_Atheneum.jpg
+- La Modiste — Henri de Toulouse-Lautrec, 1900 · Public domain · https://commons.wikimedia.org/wiki/File:%28Albi%29_La_modiste%2C_Melle_Louise_Blouet_dite_d%27Enguin_1900_-_Toulouse-Lautrec%2C_MTL.212.jpg
+- La Blanchisseuse — Henri de Toulouse-Lautrec, 1889 · Public domain · https://commons.wikimedia.org/wiki/File:Toulouse-Lautrec_-_La_Blanchisseuse.jpg
+- Le Lit — Henri de Toulouse-Lautrec, 1892 · Public domain · https://commons.wikimedia.org/wiki/File:Lautrec_in_bed_1893.jpg
+- Deux femmes dansant au Moulin-Rouge — Henri de Toulouse-Lautrec, 1892 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec%2C_1892%2C_Deux_femmes_dansant_au_Moulin-Rouge%2C_oil_on_cardboard%2C_93_x_80_cm%2C_National_Gallery_in_Prague.jpg
+- L'Anglais au Moulin-Rouge — Henri de Toulouse-Lautrec, 1892 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec%2C_The_Englishman_at_the_Moulin_Rouge%2C_1892.jpg
+- Tournée du Chat noir — Théophile Alexandre Steinlen, 1896 · Public domain · https://commons.wikimedia.org/wiki/File:Th%C3%A9ophile-Alexandre_Steinlen_-_Tourn%C3%A9e_du_Chat_Noir_de_Rodolphe_Salis_%28Tour_of_Rodolphe_Salis%27_Chat_Noir%29_-_Google_Art_Project.jpg
+- Chat sur un fauteuil — Théophile Alexandre Steinlen, 1902 · Public domain · https://commons.wikimedia.org/wiki/File:Th%C3%A9ophile_Alexandre_Steinlen_-_Chat_sur_un_fauteuil_-_Piscine_Roubaix.jpg
+- L'Apothéose des chats à Montmartre — Théophile Alexandre Steinlen, 1885 · Public domain · https://commons.wikimedia.org/wiki/File:Apoth%C3%A9ose_des_chats_-_Steinlen.jpg
+- Le Domino jaune — Jules Chéret, 1908 · Public domain · https://commons.wikimedia.org/wiki/File:Le_Domino_jaune%2C_par_Jules_Ch%C3%A9ret.jpg
+
+## Art abstrait
+
+- Carré noir sur fond blanc — Kasimir Malevitch, 1915 · Public domain · https://commons.wikimedia.org/wiki/File:%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9_%D1%81%D1%83%D0%BF%D1%80%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B2%D0%B0%D0%B4%D1%80%D0%B0%D1%82._1915._%D0%93%D0%A2%D0%93.png
+- Carré blanc sur fond blanc — Kasimir Malevitch, 1918 · Public domain · https://commons.wikimedia.org/wiki/File:White_on_White_%28Malevich%2C_1918%29.png
+- Carré rouge — Kasimir Malevitch, 1915 · Public domain · https://commons.wikimedia.org/wiki/File:Red_Square._Visual_Realism_of_a_Peasant_Woman_in_Two_Dimensions.jpg
+- Composition suprématiste — Kasimir Malevitch, 1916 · Public domain · https://commons.wikimedia.org/wiki/File:Suprematist_Composition_-_Kazimir_Malevich.jpg
+- Croix noire — Kasimir Malevitch, 1915 · Public domain · https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D0%B5%D1%81%D1%82._1915.png
+- Cercle noir — Kasimir Malevitch, 1924 · Public domain · https://commons.wikimedia.org/wiki/File:Black_circle.jpg
+- Le Rémouleur — Kasimir Malevitch, 1912 · Public domain · https://commons.wikimedia.org/wiki/File:The_Knife_Grinder_Principle_of_Glittering_by_Kazimir_Malevich.jpeg
+- Un Anglais à Moscou — Kasimir Malevitch, 1914 · Public domain · https://commons.wikimedia.org/wiki/File:An_Englishman_in_Moscow%2C_by_Kazimir_Malevich.jpg
+- Arbre rouge — Piet Mondrian, 1909 · Public domain · https://commons.wikimedia.org/wiki/File:Piet_Mondrian%2C_1908-10%2C_Evening%3B_Red_Tree_%28Avond%3B_De_rode_boom%29%2C_oil_on_canvas%2C_70_x_99_cm%2C_Gemeentemuseum_Den_Haag.jpg
+- Arbre argenté — Piet Mondrian, 1911 · Public domain · https://commons.wikimedia.org/wiki/File:Gray_Tree_1911.jpg
+- Composition II en rouge, bleu et jaune — Piet Mondrian, 1930 · Public domain · https://commons.wikimedia.org/wiki/File:Piet_Mondriaan%2C_1930_-_Mondrian_Composition_II_in_Red%2C_Blue%2C_and_Yellow.jpg
+- Composition 10 en noir et blanc — Piet Mondrian, 1915 · Public domain · https://commons.wikimedia.org/wiki/File:Mondrian_-_Composition_10_in_Black_and_White_%281915%29.jpg
+- Composition VII — Vassily Kandinsky, 1913 · Public domain · https://commons.wikimedia.org/wiki/File:Composition_VII_-_Wassily_Kandinsky%2C_GAC.jpg
+- Composition VI — Vassily Kandinsky, 1913 · Public domain · https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky%2C_1913_-_Composition_6.jpg
+- Composition IV — Vassily Kandinsky, 1911 · Public domain · https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky%2C_1911_-_Composition_No_4.jpg
+- Composition V — Vassily Kandinsky, 1911 · Public domain · https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky%2C_Komposition_V%2C_1911.jpg
+- Le Cavalier bleu — Vassily Kandinsky, 1903 · Public domain · https://commons.wikimedia.org/wiki/File:Kandinsky-Blue_Rider.jpg
+- Sur blanc II — Vassily Kandinsky, 1923 · Public domain · https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky%2C_1923_-_On_White_II.jpg
+- Jaune-rouge-bleu — Vassily Kandinsky, 1925 · Public domain · https://commons.wikimedia.org/wiki/File:Kandinsky_-_Jaune_Rouge_Bleu.jpg
+- La Vie colorée — Vassily Kandinsky, 1907 · Public domain · https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%BD%D0%B4%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%9A%D1%80%D0%B0%D1%81%D0%BE%D1%87%D0%BD%D0%B0%D1%8F_%D0%B6%D0%B8%D0%B7%D0%BD%D1%8C_1.jpg
+- Composition VIII — Vassily Kandinsky, 1923 · CC0 · https://commons.wikimedia.org/wiki/File:Kandinsky_-_Composition_8%2C_July_1923.jpg
+- Quelques Cercles — Vassily Kandinsky, 1926 · Public domain · https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky%2C_1926_-_Several_Circles%2C_Gugg_0910_25.jpg
+- Dans le gris — Vassily Kandinsky, 1919 · Public domain · https://commons.wikimedia.org/wiki/File:Kandinsky_-_Im_Grau%2C_1919%2C_GAC.jpg
+- Accent en rose — Vassily Kandinsky, 1926 · Public domain · https://commons.wikimedia.org/wiki/File:Accent_on_Pink_-_Wassily_Kandinsky.jpg
+- Trame noire — Vassily Kandinsky, 1922 · Public domain · https://commons.wikimedia.org/wiki/File:Trame_noire_%28Schwarzer_Raster%29_Vassily_Kandinsky_%281922%29_Mus%C3%A9e_d%27Arts_de_Nantes_F%C3%A9vrier_2024_%28sans_cadre%29.jpg
+- Impression III — Vassily Kandinsky, 1911 · Public domain · https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky_-_Impression_III_%28Concert%29_-_Google_Art_Project.jpg
+- Improvisation 19 — Vassily Kandinsky, 1911 · Public domain · https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky_-_Improvisation_19_-_GMS_79_-_Lenbachhaus.jpg
+- Tache rouge II — Vassily Kandinsky, 1921 · Public domain · https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky_-_Roter_Fleck_II_-_G_17562_-_Lenbachhaus.jpg
+
+## Hokusai Manga
+
+- Les Archers — Katsushika Hokusai, 1814 · Public domain · https://commons.wikimedia.org/wiki/File:Archers_%28Kyujutsu%29_by_Katsushika_Hokusai_1817.jpg
+- Les Cascades — Katsushika Hokusai, 1814 · Public domain · https://commons.wikimedia.org/wiki/File:Cascades_Hokusai.jpg
+- Les Premiers Fusils — Katsushika Hokusai, 1814 · Public domain · https://commons.wikimedia.org/wiki/File:Hokusai_1817_First_Guns_in_Japan.jpg
+- Lutteurs — Katsushika Hokusai, 1814 · Public domain · https://commons.wikimedia.org/wiki/File:Hokusai_Manga_02.jpg
+- Gens bien en chair — Katsushika Hokusai, 1814 · Public domain · https://commons.wikimedia.org/wiki/File:Hokusai_Manga_03.jpg
+- Grimper à la corde — Katsushika Hokusai, 1814 · Public domain · https://commons.wikimedia.org/wiki/File:Hokusai_sketches_-_hokusai_manga_vol6.jpg
+- Lutteurs de sumo — Katsushika Hokusai, 1814 · Public domain · https://commons.wikimedia.org/wiki/File:Lutteurs_de_s%C3%BBmo_Hokusai_Manga.jpg
+- Guerriers — Katsushika Hokusai, 1814 · CC0 · https://commons.wikimedia.org/wiki/File:MET_JIB81_11_d_MM13399.jpeg
+- Tigre dans la neige — Katsushika Hokusai, 1814 · CC0 · https://commons.wikimedia.org/wiki/File:MET_JIB81_14_d2_MM53876.jpeg
+- Tigre — Katsushika Hokusai, 1814 · CC0 · https://commons.wikimedia.org/wiki/File:MET_JIB81_14_d3_MM53877.jpeg
+- La Maison du tir à l'arc — Katsushika Hokusai, 1814 · CC0 · https://commons.wikimedia.org/wiki/File:MET_JIB81_2_d_MM13397.jpeg
+- Cavaliers — Katsushika Hokusai, 1814 · CC0 · https://commons.wikimedia.org/wiki/File:MET_JIB81_3_d_MM13396.jpeg
+- Combats au sabre — Katsushika Hokusai, 1814 · CC0 · https://commons.wikimedia.org/wiki/File:MET_JIB81_6_d2_MM13403.jpeg
+- Chevaux — Katsushika Hokusai, 1814 · CC0 · https://commons.wikimedia.org/wiki/File:MET_JIB81_6_d6_MM74047.jpeg
+- Abe no Seimei et Ashiya Dōman — Katsushika Hokusai, 1814 · Public domain · https://commons.wikimedia.org/wiki/File:Abe_Seimei_and_Ashiya_Doman_Hokusaimanga.jpg
+- Coup de vent — Katsushika Hokusai, 1814 · Public domain · https://commons.wikimedia.org/wiki/File:Gust_of_wind._Manga..jpg
+- Visages — Katsushika Hokusai, 1814 · Public domain · https://commons.wikimedia.org/wiki/File:Hokusai_Manga_05.jpg
+- Fantômes — Katsushika Hokusai, 1814 · Public domain · https://commons.wikimedia.org/wiki/File:Hokusaimangapas.png
+- Les Grandes Anguilles — Katsushika Hokusai, 1814 · Public domain · https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai_-_Big_Eels_-_Google_Art_Project.jpg
+- Scènes de la vie — Katsushika Hokusai, 1814 · CC0 · https://commons.wikimedia.org/wiki/File:MET_JIB112_d8_MM57285.jpeg
+- Créature sous la lune — Katsushika Hokusai, 1814 · CC0 · https://commons.wikimedia.org/wiki/File:MET_JIB81_14_d1_MM52473.jpeg
+
+## Cartes du ciel
+
+- Frontispice de l'atlas céleste — Andreas Cellarius, 1660 · Public domain · https://commons.wikimedia.org/wiki/File:Title_Page_of_Atlas_Coelestius%2C_seu_Harmonia_Macrocosmica.jpg
+- Le Système de Copernic — Andreas Cellarius, 1660 · Public domain · https://commons.wikimedia.org/wiki/File:Scenographia_systematis_Copernicani_-_CBT_5869621.jpg
+- Le Système de Ptolémée — Andreas Cellarius, 1660 · Public domain · https://commons.wikimedia.org/wiki/File:Scenographia_systematis_mundani_Ptolemaici_-_CBT_5869583.jpg
+- Le Système de Tycho Brahe — Andreas Cellarius, 1660 · Public domain · https://commons.wikimedia.org/wiki/File:Scenographia_compagis_mundanae_Brahea_-_CBT_5869647.jpg
+- Planisphère de Copernic — Andreas Cellarius, 1660 · Public domain · https://commons.wikimedia.org/wiki/File:Planisphaerium_Copernicanum%2C_sive%2C_Systema_vniuersi_totius_creati_ex_hypothesi_Copernicana_in..._-_CBT_5869605.jpg
+- Planisphère de Ptolémée — Andreas Cellarius, 1660 · Public domain · https://commons.wikimedia.org/wiki/File:Planisphaerium_Ptolemaicum%2C_sive%2C_Machina_orbium_mundi_ex_hypothesi_Ptolemaica_in_plano..._-_CBT_5869542.jpg
+- Planisphère de Tycho Brahe — Andreas Cellarius, 1660 · Public domain · https://commons.wikimedia.org/wiki/File:Planisphaerium_Braheum%2C_sive%2C_Structura_mundi_totius_ex_hypothesi_Tychonis_Brahei_in..._-_CBT_5869634.jpg
+- Planisphère d'Aratos — Andreas Cellarius, 1660 · Public domain · https://commons.wikimedia.org/wiki/File:Planisphaerium_Arateum%2C_sive%2C_Compages_orbium_mundanorum_ex_hypothesi_Aratea_in_plano..._-_CBT_5869649.jpg
+- Les Constellations du Nord — Andreas Cellarius, 1660 · Public domain · https://commons.wikimedia.org/wiki/File:Haemisphaerium_stellatum_boreale_antiquum_-_CBT_5870375.jpg
+- Les Constellations du Sud — Andreas Cellarius, 1660 · Public domain · https://commons.wikimedia.org/wiki/File:Haemisphaerium_stellatum_australe_antiquum_-_CBT_5870414.jpg
+- Le Ciel chrétien, hémisphère nord — Andreas Cellarius, 1660 · Public domain · https://commons.wikimedia.org/wiki/File:Coeli_stellati_christiani_haemisphaerium_prius_-_CBT_5870336.jpg
+- Le Ciel chrétien, hémisphère sud — Andreas Cellarius, 1660 · Public domain · https://commons.wikimedia.org/wiki/File:Coeli_stellati_christiani_haemisphaerium_posterius_-_CBT_5870364.jpg
+- Le Ciel au-dessus de la Terre — Andreas Cellarius, 1660 · Public domain · https://commons.wikimedia.org/wiki/File:Haemisphaerii_borealis_coeli_et_terrae_sphaerica_scenographia_-_CBT_5870392FXD.jpg
+- Les Phases de la Lune — Andreas Cellarius, 1660 · Public domain · https://commons.wikimedia.org/wiki/File:Typus_selenographicus_Lunae_phases_et_aspectus_varios_adumbrans_-_CBT_5870173.jpg
+- La Taille des astres — Andreas Cellarius, 1660 · Public domain · https://commons.wikimedia.org/wiki/File:Corporum_coelestium_magnitudines_-_CBT_5869938.jpg
+- Les Orbites des planètes — Andreas Cellarius, 1660 · Public domain · https://commons.wikimedia.org/wiki/File:Orbium_planetarum_Terram_complectentium_scenographia_-_CBT_5869591.jpg
