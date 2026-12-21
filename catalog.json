@@ -47,7 +47,21 @@
    "version": 1,
    "cover": "esprit-anime/thumbs/01-ruelle-sous-la-pluie.jpg",
    "index": "esprit-anime.json",
-   "kind": "art"
+   "kind": "art",
+   "ai": true
+  },
+  {
+   "id": "affiches-de-films",
+   "name": "Affiches de films imaginaires",
+   "desc": "Film noir, western, monstre géant, SF des années 50, giallo, space opera… Des affiches rétro de films qui n'existent pas.",
+   "count": 10,
+   "size": 6151056,
+   "free": true,
+   "version": 1,
+   "cover": "affiches-de-films/thumbs/01-minuit-sur-le-quai.jpg",
+   "index": "affiches-de-films.json",
+   "kind": "art",
+   "ai": true
   },
   {
    "id": "murs",
@@ -59,7 +73,8 @@
    "free": true,
    "version": 2,
    "cover": "murs/thumbs/01-mur-blanc-au-soleil.jpg",
-   "index": "murs.json"
+   "index": "murs.json",
+   "ai": true
   },
   {
    "id": "murs-cartoon",
@@ -71,7 +86,8 @@
    "free": true,
    "version": 1,
    "cover": "murs-cartoon/thumbs/03-jaune-pop.jpg",
-   "index": "murs-cartoon.json"
+   "index": "murs-cartoon.json",
+   "ai": true
   },
   {
    "id": "surfaces",
@@ -83,7 +99,8 @@
    "free": true,
    "version": 1,
    "cover": "surfaces/thumbs/01-liege.jpg",
-   "index": "surfaces.json"
+   "index": "surfaces.json",
+   "ai": true
   }
  ]
 }
