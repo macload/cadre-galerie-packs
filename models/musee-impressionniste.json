@@ -18,7 +18,10 @@
     "depth": 1,
     "interval": 60,
     "shuffle": true,
-    "margin": 0
+    "margin": 0,
+    "frameWidth": 3,
+    "matWidth": 6,
+    "corner": 0
    },
    "images": [
     "impressionnistes/03-la-femme-a-l-ombrelle-madame-monet-et-so.jpg",
@@ -50,7 +53,9 @@
     "depth": 1,
     "interval": 60,
     "shuffle": true,
-    "margin": 0
+    "margin": 0,
+    "frameWidth": 3,
+    "matWidth": 6
    },
    "images": [
     "impressionnistes/07-la-japonaise.jpg",
