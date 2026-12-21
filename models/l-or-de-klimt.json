@@ -1,0 +1,67 @@
+{
+ "name": "L'or de Klimt",
+ "wall": "murs/08-anthracite-galerie.jpg",
+ "blocks": [
+  {
+   "x": 0.18,
+   "y": 0.26,
+   "w": 0.64,
+   "h": 0.37,
+   "config": {
+    "arrangement": "SINGLE",
+    "frame": "GALLERY",
+    "frameColor": "GOLD",
+    "matColor": "BLACK",
+    "finish": "METAL",
+    "shape": "RECT",
+    "honeycomb": true,
+    "depth": 1,
+    "interval": 60,
+    "shuffle": true,
+    "margin": 0
+   },
+   "images": [
+    "art-nouveau/01-le-baiser.jpg",
+    "art-nouveau/02-portrait-d-adele-bloch-bauer-i.jpg",
+    "art-nouveau/05-judith-i.jpg",
+    "art-nouveau/07-la-femme-a-l-eventail.jpg",
+    "art-nouveau/03-l-arbre-de-vie-frise-stoclet.jpg",
+    "art-nouveau/08-poirier.jpg",
+    "art-nouveau/17-portrait-d-emilie-floge.jpg"
+   ]
+  },
+  {
+   "x": 0.1,
+   "y": 0.66,
+   "w": 0.8,
+   "h": 0.17,
+   "config": {
+    "arrangement": "TRIPTYCH",
+    "frame": "GALLERY",
+    "frameColor": "GOLD",
+    "matColor": "BLACK",
+    "finish": "METAL",
+    "shape": "RECT",
+    "honeycomb": true,
+    "depth": 1,
+    "interval": 60,
+    "shuffle": true,
+    "margin": 0
+   },
+   "images": [
+    "art-nouveau/20-zodiaque.jpg",
+    "art-nouveau/21-medee.jpg",
+    "art-nouveau/22-la-dame-aux-camelias.jpg",
+    "art-nouveau/23-biscuits-lefevre-utile.jpg",
+    "art-nouveau/26-reverie.jpg",
+    "art-nouveau/27-cycles-perfecta.jpg",
+    "art-nouveau/28-salon-des-cent.jpg",
+    "art-nouveau/29-job.jpg",
+    "art-nouveau/30-tetes-byzantines-brunette.jpg",
+    "art-nouveau/31-tetes-byzantines-blonde.jpg",
+    "art-nouveau/32-benedictine.jpg",
+    "art-nouveau/33-la-madone-aux-lys.jpg"
+   ]
+  }
+ ]
+}

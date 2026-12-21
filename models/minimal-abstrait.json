@@ -1,0 +1,71 @@
+{
+ "name": "Minimal",
+ "wall": "murs/03-brique-blanche.jpg",
+ "blocks": [
+  {
+   "x": 0.12,
+   "y": 0.27,
+   "w": 0.76,
+   "h": 0.34,
+   "config": {
+    "arrangement": "GRID_2X2",
+    "frame": "THIN",
+    "frameColor": "BLACK",
+    "matColor": "OFF_WHITE",
+    "finish": "FLAT",
+    "shape": "RECT",
+    "honeycomb": true,
+    "depth": 0,
+    "interval": 60,
+    "shuffle": true,
+    "margin": 0
+   },
+   "images": [
+    "art-abstrait/11-composition-ii-en-rouge-bleu-et-jaune.jpg",
+    "art-abstrait/01-carre-noir-sur-fond-blanc.jpg",
+    "art-abstrait/22-quelques-cercles.jpg",
+    "art-abstrait/04-composition-suprematiste.jpg",
+    "art-abstrait/02-carre-blanc-sur-fond-blanc.jpg",
+    "art-abstrait/18-sur-blanc-ii.jpg",
+    "art-abstrait/24-accent-en-rose.jpg",
+    "art-abstrait/25-trame-noire.jpg",
+    "art-abstrait/07-le-remouleur.jpg",
+    "art-abstrait/03-carre-rouge.jpg",
+    "art-abstrait/05-croix-noire.jpg",
+    "art-abstrait/06-cercle-noir.jpg"
+   ]
+  },
+  {
+   "x": 0.12,
+   "y": 0.65,
+   "w": 0.76,
+   "h": 0.15,
+   "config": {
+    "arrangement": "DIPTYCH",
+    "frame": "THIN",
+    "frameColor": "BLACK",
+    "matColor": "OFF_WHITE",
+    "finish": "FLAT",
+    "shape": "RECT",
+    "honeycomb": true,
+    "depth": 0,
+    "interval": 60,
+    "shuffle": true,
+    "margin": 0
+   },
+   "images": [
+    "art-abstrait/13-composition-vii.jpg",
+    "art-abstrait/19-jaune-rouge-bleu.jpg",
+    "art-abstrait/09-arbre-rouge.jpg",
+    "art-abstrait/10-arbre-argente.jpg",
+    "art-abstrait/12-composition-10-en-noir-et-blanc.jpg",
+    "art-abstrait/16-composition-v.jpg",
+    "art-abstrait/21-composition-viii.jpg",
+    "art-abstrait/23-dans-le-gris.jpg",
+    "art-abstrait/26-impression-iii.jpg",
+    "art-abstrait/27-improvisation-19.jpg",
+    "art-abstrait/28-tache-rouge-ii.jpg"
+   ]
+  }
+ ]
+}

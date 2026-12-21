@@ -1,0 +1,79 @@
+{
+ "name": "Musée impressionniste",
+ "wall": "murs/01-mur-blanc-au-soleil.jpg",
+ "blocks": [
+  {
+   "x": 0.025,
+   "y": 0.265,
+   "w": 0.95,
+   "h": 0.21,
+   "config": {
+    "arrangement": "TRIPTYCH",
+    "frame": "GALLERY",
+    "frameColor": "BLACK",
+    "matColor": "OFF_WHITE",
+    "finish": "FLAT",
+    "shape": "RECT",
+    "honeycomb": true,
+    "depth": 1,
+    "interval": 60,
+    "shuffle": true,
+    "margin": 0
+   },
+   "images": [
+    "impressionnistes/03-la-femme-a-l-ombrelle-madame-monet-et-so.jpg",
+    "impressionnistes/04-femmes-au-jardin.jpg",
+    "impressionnistes/26-rue-saint-honore-apres-midi-effet-de-plu.jpg",
+    "impressionnistes/16-la-balancoire.jpg",
+    "impressionnistes/17-jeunes-filles-au-piano.jpg",
+    "impressionnistes/18-les-deux-surs.jpg",
+    "impressionnistes/19-les-parapluies.jpg",
+    "impressionnistes/20-lise-a-l-ombrelle.jpg",
+    "impressionnistes/21-la-danse-a-bougival.jpg",
+    "impressionnistes/22-la-classe-de-danse.jpg",
+    "impressionnistes/29-le-berceau.jpg"
+   ]
+  },
+  {
+   "x": 0.085,
+   "y": 0.5,
+   "w": 0.83,
+   "h": 0.355,
+   "config": {
+    "arrangement": "HONEYCOMB",
+    "frame": "GALLERY",
+    "frameColor": "BLACK",
+    "matColor": "WHITE",
+    "finish": "FLAT",
+    "shape": "HEX",
+    "honeycomb": true,
+    "depth": 1,
+    "interval": 60,
+    "shuffle": true,
+    "margin": 0
+   },
+   "images": [
+    "impressionnistes/07-la-japonaise.jpg",
+    "impressionnistes/14-bal-du-moulin-de-la-galette.jpg",
+    "impressionnistes/12-san-giorgio-maggiore-au-crepuscule.jpg",
+    "impressionnistes/29-le-berceau.jpg",
+    "impressionnistes/28-la-montagne-sainte-victoire-vue-de-belle.jpg",
+    "impressionnistes/06-la-grenouillere.jpg",
+    "impressionnistes/04-femmes-au-jardin.jpg",
+    "impressionnistes/01-impression-soleil-levant.jpg",
+    "impressionnistes/02-terrasse-a-sainte-adresse.jpg",
+    "impressionnistes/05-la-pie.jpg",
+    "impressionnistes/08-les-regates-a-sainte-adresse.jpg",
+    "impressionnistes/09-regates-a-argenteuil.jpg",
+    "impressionnistes/11-printemps.jpg",
+    "impressionnistes/13-les-coquelicots.jpg",
+    "impressionnistes/15-le-dejeuner-des-canotiers.jpg",
+    "impressionnistes/23-repetition-d-un-ballet-sur-la-scene.jpg",
+    "impressionnistes/24-fenaison-a-eragny.jpg",
+    "impressionnistes/25-boulevard-montmartre-mardi-gras.jpg",
+    "impressionnistes/27-la-corbeille-de-pommes.jpg",
+    "impressionnistes/30-jour-d-ete.jpg"
+   ]
+  }
+ ]
+}

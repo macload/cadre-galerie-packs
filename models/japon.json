@@ -1,0 +1,73 @@
+{
+ "name": "Japon",
+ "wall": "murs/02-argile.jpg",
+ "blocks": [
+  {
+   "x": 0.025,
+   "y": 0.265,
+   "w": 0.95,
+   "h": 0.21,
+   "config": {
+    "arrangement": "TRIPTYCH",
+    "frame": "GALLERY",
+    "frameColor": "WALNUT",
+    "matColor": "CREAM",
+    "finish": "WOOD",
+    "shape": "RECT",
+    "honeycomb": true,
+    "depth": 1,
+    "interval": 60,
+    "shuffle": true,
+    "margin": 0
+   },
+   "images": [
+    "estampes-japonaises/15-averse-soudaine-sur-le-pont-shin-ohashi.jpg",
+    "estampes-japonaises/16-le-jardin-des-pruniers-a-kameido.jpg",
+    "estampes-japonaises/17-feu-d-artifice-a-ryogoku.jpg",
+    "estampes-japonaises/18-le-sanctuaire-tenjin-de-kameido.jpg",
+    "estampes-japonaises/19-saruwaka-machi-la-nuit.jpg",
+    "estampes-japonaises/20-le-pin-de-la-lune-a-ueno.jpg",
+    "estampes-japonaises/21-erables-a-mama.jpg",
+    "estampes-japonaises/22-le-temple-kinryuzan-a-asakusa-sous-la-ne.jpg",
+    "estampes-japonaises/23-les-depots-de-bois-de-fukagawa.jpg",
+    "estampes-japonaises/24-le-pont-tambour-de-meguro.jpg",
+    "estampes-japonaises/25-le-temple-kiyomizu-et-letang-de-shinobaz.jpg"
+   ]
+  },
+  {
+   "x": 0.085,
+   "y": 0.5,
+   "w": 0.83,
+   "h": 0.355,
+   "config": {
+    "arrangement": "HONEYCOMB",
+    "frame": "GALLERY",
+    "frameColor": "WALNUT",
+    "matColor": "CREAM",
+    "finish": "WOOD",
+    "shape": "HEX",
+    "honeycomb": true,
+    "depth": 1,
+    "interval": 60,
+    "shuffle": true,
+    "margin": 0
+   },
+   "images": [
+    "estampes-japonaises/01-la-grande-vague-de-kanagawa.jpg",
+    "estampes-japonaises/02-le-fuji-rouge-vent-du-sud-ciel-clair.jpg",
+    "estampes-japonaises/03-l-orage-sous-le-sommet.jpg",
+    "estampes-japonaises/04-le-pecheur-de-kajikazawa.jpg",
+    "estampes-japonaises/05-le-lac-suwa-dans-la-province-de-shinano.jpg",
+    "estampes-japonaises/06-sous-le-pont-mannen-a-fukagawa.jpg",
+    "estampes-japonaises/07-terrasse-sazai-le-temple-de-500-rakan.jpg",
+    "estampes-japonaises/08-le-fuji-vu-de-la-province-d-owari.jpg",
+    "estampes-japonaises/09-la-passe-d-inume-dans-la-province-de-kai.jpg",
+    "estampes-japonaises/10-maison-de-the-a-koishikawa-matin-de-neig.jpg",
+    "estampes-japonaises/11-enoshima-dans-la-province-de-sagami.jpg",
+    "estampes-japonaises/12-reflet-du-fuji-dans-le-lac-kawaguchi.jpg",
+    "estampes-japonaises/13-hodogaya-sur-le-tokaido.jpg",
+    "estampes-japonaises/14-coucher-de-soleil-sur-le-pont-de-ryogoku.jpg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "name": "Esprit anime",
+ "wall": "murs-cartoon/06-nuit.jpg",
+ "blocks": [
+  {
+   "x": 0.05,
+   "y": 0.28,
+   "w": 0.9,
+   "h": 0.22,
+   "config": {
+    "arrangement": "SINGLE",
+    "frame": "THIN",
+    "frameColor": "WHITE",
+    "matColor": "OFF_WHITE",
+    "finish": "FLAT",
+    "shape": "RECT",
+    "honeycomb": true,
+    "depth": 0,
+    "interval": 60,
+    "shuffle": true,
+    "margin": 0
+   },
+   "images": [
+    "esprit-anime/03-train-au-couchant.jpg",
+    "esprit-anime/01-ruelle-sous-la-pluie.jpg",
+    "esprit-anime/05-allee-de-cerisiers.jpg",
+    "esprit-anime/09-champ-d-ete.jpg",
+    "esprit-anime/10-village-de-bord-de-mer.jpg",
+    "esprit-anime/12-ville-du-futur.jpg"
+   ]
+  },
+  {
+   "x": 0.05,
+   "y": 0.54,
+   "w": 0.9,
+   "h": 0.15,
+   "config": {
+    "arrangement": "DIPTYCH",
+    "frame": "THIN",
+    "frameColor": "WHITE",
+    "matColor": "OFF_WHITE",
+    "finish": "FLAT",
+    "shape": "RECT",
+    "honeycomb": true,
+    "depth": 0,
+    "interval": 60,
+    "shuffle": true,
+    "margin": 0
+   },
+   "images": [
+    "esprit-anime/04-toit-sous-les-etoiles.jpg",
+    "esprit-anime/07-konbini-la-nuit.jpg",
+    "esprit-anime/02-echoppe-de-ramen.jpg",
+    "esprit-anime/06-chambre-d-ado.jpg",
+    "esprit-anime/08-sanctuaire-dans-la-foret.jpg",
+    "esprit-anime/11-classe-au-crepuscule.jpg"
+   ]
+  }
+ ]
+}
