@@ -38,6 +38,18 @@
    "kind": "art"
   },
   {
+   "id": "esprit-anime",
+   "name": "Esprit anime",
+   "desc": "Ruelles sous la pluie, konbini la nuit, trains au couchant, cerisiers : des décors à l'ambiance des dessins animés japonais, sans personnage.",
+   "count": 12,
+   "size": 5770590,
+   "free": true,
+   "version": 1,
+   "cover": "esprit-anime/thumbs/01-ruelle-sous-la-pluie.jpg",
+   "index": "esprit-anime.json",
+   "kind": "art"
+  },
+  {
    "id": "murs",
    "kind": "walls",
    "name": "Murs",

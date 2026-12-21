@@ -92,3 +92,7 @@ Toutes les œuvres sont dans le domaine public (artistes morts depuis plus de 70
 ## Murs
 
 Images générées par IA pour Cadre Galerie (pas d'œuvre d'un tiers). Fonds d'écran des packs `murs`, `murs-cartoon` et `surfaces` (`kind: walls` dans `catalog.json`).
+
+## Esprit anime (`esprit-anime`)
+
+Images générées par IA pour Cadre Galerie, d'après des prompts d'ambiance : aucun personnage, aucune œuvre, marque ou studio cité ou imité. Tableaux (`kind: art`), 12 décors en paysage (2000 × 1125).
