@@ -38,6 +38,42 @@
    "kind": "art"
   },
   {
+   "id": "leonard-peintre",
+   "name": "Léonard de Vinci",
+   "desc": "La Joconde, La Cène, La Dame à l'hermine, La Vierge aux rochers : les tableaux du maître de la Renaissance.",
+   "count": 17,
+   "size": 8072129,
+   "free": true,
+   "version": 1,
+   "cover": "leonard-peintre/thumbs/01-la-joconde.jpg",
+   "index": "leonard-peintre.json",
+   "kind": "art"
+  },
+  {
+   "id": "carnets-de-leonard",
+   "name": "Carnets de Léonard",
+   "desc": "Les inventions et les études de Léonard : machine volante, vis aérienne, arbalète géante, homme de Vitruve, anatomie, dragons, déluges.",
+   "count": 23,
+   "size": 11525769,
+   "free": true,
+   "version": 1,
+   "cover": "carnets-de-leonard/thumbs/01-homme-de-vitruve.jpg",
+   "index": "carnets-de-leonard.json",
+   "kind": "art"
+  },
+  {
+   "id": "van-gogh",
+   "name": "Van Gogh",
+   "desc": "La Nuit étoilée, Les Tournesols, La Chambre, Les Iris, les cyprès et les champs de blé de Provence.",
+   "count": 26,
+   "size": 19114432,
+   "free": true,
+   "version": 1,
+   "cover": "van-gogh/thumbs/01-la-nuit-etoilee.jpg",
+   "index": "van-gogh.json",
+   "kind": "art"
+  },
+  {
    "id": "esprit-anime",
    "name": "Esprit anime",
    "desc": "Ruelles sous la pluie, konbini la nuit, trains au couchant, cerisiers : des décors à l'ambiance des dessins animés japonais, sans personnage.",
