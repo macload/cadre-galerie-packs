@@ -76,7 +76,7 @@
    "id": "grand-prix",
    "name": "Grand Prix",
    "desc": "Un triptyque et un grand tableau de course en cadres blancs, sur le mur anthracite d'un stand.",
-   "packs": "Grand Prix · Murs de course",
+   "packs": "Grand Prix · Murs",
    "preview": "models/grand-prix.jpg",
    "file": "models/grand-prix.json",
    "version": 1
@@ -85,7 +85,7 @@
    "id": "vieux-garage",
    "name": "Vieux garage",
    "desc": "Les courses des années 50 à 70 en cadres de noyer, sur les briques peintes d'un ancien garage.",
-   "packs": "Grand Prix · Murs de course",
+   "packs": "Grand Prix · Murs",
    "preview": "models/vieux-garage.jpg",
    "file": "models/vieux-garage.json",
    "version": 1

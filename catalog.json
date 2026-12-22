@@ -212,11 +212,11 @@
    "id": "murs",
    "kind": "walls",
    "name": "Murs",
-   "desc": "Des murs de galerie pour l'accueil et le verrouillage : enduits, brique, lambris, moulures, bois, couleurs douces ou sombres.",
-   "count": 13,
-   "size": 3322650,
+   "desc": "Des murs de galerie pour l'accueil et le verrouillage : enduits, brique, lambris, moulures, bois, stand de course, vieux garage.",
+   "count": 15,
+   "size": 3846147,
    "free": true,
-   "version": 2,
+   "version": 3,
    "cover": "murs/thumbs/01-mur-blanc-au-soleil.jpg",
    "index": "murs.json",
    "ai": true
@@ -245,19 +245,6 @@
    "version": 1,
    "cover": "surfaces/thumbs/01-liege.jpg",
    "index": "surfaces.json",
-   "ai": true
-  },
-  {
-   "id": "murs-de-course",
-   "name": "Murs de course",
-   "desc": "Un stand moderne anthracite et un vieux garage en briques peintes, pour accompagner le pack Grand Prix.",
-   "count": 2,
-   "size": 523497,
-   "free": true,
-   "version": 1,
-   "cover": "murs-de-course/thumbs/01-paddock.jpg",
-   "index": "murs-de-course.json",
-   "kind": "walls",
    "ai": true
   }
  ]

@@ -1,6 +1,6 @@
 {
  "name": "Grand Prix",
- "wall": "murs-de-course/01-paddock.jpg",
+ "wall": "murs/14-paddock.jpg",
  "blocks": [
   {
    "x": 0.04,

@@ -141,5 +141,27 @@
   "year": "",
   "source": "Image générée par IA pour Cadre Galerie",
   "license": "Propre à Cadre Galerie"
+ },
+ {
+  "file": "murs/14-paddock.jpg",
+  "thumb": "murs/thumbs/14-paddock.jpg",
+  "title": "Paddock",
+  "artist": "",
+  "year": "",
+  "w": 1449,
+  "h": 2576,
+  "source": "Image générée par IA pour FrameWall",
+  "license": "Propre à FrameWall"
+ },
+ {
+  "file": "murs/15-vieux-garage.jpg",
+  "thumb": "murs/thumbs/15-vieux-garage.jpg",
+  "title": "Vieux garage",
+  "artist": "",
+  "year": "",
+  "w": 1449,
+  "h": 2576,
+  "source": "Image générée par IA pour FrameWall",
+  "license": "Propre à FrameWall"
  }
 ]
