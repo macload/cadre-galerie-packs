@@ -1,6 +1,6 @@
-# Packs d'œuvres de Cadre Galerie
+# Packs d'images de FrameWall
 
-Images téléchargées par l'appli Android « Cadre Galerie » (écran « Œuvres d'art »).
+Images téléchargées par l'appli Android « FrameWall » (écran « Packs d'images »).
 
 - `catalog.json` : liste des packs (nom, description, nombre d'œuvres, taille, version, miniature de couverture).
 - `<pack>.json` : les œuvres d'un pack (fichier, miniature, titre, artiste, année, source, licence).

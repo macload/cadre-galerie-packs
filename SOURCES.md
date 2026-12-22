@@ -91,15 +91,15 @@ Toutes les œuvres sont dans le domaine public (artistes morts depuis plus de 70
 
 ## Murs
 
-Images générées par IA pour Cadre Galerie (pas d'œuvre d'un tiers). Fonds d'écran des packs `murs`, `murs-cartoon` et `surfaces` (`kind: walls` dans `catalog.json`).
+Images générées par IA pour FrameWall (pas d'œuvre d'un tiers). Fonds d'écran des packs `murs`, `murs-cartoon` et `surfaces` (`kind: walls` dans `catalog.json`).
 
 ## Esprit anime (`esprit-anime`)
 
-Images générées par IA pour Cadre Galerie, d'après des prompts d'ambiance : aucun personnage, aucune œuvre, marque ou studio cité ou imité. Tableaux (`kind: art`), 12 décors en paysage (2000 × 1125).
+Images générées par IA pour FrameWall, d'après des prompts d'ambiance : aucun personnage, aucune œuvre, marque ou studio cité ou imité. Tableaux (`kind: art`), 12 décors en paysage (2000 × 1125).
 
 ## Affiches de films imaginaires (`affiches-de-films`)
 
-Images générées par IA pour Cadre Galerie : des films inventés (titres, monstre, personnages), sans acteur, studio, marque ou œuvre existante cités ou imités. Tableaux (`kind: art`), 10 affiches en portrait. Le genre du film est dans le champ `artist`.
+Images générées par IA pour FrameWall : des films inventés (titres, monstre, personnages), sans acteur, studio, marque ou œuvre existante cités ou imités. Tableaux (`kind: art`), 10 affiches en portrait. Le genre du film est dans le champ `artist`.
 
 Tous les packs générés par IA ont `"ai": true` dans `catalog.json` : l'appli l'indique sur la carte du pack et sous chaque image en grand.
 
