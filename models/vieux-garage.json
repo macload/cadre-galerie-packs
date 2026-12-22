@@ -1,0 +1,58 @@
+{
+ "name": "Vieux garage",
+ "wall": "murs-de-course/02-vieux-garage.jpg",
+ "blocks": [
+  {
+   "x": 0.07,
+   "y": 0.265,
+   "w": 0.86,
+   "h": 0.235,
+   "config": {
+    "arrangement": "SINGLE",
+    "frame": "GALLERY",
+    "frameColor": "WALNUT",
+    "matColor": "CREAM",
+    "finish": "WOOD",
+    "shape": "RECT",
+    "honeycomb": true,
+    "depth": 1,
+    "interval": 60,
+    "shuffle": true,
+    "margin": 0,
+    "frameWidth": 8,
+    "matWidth": 8,
+    "corner": 0
+   },
+   "images": [
+    "grand-prix/02-virage-au-bord-de-la-mer.jpg",
+    "grand-prix/06-le-garage-avant-la-course.jpg",
+    "grand-prix/05-duel-dans-la-foret.jpg"
+   ]
+  },
+  {
+   "x": 0.27,
+   "y": 0.53,
+   "w": 0.46,
+   "h": 0.27,
+   "config": {
+    "arrangement": "SINGLE",
+    "frame": "GALLERY",
+    "frameColor": "WALNUT",
+    "matColor": "CREAM",
+    "finish": "WOOD",
+    "shape": "RECT",
+    "honeycomb": true,
+    "depth": 1,
+    "interval": 60,
+    "shuffle": true,
+    "margin": 0,
+    "frameWidth": 8,
+    "matWidth": 8,
+    "corner": 0
+   },
+   "images": [
+    "grand-prix/09-le-virage-en-epingle.jpg"
+   ]
+  }
+ ]
+}

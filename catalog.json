@@ -196,6 +196,19 @@
    "ai": true
   },
   {
+   "id": "grand-prix",
+   "name": "Grand Prix",
+   "desc": "Départs sous la pluie, stands de nuit, corniches ensoleillées : la course automobile des années 50 à aujourd'hui, avec des monoplaces inventées.",
+   "count": 10,
+   "size": 5577995,
+   "free": true,
+   "version": 1,
+   "cover": "grand-prix/thumbs/01-depart-sous-la-pluie.jpg",
+   "index": "grand-prix.json",
+   "kind": "art",
+   "ai": true
+  },
+  {
    "id": "murs",
    "kind": "walls",
    "name": "Murs",
@@ -232,6 +245,19 @@
    "version": 1,
    "cover": "surfaces/thumbs/01-liege.jpg",
    "index": "surfaces.json",
+   "ai": true
+  },
+  {
+   "id": "murs-de-course",
+   "name": "Murs de course",
+   "desc": "Un stand moderne anthracite et un vieux garage en briques peintes, pour accompagner le pack Grand Prix.",
+   "count": 2,
+   "size": 523497,
+   "free": true,
+   "version": 1,
+   "cover": "murs-de-course/thumbs/01-paddock.jpg",
+   "index": "murs-de-course.json",
+   "kind": "walls",
    "ai": true
   }
  ]

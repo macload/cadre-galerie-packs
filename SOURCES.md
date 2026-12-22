@@ -388,3 +388,7 @@ Tous les packs générés par IA ont `"ai": true` dans `catalog.json` : l'appli 
 - Les Phases de la Lune — Andreas Cellarius, 1660 · Public domain · https://commons.wikimedia.org/wiki/File:Typus_selenographicus_Lunae_phases_et_aspectus_varios_adumbrans_-_CBT_5870173.jpg
 - La Taille des astres — Andreas Cellarius, 1660 · Public domain · https://commons.wikimedia.org/wiki/File:Corporum_coelestium_magnitudines_-_CBT_5869938.jpg
 - Les Orbites des planètes — Andreas Cellarius, 1660 · Public domain · https://commons.wikimedia.org/wiki/File:Orbium_planetarum_Terram_complectentium_scenographia_-_CBT_5869591.jpg
+
+## Grand Prix (`grand-prix`) et Murs de course (`murs-de-course`)
+
+Images générées par IA pour FrameWall. Voitures, circuits et pilotes inventés : aucune marque, écurie, course ou personne réelle citée. Dix tableaux (`kind: art`, paysage 2000 × 1125 et portrait 1500 × 2000) et deux fonds d'écran (`kind: walls`). Retouches : fausses inscriptions effacées, couleurs de deux voitures changées.

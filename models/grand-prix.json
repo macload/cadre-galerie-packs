@@ -1,0 +1,64 @@
+{
+ "name": "Grand Prix",
+ "wall": "murs-de-course/01-paddock.jpg",
+ "blocks": [
+  {
+   "x": 0.04,
+   "y": 0.265,
+   "w": 0.92,
+   "h": 0.2,
+   "config": {
+    "arrangement": "TRIPTYCH",
+    "frame": "GALLERY",
+    "frameColor": "WHITE",
+    "matColor": "OFF_WHITE",
+    "finish": "FLAT",
+    "shape": "RECT",
+    "honeycomb": true,
+    "depth": 1,
+    "interval": 60,
+    "shuffle": true,
+    "margin": 0,
+    "frameWidth": 4,
+    "matWidth": 6,
+    "corner": 0
+   },
+   "images": [
+    "grand-prix/07-le-drapeau-a-damier.jpg",
+    "grand-prix/08-vue-du-ciel.jpg",
+    "grand-prix/10-la-roue.jpg",
+    "grand-prix/09-le-virage-en-epingle.jpg"
+   ]
+  },
+  {
+   "x": 0.04,
+   "y": 0.5,
+   "w": 0.92,
+   "h": 0.26,
+   "config": {
+    "arrangement": "SINGLE",
+    "frame": "GALLERY",
+    "frameColor": "WHITE",
+    "matColor": "OFF_WHITE",
+    "finish": "FLAT",
+    "shape": "RECT",
+    "honeycomb": true,
+    "depth": 1,
+    "interval": 60,
+    "shuffle": true,
+    "margin": 0,
+    "frameWidth": 4,
+    "matWidth": 6,
+    "corner": 0
+   },
+   "images": [
+    "grand-prix/04-pleine-vitesse-au-couchant.jpg",
+    "grand-prix/01-depart-sous-la-pluie.jpg",
+    "grand-prix/03-les-stands-la-nuit.jpg",
+    "grand-prix/05-duel-dans-la-foret.jpg",
+    "grand-prix/02-virage-au-bord-de-la-mer.jpg",
+    "grand-prix/06-le-garage-avant-la-course.jpg"
+   ]
+  }
+ ]
+}
