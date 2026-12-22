@@ -7,7 +7,7 @@
    "packs": "Impressionnistes · Murs",
    "preview": "models/musee-impressionniste.jpg",
    "file": "models/musee-impressionniste.json",
-   "version": 2
+   "version": 3
   },
   {
    "id": "cinema-retro",
@@ -16,7 +16,7 @@
    "packs": "Affiches de films imaginaires · Murs",
    "preview": "models/cinema-retro.jpg",
    "file": "models/cinema-retro.json",
-   "version": 1
+   "version": 2
   },
   {
    "id": "esprit-anime",
@@ -25,7 +25,7 @@
    "packs": "Esprit anime · Murs cartoon",
    "preview": "models/esprit-anime.jpg",
    "file": "models/esprit-anime.json",
-   "version": 1
+   "version": 2
   },
   {
    "id": "japon",
@@ -34,16 +34,16 @@
    "packs": "Estampes japonaises · Murs",
    "preview": "models/japon.jpg",
    "file": "models/japon.json",
-   "version": 1
+   "version": 2
   },
   {
    "id": "nuit-etoilee",
    "name": "Nuit étoilée",
-   "desc": "Un pêle-mêle de Van Gogh en cadres dorés sur un mur bleu nuit : tournesols, iris, cafés et nuits étoilées.",
+   "desc": "Un pêle-mêle et un nid d'abeille de Van Gogh en cadres dorés sur un mur bleu nuit : tournesols, iris, cafés et nuits étoilées.",
    "packs": "Van Gogh · Murs",
    "preview": "models/nuit-etoilee.jpg",
    "file": "models/nuit-etoilee.json",
-   "version": 1
+   "version": 2
   },
   {
    "id": "minimal-abstrait",
@@ -52,16 +52,16 @@
    "packs": "Art abstrait · Murs",
    "preview": "models/minimal-abstrait.jpg",
    "file": "models/minimal-abstrait.json",
-   "version": 1
+   "version": 2
   },
   {
    "id": "cabinet-de-curiosites",
    "name": "Cabinet de curiosités",
-   "desc": "Les machines volantes de Léonard et les cartes du ciel de Cellarius, en pêle-mêle doré sur un mur en noyer.",
+   "desc": "Les dessins de Léonard dans un grand cadre doré, et les cartes du ciel de Cellarius en cadres ronds, sur un mur en noyer.",
    "packs": "Carnets de Léonard · Cartes du ciel · Murs",
    "preview": "models/cabinet-de-curiosites.jpg",
    "file": "models/cabinet-de-curiosites.json",
-   "version": 1
+   "version": 2
   },
   {
    "id": "l-or-de-klimt",
@@ -70,7 +70,7 @@
    "packs": "Klimt & Mucha · Murs",
    "preview": "models/l-or-de-klimt.jpg",
    "file": "models/l-or-de-klimt.json",
-   "version": 1
+   "version": 2
   },
   {
    "id": "grand-prix",
@@ -79,7 +79,7 @@
    "packs": "Grand Prix · Murs",
    "preview": "models/grand-prix.jpg",
    "file": "models/grand-prix.json",
-   "version": 1
+   "version": 2
   },
   {
    "id": "vieux-garage",
@@ -88,7 +88,7 @@
    "packs": "Grand Prix · Murs",
    "preview": "models/vieux-garage.jpg",
    "file": "models/vieux-garage.json",
-   "version": 1
+   "version": 2
   }
  ]
 }

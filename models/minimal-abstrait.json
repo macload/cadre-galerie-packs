@@ -18,7 +18,8 @@
     "depth": 0,
     "interval": 60,
     "shuffle": true,
-    "margin": 0
+    "margin": 0,
+    "corner": 0
    },
    "images": [
     "art-abstrait/11-composition-ii-en-rouge-bleu-et-jaune.jpg",
@@ -51,7 +52,8 @@
     "depth": 0,
     "interval": 60,
     "shuffle": true,
-    "margin": 0
+    "margin": 0,
+    "corner": 0
    },
    "images": [
     "art-abstrait/13-composition-vii.jpg",

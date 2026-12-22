@@ -4,9 +4,9 @@
  "blocks": [
   {
    "x": 0.04,
-   "y": 0.27,
+   "y": 0.262,
    "w": 0.92,
-   "h": 0.56,
+   "h": 0.27,
    "config": {
     "arrangement": "COLLAGE",
     "frame": "GALLERY",
@@ -23,25 +23,55 @@
    "images": [
     "van-gogh/01-la-nuit-etoilee.jpg",
     "van-gogh/02-les-tournesols.jpg",
-    "van-gogh/05-terrasse-du-cafe-le-soir.jpg",
     "van-gogh/04-les-iris.jpg",
-    "van-gogh/13-route-avec-un-cypres-et-une-etoile.jpg",
+    "van-gogh/05-terrasse-du-cafe-le-soir.jpg",
     "van-gogh/06-amandier-en-fleurs.jpg",
-    "van-gogh/07-nuit-etoilee-sur-le-rhone.jpg",
+    "van-gogh/13-route-avec-un-cypres-et-une-etoile.jpg",
+    "van-gogh/12-l-eglise-d-auvers-sur-oise.jpg",
     "van-gogh/03-la-chambre.jpg",
+    "van-gogh/14-les-cypres.jpg",
+    "van-gogh/07-nuit-etoilee-sur-le-rhone.jpg",
+    "van-gogh/24-autoportrait-au-chapeau-de-paille.jpg",
     "van-gogh/08-champ-de-ble-aux-corbeaux.jpg",
+    "van-gogh/25-autoportrait.jpg",
+    "van-gogh/26-le-pere-tanguy.jpg"
+   ]
+  },
+  {
+   "x": 0.14,
+   "y": 0.55,
+   "w": 0.72,
+   "h": 0.27,
+   "config": {
+    "frame": "GALLERY",
+    "frameColor": "GOLD",
+    "matColor": "CREAM",
+    "finish": "METAL",
+    "shape": "HEX",
+    "honeycomb": true,
+    "depth": 1,
+    "interval": 60,
+    "shuffle": true,
+    "margin": 0,
+    "arrangement": "CUSTOM",
+    "gridCols": 3,
+    "gridRows": 3,
+    "frameWidth": 4,
+    "matWidth": 3
+   },
+   "images": [
     "van-gogh/09-le-cafe-de-nuit.jpg",
     "van-gogh/10-la-maison-jaune.jpg",
     "van-gogh/11-la-vigne-rouge.jpg",
-    "van-gogh/12-l-eglise-d-auvers-sur-oise.jpg",
-    "van-gogh/14-les-cypres.jpg",
     "van-gogh/15-champ-de-ble-avec-cypres.jpg",
     "van-gogh/17-pechers-en-fleurs.jpg",
+    "van-gogh/20-le-semeur-au-soleil-couchant.jpg",
+    "van-gogh/23-le-pont-de-langlois.jpg",
     "van-gogh/18-barques-aux-saintes-maries.jpg",
     "van-gogh/19-la-moisson.jpg",
-    "van-gogh/20-le-semeur-au-soleil-couchant.jpg",
     "van-gogh/22-la-meridienne.jpg",
-    "van-gogh/23-le-pont-de-langlois.jpg"
+    "van-gogh/27-la-mousme.jpg",
+    "van-gogh/28-le-facteur-roulin.jpg"
    ]
   }
  ]
