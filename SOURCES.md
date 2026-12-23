@@ -508,3 +508,62 @@ Manuscrits du VIIIe au XVIe siècle.
 ## Grand Prix (`grand-prix`)
 
 Images générées par IA pour FrameWall. Voitures, circuits et pilotes inventés : aucune marque, écurie, course ou personne réelle citée. Dix tableaux (`kind: art`, paysage 2000 × 1125 et portrait 1500 × 2000) ; les deux murs assortis, Paddock et Vieux garage, sont dans `murs`. Retouches : fausses inscriptions effacées, couleurs de deux voitures changées.
+
+## William Morris
+
+Motifs recadrés : lisières, bords et fonds de photo enlevés.
+
+- Le Voleur de fraises (Strawberry Thief) — William Morris, 1883 · CC0 · https://commons.wikimedia.org/wiki/File:Clevelandart_1937.696.jpg
+- Rameaux de saule (Willow Bough) — William Morris, 1887 · CC0 · https://commons.wikimedia.org/wiki/File:Willow_Bough_MET_DP306734.jpg
+- Pimprenelle (Pimpernel) — William Morris, 1876 · Public domain · https://commons.wikimedia.org/wiki/File:William_Morris_-_%22Pimpernel%22_-_Google_Art_Project.jpg
+- Le Treillage (Trellis) — William Morris, 1864 · CC0 · https://commons.wikimedia.org/wiki/File:Trellis_MET_DT255077.jpg
+- Prunellier (Blackthorn) — William Morris, 1892 · CC0 · https://commons.wikimedia.org/wiki/File:Blackthorn_MET_DP306737.jpg
+- Fruits et Grenades (Fruit) — William Morris, v. 1866 · CC0 · https://commons.wikimedia.org/wiki/File:Fruit_or_Pomegranate_MET_DP109416.jpg
+- Fruits sur fond sombre (Fruit) — William Morris, v. 1866 · Public domain · https://commons.wikimedia.org/wiki/File:Sidewall%2C_Fruit%2C_1862_%28CH_18340051-2%29.jpg
+- Jasmin (Jasmine) — William Morris, 1872 · CC0 · https://commons.wikimedia.org/wiki/File:Jasmine_MET_DP162308.jpg
+- Souci (Marigold) — William Morris, 1875 · CC0 · https://commons.wikimedia.org/wiki/File:Marigold_MET_DP306733.jpg
+- Les Oiseaux (Bird) — William Morris, 1878 · CC0 · https://commons.wikimedia.org/wiki/File:Bird_MET_DP-14636-033.jpg
+- Paon et Dragon (Peacock and Dragon) — William Morris, 1878 · Public domain · https://commons.wikimedia.org/wiki/File:Designed_by_William_Morris_-_Panel_Entitled_%22Peacock_and_Dragon%22_-_Google_Art_Project.jpg
+- Frère Lapin (Brer Rabbit) — William Morris, 1882 · Public domain · https://commons.wikimedia.org/wiki/File:Designed_by_William_Morris%2C_British_-_Printed_Textile-_Brer_Rabbit_-_Google_Art_Project.jpg
+- Jardin de fleurs (Flower Garden) — William Morris, 1879 · CC0 · https://commons.wikimedia.org/wiki/File:%22Flower_Garden%22_MET_DP-14636-027.jpg
+- Violette et Ancolie — William Morris, 1883 · CC0 · https://commons.wikimedia.org/wiki/File:Violet_and_Columbine_MET_DP-14636-035.jpg
+- Rose et Lys (Rose and Lily) — Morris & Co., v. 1893 · CC0 · https://commons.wikimedia.org/wiki/File:Rose_and_Lily_MET_DP-14636-030.jpg
+- Kennet, soie tissée — William Morris, 1883 · CC0 · https://commons.wikimedia.org/wiki/File:Kennet_MET_DP-14636-024.jpg
+- Fritillaire (Snakeshead) — William Morris, 1876 · CC0 · https://commons.wikimedia.org/wiki/File:Clevelandart_1937.695.jpg
+- Chèvrefeuille (Honeysuckle) — William Morris, 1876 · CC0 · https://commons.wikimedia.org/wiki/File:Clevelandart_1937.697.jpg
+- Kennet, coton imprimé — William Morris, 1883 · CC0 · https://commons.wikimedia.org/wiki/File:Clevelandart_1937.698.jpg
+- Rose — William Morris, 1883 · Public domain · https://commons.wikimedia.org/wiki/File:Textile%2C_%27Rose%27_LACMA_M.2003.159.1.jpg
+- Cray — William Morris, 1884 · Public domain · https://commons.wikimedia.org/wiki/File:132_Cray_Yellow_VA.jpg
+- Evenlode — William Morris, 1883 · Public domain · https://commons.wikimedia.org/wiki/File:Morris_Evenlode_printed_textile.jpg
+- Jonquille (Daffodil) — John Henry Dearle, pour Morris & Co., 1891 · Public domain · https://commons.wikimedia.org/wiki/File:Textile%2C_Daffodil%2C_1891_%28CH_18340085%29.jpg
+- Avon — John Henry Dearle, pour Morris & Co., 1887 · Public domain · https://commons.wikimedia.org/wiki/File:Avon_V%26A_T.598-1919.jpg
+- Cherwell — John Henry Dearle, pour Morris & Co., 1887 · Public domain · https://commons.wikimedia.org/wiki/File:Cherwell_V%26A_T.62-1946.jpg
+- La Forêt aux biches (Greenery) — John Henry Dearle, pour Morris & Co., 1892 · Public domain · https://commons.wikimedia.org/wiki/File:John_Henry_Dearle_for_Morris_%26_Co._-_Tapestry-_Greenery_-_Google_Art_Project.jpg
+- Angeli Ministrantes — Morris & Co., d'après Burne-Jones, 1894 · Public domain · https://commons.wikimedia.org/wiki/File:Dearle%2C_John_Henry_-_Angeli_Ministrantes_-_Google_Art_Project.jpg
+- Portière à l'acanthe — Morris & Co., v. 1890 · Public domain · https://commons.wikimedia.org/wiki/File:Morris_%26_COMPANY%2C_London_-_Acanthus_porti%C3%A8re_-_Google_Art_Project.jpg
+- Couronne de roses — Morris & Co., v. 1890 · Public domain · https://commons.wikimedia.org/wiki/File:Rose_Wreath_%28Cooper_Hewitt%29.jpg
+- Cygnes, Joncs et Iris — Walter Crane, 1875 · Public domain · https://commons.wikimedia.org/wiki/File:Swan_and_Rush_and_Iris_wallpaper_Walter_Crane.jpg
+- Le Jardin aux paons — Walter Crane, 1889 · Public domain · https://commons.wikimedia.org/wiki/File:Sidewall%2C_The_Peacock_Garden%2C_1889_%28CH_18496591%29.jpg
+- Les Aras (Macaw) — Walter Crane, 1908 · Public domain · https://commons.wikimedia.org/wiki/File:Sidewall%2C_Macaw%2C_1908_%28CH_18562395-2%29.jpg
+- L'Oranger — Walter Crane, 1902 · Public domain · https://commons.wikimedia.org/wiki/File:Sidewall%2C_The_Orange_Tree%2C_1902_%28CH_18562375-2%29.jpg
+- Dragon bleu — William De Morgan, fin du XIXe siècle · Public domain · https://commons.wikimedia.org/wiki/File:William_De_Morgan_-_Blue_Dragon_-_1872-1904.jpg
+- Le Fauve et le Serpent — William De Morgan, fin du XIXe siècle · Public domain · https://commons.wikimedia.org/wiki/File:De_Morgan%2C_William_-_tile_-_Google_Art_Project.jpg
+- Treillage de roses — Attribué à William De Morgan, v. 1882-1888 · Public domain · https://commons.wikimedia.org/wiki/File:Rose_Trellis_Tile%2C_1882%E2%80%9388_%28CH_18394175-2%29.jpg
+- Œillets et Rinceaux — William De Morgan, v. 1898-1907 · Public domain · https://commons.wikimedia.org/wiki/File:Tile_%28England%29%2C_1898%E2%80%931907_%28CH_18394173-2%29.jpg
+- Palmette persane — William De Morgan, v. 1888-1898 · Public domain · https://commons.wikimedia.org/wiki/File:Tile_%28England%29%2C_1888%E2%80%9398_%28CH_18394169%29.jpg
+- Fleur persane — William De Morgan, v. 1888-1898 · Public domain · https://commons.wikimedia.org/wiki/File:Tile_%28England%29%2C_ca._1888%E2%80%9398_%28CH_18394171%29.jpg
+- Marguerites — Attribué à William De Morgan, v. 1888-1898 · Public domain · https://commons.wikimedia.org/wiki/File:Tile_%28England%29%2C_1888%E2%80%9398_%28CH_18394177-2%29.jpg
+- Le Cheval et les Canards — William De Morgan, fin du XIXe siècle · Public domain · https://commons.wikimedia.org/wiki/File:Tile_%28England%29%2C_mid-19th%E2%80%93early_20th_century_%28CH_18394167-2%29.jpg
+- Panneau pour un paquebot — William De Morgan, v. 1882-1900 · photo 14GTR · CC0 · https://commons.wikimedia.org/wiki/File:Tile_panel_for_a_P%26O_ship%2C_V%26A_London_02.jpg
+
+## Papiers peints
+
+Motifs recadrés à la forme d’un écran de téléphone.
+
+- Prunellier (Blackthorn) — William Morris, 1892 · CC0 · https://commons.wikimedia.org/wiki/File:Blackthorn_MET_DP306737.jpg
+- Rameaux de saule (Willow Bough) — William Morris, 1887 · CC0 · https://commons.wikimedia.org/wiki/File:Willow_Bough_MET_DP306734.jpg
+- Fruits sur fond sombre (Fruit) — William Morris, v. 1866 · Public domain · https://commons.wikimedia.org/wiki/File:Sidewall%2C_Fruit%2C_1862_%28CH_18340051-2%29.jpg
+- Le Treillage (Trellis) — William Morris, 1864 · CC0 · https://commons.wikimedia.org/wiki/File:Trellis_MET_DT255077.jpg
+- Pimprenelle (Pimpernel) — William Morris, 1876 · Public domain · https://commons.wikimedia.org/wiki/File:William_Morris_-_%22Pimpernel%22_-_Google_Art_Project.jpg
+- Souci (Marigold) — William Morris, 1875 · CC0 · https://commons.wikimedia.org/wiki/File:Marigold_MET_DP306733.jpg
+- L'Oranger — Walter Crane, 1902 · Public domain · https://commons.wikimedia.org/wiki/File:Sidewall%2C_The_Orange_Tree%2C_1902_%28CH_18562375-2%29.jpg

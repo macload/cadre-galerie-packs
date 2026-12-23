@@ -1,0 +1,74 @@
+{
+ "name": "Jardin anglais",
+ "wall": "papiers-peints/01-prunellier.jpg",
+ "blocks": [
+  {
+   "x": 0.07,
+   "y": 0.265,
+   "w": 0.86,
+   "h": 0.215,
+   "config": {
+    "frame": "GALLERY",
+    "frameColor": "WALNUT",
+    "finish": "WOOD",
+    "honeycomb": false,
+    "depth": 1,
+    "interval": 60,
+    "shuffle": true,
+    "margin": 0,
+    "frameWidth": 6,
+    "matWidth": 5,
+    "matColor": "CREAM",
+    "arrangement": "SINGLE",
+    "shape": "RECT",
+    "corner": 0
+   },
+   "images": [
+    "william-morris/34-dragon-bleu.jpg",
+    "william-morris/10-les-oiseaux.jpg",
+    "william-morris/30-cygnes-joncs-et-iris.jpg",
+    "william-morris/26-la-foret-aux-biches.jpg",
+    "william-morris/35-le-fauve-et-le-serpent.jpg",
+    "william-morris/31-le-jardin-aux-paons.jpg"
+   ]
+  },
+  {
+   "x": 0.07,
+   "y": 0.5,
+   "w": 0.86,
+   "h": 0.29,
+   "config": {
+    "frame": "GALLERY",
+    "frameColor": "WALNUT",
+    "finish": "WOOD",
+    "honeycomb": false,
+    "depth": 1,
+    "interval": 60,
+    "shuffle": true,
+    "margin": 0,
+    "frameWidth": 6,
+    "matWidth": 5,
+    "matColor": "CREAM",
+    "arrangement": "CUSTOM",
+    "gridCols": 3,
+    "gridRows": 2,
+    "shape": "RECT",
+    "corner": 0
+   },
+   "images": [
+    "william-morris/38-palmette-persane.jpg",
+    "william-morris/36-treillage-de-roses.jpg",
+    "william-morris/41-le-cheval-et-les-canards.jpg",
+    "william-morris/40-marguerites.jpg",
+    "william-morris/39-fleur-persane.jpg",
+    "william-morris/37-oeillets-et-rinceaux.jpg",
+    "william-morris/29-couronne-de-roses.jpg",
+    "william-morris/15-rose-et-lys.jpg",
+    "william-morris/09-souci.jpg",
+    "william-morris/20-rose.jpg",
+    "william-morris/33-l-oranger.jpg",
+    "william-morris/24-avon.jpg"
+   ]
+  }
+ ]
+}

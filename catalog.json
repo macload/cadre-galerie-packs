@@ -150,6 +150,25 @@
    "zipSha": "764bc4d60fa063ea612578974916258256fed300a59e76aff33d571adc4f5f87"
   },
   {
+   "id": "william-morris",
+   "name": "William Morris",
+   "desc": "Le Voleur de fraises, Willow Bough, Pimpernel : les papiers peints et tissus de Morris, les paons de Walter Crane et les carreaux de William De Morgan.",
+   "count": 42,
+   "size": 32297587,
+   "free": true,
+   "version": 1,
+   "cover": "william-morris/thumbs/01-le-voleur-de-fraises.jpg",
+   "index": "william-morris.json",
+   "kind": "art",
+   "cats": [
+    "Motifs",
+    "Nature"
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/william-morris-1.zip",
+   "zipBytes": 32310641,
+   "zipSha": "9f708afa4a04ea3e6b2bd765a8d7a0f6f8a6c16963cc9e53cb3893b1e77e7a46"
+  },
+  {
    "id": "maitres-hollandais",
    "name": "Maîtres hollandais",
    "desc": "La Jeune Fille à la perle, La Laitière, La Ronde de nuit : Vermeer, Rembrandt et Frans Hals, la lumière du Siècle d'or.",
@@ -390,6 +409,24 @@
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/murs-3.zip",
    "zipBytes": 3850127,
    "zipSha": "35a93d93dba4e734697a8f5cfba0a8dc88e206bc7c463b35fc27bcba4c3398f6"
+  },
+  {
+   "id": "papiers-peints",
+   "name": "Papiers peints",
+   "desc": "Sept motifs de William Morris et de Walter Crane, en haute définition, à poser derrière tes cadres.",
+   "count": 7,
+   "size": 5434006,
+   "free": true,
+   "version": 1,
+   "cover": "papiers-peints/thumbs/01-prunellier.jpg",
+   "index": "papiers-peints.json",
+   "kind": "walls",
+   "cats": [
+    "Motifs"
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/papiers-peints-1.zip",
+   "zipBytes": 5436146,
+   "zipSha": "f174469de4497b212855041fa62a85334a97774d9a8db2a0bec00838e5f17eae"
   },
   {
    "id": "murs-cartoon",

@@ -10,6 +10,15 @@
    "version": 1
   },
   {
+   "id": "jardin-anglais",
+   "name": "Jardin anglais",
+   "desc": "Un dragon bleu et six carreaux de céramique dans des cadres en noyer, sur un papier peint fleuri de William Morris.",
+   "packs": "William Morris · Papiers peints",
+   "preview": "models/jardin-anglais.jpg",
+   "file": "models/jardin-anglais.json",
+   "version": 1
+  },
+  {
    "id": "musee-impressionniste",
    "name": "Musée impressionniste",
    "desc": "Un triptyque et un nid d'abeille sur un mur blanc au soleil : Monet, Renoir, Degas, Pissarro, Cézanne.",

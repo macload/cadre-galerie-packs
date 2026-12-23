@@ -1,0 +1,93 @@
+[
+ {
+  "file": "papiers-peints/01-prunellier.jpg",
+  "thumb": "papiers-peints/thumbs/01-prunellier.jpg",
+  "title": "Prunellier (Blackthorn)",
+  "artist": "William Morris",
+  "year": "1892",
+  "w": 1152,
+  "h": 2560,
+  "source": "https://commons.wikimedia.org/wiki/File:Blackthorn_MET_DP306737.jpg",
+  "license": "CC0",
+  "bytes": 647530,
+  "tbytes": 16381
+ },
+ {
+  "file": "papiers-peints/02-rameaux-de-saule.jpg",
+  "thumb": "papiers-peints/thumbs/02-rameaux-de-saule.jpg",
+  "title": "Rameaux de saule (Willow Bough)",
+  "artist": "William Morris",
+  "year": "1887",
+  "w": 1152,
+  "h": 2560,
+  "source": "https://commons.wikimedia.org/wiki/File:Willow_Bough_MET_DP306734.jpg",
+  "license": "CC0",
+  "bytes": 625768,
+  "tbytes": 16122
+ },
+ {
+  "file": "papiers-peints/03-fruits-sur-fond-sombre.jpg",
+  "thumb": "papiers-peints/thumbs/03-fruits-sur-fond-sombre.jpg",
+  "title": "Fruits sur fond sombre (Fruit)",
+  "artist": "William Morris",
+  "year": "v. 1866",
+  "w": 1152,
+  "h": 2560,
+  "source": "https://commons.wikimedia.org/wiki/File:Sidewall%2C_Fruit%2C_1862_%28CH_18340051-2%29.jpg",
+  "license": "Public domain",
+  "bytes": 761783,
+  "tbytes": 17096
+ },
+ {
+  "file": "papiers-peints/04-le-treillage.jpg",
+  "thumb": "papiers-peints/thumbs/04-le-treillage.jpg",
+  "title": "Le Treillage (Trellis)",
+  "artist": "William Morris",
+  "year": "1864",
+  "w": 1152,
+  "h": 2560,
+  "source": "https://commons.wikimedia.org/wiki/File:Trellis_MET_DT255077.jpg",
+  "license": "CC0",
+  "bytes": 683040,
+  "tbytes": 16781
+ },
+ {
+  "file": "papiers-peints/05-pimprenelle.jpg",
+  "thumb": "papiers-peints/thumbs/05-pimprenelle.jpg",
+  "title": "Pimprenelle (Pimpernel)",
+  "artist": "William Morris",
+  "year": "1876",
+  "w": 1152,
+  "h": 2560,
+  "source": "https://commons.wikimedia.org/wiki/File:William_Morris_-_%22Pimpernel%22_-_Google_Art_Project.jpg",
+  "license": "Public domain",
+  "bytes": 656234,
+  "tbytes": 15483
+ },
+ {
+  "file": "papiers-peints/06-souci.jpg",
+  "thumb": "papiers-peints/thumbs/06-souci.jpg",
+  "title": "Souci (Marigold)",
+  "artist": "William Morris",
+  "year": "1875",
+  "w": 1151,
+  "h": 2560,
+  "source": "https://commons.wikimedia.org/wiki/File:Marigold_MET_DP306733.jpg",
+  "license": "CC0",
+  "bytes": 1301817,
+  "tbytes": 22784
+ },
+ {
+  "file": "papiers-peints/07-l-oranger.jpg",
+  "thumb": "papiers-peints/thumbs/07-l-oranger.jpg",
+  "title": "L'Oranger",
+  "artist": "Walter Crane",
+  "year": "1902",
+  "w": 1152,
+  "h": 2560,
+  "source": "https://commons.wikimedia.org/wiki/File:Sidewall%2C_The_Orange_Tree%2C_1902_%28CH_18562375-2%29.jpg",
+  "license": "Public domain",
+  "bytes": 636815,
+  "tbytes": 16372
+ }
+]
