@@ -11,7 +11,10 @@
    "version": 1,
    "cover": "impressionnistes/thumbs/01-impression-soleil-levant.jpg",
    "index": "impressionnistes.json",
-   "kind": "art"
+   "kind": "art",
+   "cats": [
+    "Peinture"
+   ]
   },
   {
    "id": "estampes-japonaises",
@@ -23,7 +26,11 @@
    "version": 1,
    "cover": "estampes-japonaises/thumbs/01-la-grande-vague-de-kanagawa.jpg",
    "index": "estampes-japonaises.json",
-   "kind": "art"
+   "kind": "art",
+   "cats": [
+    "Estampes",
+    "Nature"
+   ]
   },
   {
    "id": "botanique",
@@ -35,7 +42,11 @@
    "version": 1,
    "cover": "botanique/thumbs/01-rose-de-provence.jpg",
    "index": "botanique.json",
-   "kind": "art"
+   "kind": "art",
+   "cats": [
+    "Nature",
+    "Dessin"
+   ]
   },
   {
    "id": "leonard-peintre",
@@ -47,7 +58,10 @@
    "version": 1,
    "cover": "leonard-peintre/thumbs/01-la-joconde.jpg",
    "index": "leonard-peintre.json",
-   "kind": "art"
+   "kind": "art",
+   "cats": [
+    "Peinture"
+   ]
   },
   {
    "id": "carnets-de-leonard",
@@ -59,7 +73,10 @@
    "version": 1,
    "cover": "carnets-de-leonard/thumbs/01-homme-de-vitruve.jpg",
    "index": "carnets-de-leonard.json",
-   "kind": "art"
+   "kind": "art",
+   "cats": [
+    "Dessin"
+   ]
   },
   {
    "id": "van-gogh",
@@ -71,7 +88,10 @@
    "version": 1,
    "cover": "van-gogh/thumbs/01-la-nuit-etoilee.jpg",
    "index": "van-gogh.json",
-   "kind": "art"
+   "kind": "art",
+   "cats": [
+    "Peinture"
+   ]
   },
   {
    "id": "art-nouveau",
@@ -83,7 +103,11 @@
    "version": 1,
    "cover": "art-nouveau/thumbs/01-le-baiser.jpg",
    "index": "art-nouveau.json",
-   "kind": "art"
+   "kind": "art",
+   "cats": [
+    "Peinture",
+    "Affiches"
+   ]
   },
   {
    "id": "maitres-hollandais",
@@ -95,7 +119,10 @@
    "version": 1,
    "cover": "maitres-hollandais/thumbs/01-la-jeune-fille-a-la-perle.jpg",
    "index": "maitres-hollandais.json",
-   "kind": "art"
+   "kind": "art",
+   "cats": [
+    "Peinture"
+   ]
   },
   {
    "id": "renaissance-italienne",
@@ -107,7 +134,10 @@
    "version": 1,
    "cover": "renaissance-italienne/thumbs/01-la-naissance-de-venus.jpg",
    "index": "renaissance-italienne.json",
-   "kind": "art"
+   "kind": "art",
+   "cats": [
+    "Peinture"
+   ]
   },
   {
    "id": "paysages-romantiques",
@@ -119,7 +149,11 @@
    "version": 1,
    "cover": "paysages-romantiques/thumbs/01-le-voyageur-contemplant-une-mer-de-nuage.jpg",
    "index": "paysages-romantiques.json",
-   "kind": "art"
+   "kind": "art",
+   "cats": [
+    "Peinture",
+    "Nature"
+   ]
   },
   {
    "id": "belle-epoque",
@@ -131,7 +165,10 @@
    "version": 1,
    "cover": "belle-epoque/thumbs/01-moulin-rouge-la-goulue.jpg",
    "index": "belle-epoque.json",
-   "kind": "art"
+   "kind": "art",
+   "cats": [
+    "Affiches"
+   ]
   },
   {
    "id": "art-abstrait",
@@ -143,7 +180,10 @@
    "version": 1,
    "cover": "art-abstrait/thumbs/13-composition-vii.jpg",
    "index": "art-abstrait.json",
-   "kind": "art"
+   "kind": "art",
+   "cats": [
+    "Peinture"
+   ]
   },
   {
    "id": "hokusai-manga",
@@ -155,7 +195,11 @@
    "version": 1,
    "cover": "hokusai-manga/thumbs/01-les-archers.jpg",
    "index": "hokusai-manga.json",
-   "kind": "art"
+   "kind": "art",
+   "cats": [
+    "Dessin",
+    "Estampes"
+   ]
   },
   {
    "id": "cartes-du-ciel",
@@ -167,7 +211,10 @@
    "version": 1,
    "cover": "cartes-du-ciel/thumbs/09-les-constellations-du-nord.jpg",
    "index": "cartes-du-ciel.json",
-   "kind": "art"
+   "kind": "art",
+   "cats": [
+    "Dessin"
+   ]
   },
   {
    "id": "esprit-anime",
@@ -180,7 +227,10 @@
    "cover": "esprit-anime/thumbs/01-ruelle-sous-la-pluie.jpg",
    "index": "esprit-anime.json",
    "kind": "art",
-   "ai": true
+   "ai": true,
+   "cats": [
+    "Illustration"
+   ]
   },
   {
    "id": "affiches-de-films",
@@ -193,7 +243,11 @@
    "cover": "affiches-de-films/thumbs/01-minuit-sur-le-quai.jpg",
    "index": "affiches-de-films.json",
    "kind": "art",
-   "ai": true
+   "ai": true,
+   "cats": [
+    "Affiches",
+    "Illustration"
+   ]
   },
   {
    "id": "grand-prix",
@@ -206,7 +260,10 @@
    "cover": "grand-prix/thumbs/01-depart-sous-la-pluie.jpg",
    "index": "grand-prix.json",
    "kind": "art",
-   "ai": true
+   "ai": true,
+   "cats": [
+    "Illustration"
+   ]
   },
   {
    "id": "murs",
@@ -219,7 +276,10 @@
    "version": 3,
    "cover": "murs/thumbs/01-mur-blanc-au-soleil.jpg",
    "index": "murs.json",
-   "ai": true
+   "ai": true,
+   "cats": [
+    "Réaliste"
+   ]
   },
   {
    "id": "murs-cartoon",
@@ -232,7 +292,10 @@
    "version": 1,
    "cover": "murs-cartoon/thumbs/03-jaune-pop.jpg",
    "index": "murs-cartoon.json",
-   "ai": true
+   "ai": true,
+   "cats": [
+    "Dessiné"
+   ]
   },
   {
    "id": "surfaces",
@@ -245,7 +308,10 @@
    "version": 1,
    "cover": "surfaces/thumbs/01-liege.jpg",
    "index": "surfaces.json",
-   "ai": true
+   "ai": true,
+   "cats": [
+    "Réaliste"
+   ]
   }
  ]
 }
