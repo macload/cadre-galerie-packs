@@ -1,0 +1,22 @@
+name: Zips des packs
+on:
+  push:
+    branches: [main]
+    paths: [catalog.json, .github/**]
+permissions:
+  contents: write
+concurrency: zips
+jobs:
+  zips:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir z && python3 .github/zips.py fabriquer z
+          gh release view packs >/dev/null 2>&1 || gh release create packs --title "Packs" --notes "Fichiers téléchargés par l'application FrameWall."
+          gh release view packs --json assets --jq '.assets[].name' > deja.txt
+          for f in z/*.zip; do grep -qxF "$(basename "$f")" deja.txt || gh release upload packs "$f"; done
