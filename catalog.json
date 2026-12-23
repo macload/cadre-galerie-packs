@@ -15,7 +15,10 @@
    "cats": [
     "Peinture",
     "Nature"
-   ]
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/hiver-noel-1.zip",
+   "zipBytes": 21903675,
+   "zipSha": "406fb91480d4d1658f4fcaeecd5855c765bafc24422e9066413c3bf8bd289daa"
   },
   {
    "id": "impressionnistes",
@@ -30,7 +33,10 @@
    "kind": "art",
    "cats": [
     "Peinture"
-   ]
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/impressionnistes-1.zip",
+   "zipBytes": 17904657,
+   "zipSha": "5e7beb1f3772463c941f355815e9b6a61a85b4500ffd54515546a3a6f1aaabdb"
   },
   {
    "id": "estampes-japonaises",
@@ -46,7 +52,10 @@
    "cats": [
     "Estampes",
     "Nature"
-   ]
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/estampes-japonaises-1.zip",
+   "zipBytes": 10665618,
+   "zipSha": "575ed3d13035c464c818da9c407eeb2941ff0f335c404c31ad2f2dd23228e63f"
   },
   {
    "id": "botanique",
@@ -62,7 +71,10 @@
    "cats": [
     "Nature",
     "Dessin"
-   ]
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/botanique-1.zip",
+   "zipBytes": 9675785,
+   "zipSha": "84099a3c2177ca9e25171a74acddb2dfd032d1a505602796dedb71794b42be30"
   },
   {
    "id": "leonard-peintre",
@@ -77,7 +89,10 @@
    "kind": "art",
    "cats": [
     "Peinture"
-   ]
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/leonard-peintre-1.zip",
+   "zipBytes": 8077853,
+   "zipSha": "9a9a4d277c9a997b1528e39b6b387f73df2aad8679692966b3295a0e248cddba"
   },
   {
    "id": "carnets-de-leonard",
@@ -92,7 +107,10 @@
    "kind": "art",
    "cats": [
     "Dessin"
-   ]
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/carnets-de-leonard-1.zip",
+   "zipBytes": 11533485,
+   "zipSha": "e72d023a362d30af75551c4ec7ffd2e6fcabdda54b96534113f2f88682f302ff"
   },
   {
    "id": "van-gogh",
@@ -107,7 +125,10 @@
    "kind": "art",
    "cats": [
     "Peinture"
-   ]
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/van-gogh-1.zip",
+   "zipBytes": 19122334,
+   "zipSha": "725b8c828bbf21e070fc8bd3298e202d284a9aa2090ed17114dba082a4b1a06f"
   },
   {
    "id": "art-nouveau",
@@ -123,7 +144,10 @@
    "cats": [
     "Peinture",
     "Affiches"
-   ]
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/art-nouveau-1.zip",
+   "zipBytes": 20145739,
+   "zipSha": "764bc4d60fa063ea612578974916258256fed300a59e76aff33d571adc4f5f87"
   },
   {
    "id": "maitres-hollandais",
@@ -138,7 +162,10 @@
    "kind": "art",
    "cats": [
     "Peinture"
-   ]
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/maitres-hollandais-1.zip",
+   "zipBytes": 11855592,
+   "zipSha": "dcc63f9f3514c64fb0c1c6d78a3684537c36b0207cf5b7a337c5cfb4036e6d80"
   },
   {
    "id": "sculptures-antiques",
@@ -153,7 +180,10 @@
    "kind": "art",
    "cats": [
     "Sculpture"
-   ]
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/sculptures-antiques-1.zip",
+   "zipBytes": 9990047,
+   "zipSha": "e999e6a28ffa75be0ead7843d873001243e0936464604fd17821eadd648bb464"
   },
   {
    "id": "enluminures",
@@ -169,7 +199,10 @@
    "cats": [
     "Moyen Âge",
     "Peinture"
-   ]
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/enluminures-1.zip",
+   "zipBytes": 14524318,
+   "zipSha": "6456c5c24a7b4b2b7767493efff4a1cac2cb759c9c74539446434a5054d47009"
   },
   {
    "id": "renaissance-italienne",
@@ -184,7 +217,10 @@
    "kind": "art",
    "cats": [
     "Peinture"
-   ]
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/renaissance-italienne-1.zip",
+   "zipBytes": 11498672,
+   "zipSha": "55ed5d6dd63dcc08f24b22d79209fb69e88062de346b6ea242c948a9ca297517"
   },
   {
    "id": "paysages-romantiques",
@@ -200,7 +236,10 @@
    "cats": [
     "Peinture",
     "Nature"
-   ]
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/paysages-romantiques-1.zip",
+   "zipBytes": 10956429,
+   "zipSha": "97f937007075f315dbc12ecbe896c4f1063a8345a5ae90e6310146ac0d765be7"
   },
   {
    "id": "belle-epoque",
@@ -215,7 +254,10 @@
    "kind": "art",
    "cats": [
     "Affiches"
-   ]
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/belle-epoque-1.zip",
+   "zipBytes": 8449725,
+   "zipSha": "775daad5f2255a0c0563eef4fb537b622801336b75694c01a47e2e25c4397252"
   },
   {
    "id": "art-abstrait",
@@ -230,7 +272,10 @@
    "kind": "art",
    "cats": [
     "Peinture"
-   ]
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/art-abstrait-1.zip",
+   "zipBytes": 11260709,
+   "zipSha": "2bb3595be2561d5ebaa49a712e2d8b22bdb729e770949a75376d3a3ff8b946f8"
   },
   {
    "id": "hokusai-manga",
@@ -246,7 +291,10 @@
    "cats": [
     "Dessin",
     "Estampes"
-   ]
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/hokusai-manga-1.zip",
+   "zipBytes": 10239408,
+   "zipSha": "e5afd694b9b6ba90972512a2191e49098d2601ac0f3fdd069cb9dd099e7e8d43"
   },
   {
    "id": "cartes-du-ciel",
@@ -261,7 +309,10 @@
    "kind": "art",
    "cats": [
     "Dessin"
-   ]
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/cartes-du-ciel-1.zip",
+   "zipBytes": 14281160,
+   "zipSha": "1a9ee1094c6d2bb7532a15f0f99a8670d377757e2a471df1d2f322391e8e94de"
   },
   {
    "id": "esprit-anime",
@@ -277,7 +328,10 @@
    "ai": true,
    "cats": [
     "Illustration"
-   ]
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/esprit-anime-1.zip",
+   "zipBytes": 6157156,
+   "zipSha": "dd26d9e50f9ebd224e9f2c7fdf49e0b22ba17bed4a087ca5d398f584c91db179"
   },
   {
    "id": "affiches-de-films",
@@ -294,7 +348,10 @@
    "cats": [
     "Affiches",
     "Illustration"
-   ]
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/affiches-de-films-1.zip",
+   "zipBytes": 6584498,
+   "zipSha": "3a7676ec40a2dfac79979741fbb1dc2efd7065d20fc7fc6b2cff9b211c2ce56d"
   },
   {
    "id": "grand-prix",
@@ -310,7 +367,10 @@
    "ai": true,
    "cats": [
     "Illustration"
-   ]
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/grand-prix-1.zip",
+   "zipBytes": 5581149,
+   "zipSha": "d7da982c43c0033b0830a9c2c065395ad5d8ce63ceccfa171a98767e645393b5"
   },
   {
    "id": "murs",
@@ -326,7 +386,10 @@
    "ai": true,
    "cats": [
     "Réaliste"
-   ]
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/murs-3.zip",
+   "zipBytes": 3850127,
+   "zipSha": "35a93d93dba4e734697a8f5cfba0a8dc88e206bc7c463b35fc27bcba4c3398f6"
   },
   {
    "id": "murs-cartoon",
@@ -342,7 +405,10 @@
    "ai": true,
    "cats": [
     "Dessiné"
-   ]
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/murs-cartoon-1.zip",
+   "zipBytes": 920076,
+   "zipSha": "ea838eb107db01d9605c5e6201470015ede33cd02cc6cfa89bc9f2d011a9d39a"
   },
   {
    "id": "surfaces",
@@ -358,7 +424,11 @@
    "ai": true,
    "cats": [
     "Réaliste"
-   ]
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/surfaces-1.zip",
+   "zipBytes": 2232410,
+   "zipSha": "d322d1bf37ec29a1f911dbf9b7fb9a9ce6ddca1451e175a49c687efa5309d21c"
   }
- ]
+ ],
+ "base": "https://raw.githubusercontent.com/macload/framewall-packs/main/"
 }
