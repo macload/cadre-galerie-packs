@@ -125,6 +125,21 @@
    ]
   },
   {
+   "id": "sculptures-antiques",
+   "name": "Sculptures antiques",
+   "desc": "La Vénus de Milo, la Victoire de Samothrace, le Discobole, l'Aurige de Delphes, Néfertiti : marbres et bronzes de Grèce, de Rome et d'Égypte.",
+   "count": 33,
+   "size": 9978447,
+   "free": true,
+   "version": 1,
+   "cover": "sculptures-antiques/thumbs/01-athena-mattei.jpg",
+   "index": "sculptures-antiques.json",
+   "kind": "art",
+   "cats": [
+    "Sculpture"
+   ]
+  },
+  {
    "id": "enluminures",
    "name": "Enluminures",
    "desc": "Les mois des Très Riches Heures, le Livre de Kells, dragons et phénix des bestiaires, chevaliers et marchands : les plus belles pages du Moyen Âge.",

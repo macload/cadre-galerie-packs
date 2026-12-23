@@ -98,6 +98,15 @@
    "preview": "models/moyen-age.jpg",
    "file": "models/moyen-age.json",
    "version": 1
+  },
+  {
+   "id": "musee-antique",
+   "name": "Musée antique",
+   "desc": "Trois statues dans des niches en arche et un grand marbre dessous, cadres de bronze sur un mur anthracite, comme dans une salle de musée.",
+   "packs": "Sculptures antiques · Murs",
+   "preview": "models/musee-antique.jpg",
+   "file": "models/musee-antique.json",
+   "version": 1
   }
  ]
 }

@@ -389,6 +389,44 @@ Tous les packs générés par IA ont `"ai": true` dans `catalog.json` : l'appli 
 - La Taille des astres — Andreas Cellarius, 1660 · Public domain · https://commons.wikimedia.org/wiki/File:Corporum_coelestium_magnitudines_-_CBT_5869938.jpg
 - Les Orbites des planètes — Andreas Cellarius, 1660 · Public domain · https://commons.wikimedia.org/wiki/File:Orbium_planetarum_Terram_complectentium_scenographia_-_CBT_5869591.jpg
 
+## Sculptures antiques
+
+Une photo de sculpture a son propre auteur : seules sont gardées les photos placées sous CC0 ou dans le domaine public par leur photographe.
+
+- Athéna Mattei — Rome antique, d'après un modèle grec, Ier siècle av. J.-C. · photo Jastrow · Public domain · https://commons.wikimedia.org/wiki/File:Mattei_Athena_Louvre_Ma530.jpg
+- La Vénus de Milo — Grèce antique, v. 120 av. J.-C. · photo Wilfredor · CC0 · https://commons.wikimedia.org/wiki/File:Venus_de_Milo_from_Paris_Project%2C_44.jpg
+- La Victoire de Samothrace — Grèce antique, v. 190 av. J.-C. · photo Shonagon · CC0 · https://commons.wikimedia.org/wiki/File:Victoire_de_Samothrace_-_Musee_du_Louvre_-_20190812.jpg
+- Laocoon et ses fils — Rome antique, Ier siècle av. J.-C. · photo Wilfredor · CC0 · https://commons.wikimedia.org/wiki/File:Laoco%C3%B6n_and_his_sons_group.jpg
+- L'Apollon du Belvédère — Rome antique, d'après un modèle grec, v. 130 · photo Demetrios Karatassos · CC0 · https://commons.wikimedia.org/wiki/File:Belvedere_Apollo_Frontal.jpg
+- Diane de Versailles — Rome antique, d'après un modèle grec, v. 150 · photo Shonagon · CC0 · https://commons.wikimedia.org/wiki/File:Diane_de_Versailles_-_Mus%C3%A9e_du_Louvre_AGER_Ma_589.jpg
+- Le Discobole — Rome antique, d'après Myron, IIe siècle · photo RickyBennison · CC0 · https://commons.wikimedia.org/wiki/File:Discobolus_side_2.jpg
+- Auguste de Prima Porta — Rome antique, v. 20 av. J.-C. · photo Daderot · CC0 · https://commons.wikimedia.org/wiki/File:Augustus_of_Prima_Porta%2C_inv._2290%2C_Roman%2C_from_the_Villa_of_Livia_at_Prima_Porta%2C_20-17_BC_-_Braccio_Nuovo%2C_Museo_Chiaramonti_-_Vatican_Museums_-_DSC00954.jpg
+- Le Zeus de l'Artémision — Grèce antique, v. 460 av. J.-C. · photo Jebulon · CC0 · https://commons.wikimedia.org/wiki/File:Bronze_Zeus_or_Poseidon_NAMA_X_15161_Athens_Greece.jpg
+- Le Jockey de l'Artémision — Grèce antique, v. 140 av. J.-C. · photo Mustang Joe · CC0 · https://commons.wikimedia.org/wiki/File:Bronze_statue_of_a_horse_and_young_jockey._%2853808637670%29.jpg
+- L'Aurige de Delphes — Grèce antique, v. 475 av. J.-C. · photo Karmakolle · CC0 · https://commons.wikimedia.org/wiki/File:Delphi_Charioteer_17.JPG
+- Le Regard de l'Aurige — Grèce antique, v. 475 av. J.-C. · photo Karmakolle · CC0 · https://commons.wikimedia.org/wiki/File:Delphi_Charioteer_15.JPG
+- Le Pugiliste des Thermes — Grèce antique, IIIe-IIe siècle av. J.-C. · photo Jastrow · Public domain · https://commons.wikimedia.org/wiki/File:Farnese_boxer_Massimo_Inv1055_n2.jpg
+- Le Galate mourant — Rome antique, d'après un modèle grec, Ier-IIe siècle · photo Jastrow · Public domain · https://commons.wikimedia.org/wiki/File:Dying_Gaul_Musei_Capitolini_MC747.jpg
+- Le Galate Ludovisi — Rome antique, d'après un modèle grec, Ier-IIe siècle · photo Jastrow · Public domain · https://commons.wikimedia.org/wiki/File:Ludovisi_Gaul_Altemps_Inv8608.jpg
+- La Méduse Rondanini — Rome antique, d'après un modèle grec, Ier-IIe siècle · photo Vassil · CC0 · https://commons.wikimedia.org/wiki/File:Glyptothek_Munich_17_10_2016_Rondanini_Medusa.jpg
+- Le Tireur d'épine — Rome antique, Ier siècle av. J.-C. · photo Wilfredor · CC0 · https://commons.wikimedia.org/wiki/File:Capitoline_Spinario%2C_Musei_Capitolini.jpg
+- Marc Aurèle à cheval — Rome antique, v. 175 · photo Wilfredor · CC0 · https://commons.wikimedia.org/wiki/File:Equestrian_statue_of_Marcus_Aurelius_%28Rome%29_01.jpg
+- La Louve du Capitole — Bronze étrusque ou médiéval, date discutée · photo Wilfredor · CC0 · https://commons.wikimedia.org/wiki/File:Lupa_Capitolina%2C_Rome.jpg
+- Le Brutus du Capitole — Rome antique, IVe-IIIe siècle av. J.-C. · photo Jastrow · Public domain · https://commons.wikimedia.org/wiki/File:Capitoline_Brutus_Musei_Capitolini_MC1183_07.jpg
+- Germanicus — Rome antique, Ier siècle · photo J. Paul Getty Museum · CC0 · https://commons.wikimedia.org/wiki/File:Bust_of_Germanicus%2C_front_-_Getty_Museum_%282021.66%29.jpg
+- Antinoüs couronné de lierre — Rome antique, v. 130-138 · photo Vassil · CC0 · https://commons.wikimedia.org/wiki/File:British_Museum_Roman_Empire_18022019_Marble_bust_of_Antinous_5863.jpg
+- Aphrodite accroupie — Rome antique, d'après un modèle grec, Ier-IIe siècle · photo Jastrow · Public domain · https://commons.wikimedia.org/wiki/File:Crouching_Aphrodite_Louvre_Ma53.jpg
+- Éros endormi — Grèce ou Rome antique, IIIe siècle av. J.-C. - Ier siècle · photo The Metropolitan Museum of Art · CC0 · https://commons.wikimedia.org/wiki/File:Bronze_statue_of_Eros_sleeping_MET_DP123903.jpg
+- Le Lion — Grèce antique, v. 400-390 av. J.-C. · photo The Metropolitan Museum of Art · CC0 · https://commons.wikimedia.org/wiki/File:Marble_statue_of_a_lion_MET_DT10909.jpg
+- Le Cheval de bronze — Grèce antique, IIe-Ier siècle av. J.-C. · photo The Metropolitan Museum of Art · CC0 · https://commons.wikimedia.org/wiki/File:Bronze_statuette_of_a_horse_MET_DP120125.jpg
+- Le Sphinx de Spata — Grèce antique, v. 570 av. J.-C. · photo Jebulon · CC0 · https://commons.wikimedia.org/wiki/File:Sphynx_NAMA28.jpg
+- Les Cavaliers du Parthénon — Grèce antique, v. 440 av. J.-C. · photo Jastrow · Public domain · https://commons.wikimedia.org/wiki/File:Cavalcade_south_frieze_Parthenon_BM.jpg
+- Les Cariatides de l'Érechthéion — Grèce antique, v. 415 av. J.-C. · photo Gary Todd · CC0 · https://commons.wikimedia.org/wiki/File:Athens_Acropolis_Museum_Caryatids_from_South_Porch_of_the_Erechtheion%2C_c._415_BC_%2827826463493%29.jpg
+- Le Joueur de harpe — Cyclades, v. 2700-2300 av. J.-C. · photo J. Paul Getty Museum · CC0 · https://commons.wikimedia.org/wiki/File:Male_harp_player_of_the_early_Spedos_type_-_Getty_Museum_%2885.AA.103%29.jpg
+- Néfertiti — Égypte antique, v. 1345 av. J.-C. · photo Ywpark2003 · CC0 · https://commons.wikimedia.org/wiki/File:Nefertiti_Bust_Neues_Museum_Berlin.jpg
+- Le Scribe accroupi — Égypte antique, v. 2500 av. J.-C. · photo Shonagon · CC0 · https://commons.wikimedia.org/wiki/File:Le_Scribe_accroupi_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_E_3023.jpg
+- Le Taureau ailé de Khorsabad — Assyrie, v. 710 av. J.-C. · photo Jastrow · Public domain · https://commons.wikimedia.org/wiki/File:Human_headed_winged_bull_Louvre_AO19859.jpg
+
 ## Enluminures
 
 Manuscrits du VIIIe au XVIe siècle.
