@@ -37,7 +37,7 @@ Toutes les œuvres sont dans le domaine public (artistes morts depuis plus de 70
 
 ## Estampes japonaises
 
-- La Grande Vague de Kanagawa — Katsushika Hokusai, 1900 · Public domain · https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai_-_The_Great_Wave_off_the_Coast_of_Kanagawa_LCCN2008660568.jpg
+- La Grande Vague de Kanagawa — Katsushika Hokusai, 1831 · Public domain · https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai_-_The_Great_Wave_off_the_Coast_of_Kanagawa_LCCN2008660568.jpg
 - Le Fuji rouge (Vent du sud, ciel clair) — Katsushika Hokusai, 1830 · Public domain · https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai_-_Fine_Wind%2C_Clear_Morning_%28Gaif%C5%AB_kaisei%29_-_Google_Art_Project.jpg
 - L'Orage sous le sommet — Katsushika Hokusai, 1831 · Public domain · https://commons.wikimedia.org/wiki/File:Lightnings_below_the_summit.jpg
 - Le Pêcheur de Kajikazawa — Katsushika Hokusai, 1831 · Public domain · https://commons.wikimedia.org/wiki/File:Kajikazawa_in_Kai_province.jpg
