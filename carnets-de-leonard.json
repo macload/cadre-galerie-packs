@@ -9,7 +9,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg",
   "license": "Public domain",
-  "wikidata": "c-carn-0"
+  "wikidata": "c-carn-0",
+  "bytes": 622415,
+  "tbytes": 17460
  },
  {
   "file": "carnets-de-leonard/02-autoportrait.jpg",
@@ -21,7 +23,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_presumed_self-portrait_-_WGA12798.jpg",
   "license": "Public domain",
-  "wikidata": "Q993743"
+  "wikidata": "Q993743",
+  "bytes": 421321,
+  "tbytes": 17197
  },
  {
   "file": "carnets-de-leonard/03-machine-volante.jpg",
@@ -33,7 +37,9 @@
   "h": 1521,
   "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_Diagram_of_a_proposed_flying_machine.jpg",
   "license": "CC0",
-  "wikidata": "c-carn-1"
+  "wikidata": "c-carn-1",
+  "bytes": 329037,
+  "tbytes": 9857
  },
  {
   "file": "carnets-de-leonard/04-vis-aerienne.jpg",
@@ -45,7 +51,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Vis_aerienne_Luc_Viatour.jpg",
   "license": "Public domain",
-  "wikidata": "c-carn-2"
+  "wikidata": "c-carn-2",
+  "bytes": 371738,
+  "tbytes": 15342
  },
  {
   "file": "carnets-de-leonard/05-ailes-battantes.jpg",
@@ -57,7 +65,9 @@
   "h": 1161,
   "source": "https://commons.wikimedia.org/wiki/File:Ailes_battantes_Luc_Viatour.jpg",
   "license": "Public domain",
-  "wikidata": "c-carn-3"
+  "wikidata": "c-carn-3",
+  "bytes": 663342,
+  "tbytes": 14753
  },
  {
   "file": "carnets-de-leonard/07-codex-sur-le-vol-des-oiseaux.jpg",
@@ -69,7 +79,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Codex_on_the_Flight_of_Birds_-_Folio_2_recto.png",
   "license": "Public domain",
-  "wikidata": "c-carn-5"
+  "wikidata": "c-carn-5",
+  "bytes": 361147,
+  "tbytes": 19579
  },
  {
   "file": "carnets-de-leonard/08-arbalete-geante.jpg",
@@ -81,7 +93,9 @@
   "h": 1197,
   "source": "https://commons.wikimedia.org/wiki/File:Codice_Atlantico_-_053v_detail.jpg",
   "license": "Public domain",
-  "wikidata": "c-carn-6"
+  "wikidata": "c-carn-6",
+  "bytes": 457088,
+  "tbytes": 19442
  },
  {
   "file": "carnets-de-leonard/09-chars-a-faux.jpg",
@@ -93,7 +107,9 @@
   "h": 973,
   "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Studi_di_carri_falcati%2C_D.C._15583.png",
   "license": "Public domain",
-  "wikidata": "c-carn-7"
+  "wikidata": "c-carn-7",
+  "bytes": 306547,
+  "tbytes": 15711
  },
  {
   "file": "carnets-de-leonard/10-canons-a-tubes-multiples.jpg",
@@ -105,7 +121,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Ribauldequins_-_Leonardo_da_Vinci_studies.jpg",
   "license": "Public domain",
-  "wikidata": "c-carn-8"
+  "wikidata": "c-carn-8",
+  "bytes": 423984,
+  "tbytes": 16017
  },
  {
   "file": "carnets-de-leonard/11-scene-dans-un-arsenal.jpg",
@@ -117,7 +135,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_RCIN_912647%2C_A_scene_in_an_arsenal_c.1485-90.jpg",
   "license": "Public domain",
-  "wikidata": "c-carn-9"
+  "wikidata": "c-carn-9",
+  "bytes": 475373,
+  "tbytes": 16164
  },
  {
   "file": "carnets-de-leonard/12-plan-d-imola.jpg",
@@ -129,7 +149,9 @@
   "h": 1180,
   "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Plan_of_Imola_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "c-carn-10"
+  "wikidata": "c-carn-10",
+  "bytes": 482832,
+  "tbytes": 13077
  },
  {
   "file": "carnets-de-leonard/13-paysage-de-la-vallee-de-l-arno.jpg",
@@ -141,7 +163,9 @@
   "h": 1200,
   "source": "https://commons.wikimedia.org/wiki/File:Paysage_de_la_vall%C3%A9e_de_l%27Arno%2C_Leonard_de_Vinci_%28Uffizi%2C_inv._8_P%29.jpg",
   "license": "Public domain",
-  "wikidata": "c-carn-11"
+  "wikidata": "c-carn-11",
+  "bytes": 451920,
+  "tbytes": 17202
  },
  {
   "file": "carnets-de-leonard/14-le-deluge.jpg",
@@ -153,7 +177,9 @@
   "h": 1264,
   "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_A_deluge_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "c-carn-12"
+  "wikidata": "c-carn-12",
+  "bytes": 813922,
+  "tbytes": 26190
  },
  {
   "file": "carnets-de-leonard/16-etudes-de-l-eau.jpg",
@@ -165,7 +191,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_RCIN_912660%2C_Studies_of_water_c.1510-1512%2C_745082-1634741785.jpg",
   "license": "Public domain",
-  "wikidata": "c-carn-14"
+  "wikidata": "c-carn-14",
+  "bytes": 643932,
+  "tbytes": 25476
  },
  {
   "file": "carnets-de-leonard/17-etoile-de-bethleem.jpg",
@@ -177,7 +205,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Vinci%2C_Leonardo_Da_-_Ornithogalum_%28Star_of_Bethlehem%29.jpg",
   "license": "Public domain",
-  "wikidata": "c-carn-15"
+  "wikidata": "c-carn-15",
+  "bytes": 687535,
+  "tbytes": 17894
  },
  {
   "file": "carnets-de-leonard/18-cheval-cabre.jpg",
@@ -189,7 +219,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_RCIN_912334%2C_A_rearing_horse_c.1503-4.jpg",
   "license": "Public domain",
-  "wikidata": "c-carn-16"
+  "wikidata": "c-carn-16",
+  "bytes": 570161,
+  "tbytes": 12459
  },
  {
   "file": "carnets-de-leonard/19-ours-qui-marche.jpg",
@@ -201,7 +233,9 @@
   "h": 1243,
   "source": "https://commons.wikimedia.org/wiki/File:A_Bear_Walking_MET_DT3181.jpg",
   "license": "CC0",
-  "wikidata": "c-carn-17"
+  "wikidata": "c-carn-17",
+  "bytes": 520287,
+  "tbytes": 12686
  },
  {
   "file": "carnets-de-leonard/20-chats-lions-et-un-dragon.jpg",
@@ -213,7 +247,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_RCIN_912363%2C_Cats%2C_lions%2C_and_a_dragon_c.1517-18.jpg",
   "license": "Public domain",
-  "wikidata": "c-carn-18"
+  "wikidata": "c-carn-18",
+  "bytes": 381304,
+  "tbytes": 14112
  },
  {
   "file": "carnets-de-leonard/21-etudes-de-dragons.jpg",
@@ -225,7 +261,9 @@
   "h": 1057,
   "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_RCIN_912370%2C_Recto_Studies_of_dragons.jpg",
   "license": "Public domain",
-  "wikidata": "c-carn-19"
+  "wikidata": "c-carn-19",
+  "bytes": 291303,
+  "tbytes": 9419
  },
  {
   "file": "carnets-de-leonard/22-le-crane.jpg",
@@ -237,7 +275,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_RCIN_919057%2C_Recto_The_skull_sectioned.jpg",
   "license": "Public domain",
-  "wikidata": "c-carn-20"
+  "wikidata": "c-carn-20",
+  "bytes": 325954,
+  "tbytes": 10798
  },
  {
   "file": "carnets-de-leonard/23-le-cur.jpg",
@@ -249,7 +289,9 @@
   "h": 1124,
   "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_RCIN_919073%2C_Recto_The_ventricles%2C_papillary_muscles_and_tricuspid_valve.jpg",
   "license": "Public domain",
-  "wikidata": "c-carn-21"
+  "wikidata": "c-carn-21",
+  "bytes": 487027,
+  "tbytes": 15279
  },
  {
   "file": "carnets-de-leonard/24-l-enfant-dans-le-ventre.jpg",
@@ -261,7 +303,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Studies_of_the_foetus_in_the_womb.jpg",
   "license": "Public domain",
-  "wikidata": "c-carn-22"
+  "wikidata": "c-carn-22",
+  "bytes": 631973,
+  "tbytes": 20583
  },
  {
   "file": "carnets-de-leonard/25-le-squelette.jpg",
@@ -273,6 +317,8 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_RCIN_919012%2C_Recto_The_skeleton.jpg",
   "license": "Public domain",
-  "wikidata": "c-carn-23"
+  "wikidata": "c-carn-23",
+  "bytes": 432645,
+  "tbytes": 16285
  }
 ]

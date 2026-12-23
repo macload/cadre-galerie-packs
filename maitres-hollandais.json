@@ -9,7 +9,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg",
   "license": "Public domain",
-  "wikidata": "Q185372"
+  "wikidata": "Q185372",
+  "bytes": 589353,
+  "tbytes": 13438
  },
  {
   "file": "maitres-hollandais/02-la-laitiere.jpg",
@@ -21,7 +23,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "Q167605"
+  "wikidata": "Q167605",
+  "bytes": 680923,
+  "tbytes": 16268
  },
  {
   "file": "maitres-hollandais/03-vue-de-delft.jpg",
@@ -33,7 +37,9 @@
   "h": 1334,
   "source": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_View_of_Delft_-_92_-_Mauritshuis.jpg",
   "license": "Public domain",
-  "wikidata": "Q523974"
+  "wikidata": "Q523974",
+  "bytes": 462603,
+  "tbytes": 14321
  },
  {
   "file": "maitres-hollandais/04-l-art-de-la-peinture.jpg",
@@ -45,7 +51,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Jan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "Q588695"
+  "wikidata": "Q588695",
+  "bytes": 447181,
+  "tbytes": 18754
  },
  {
   "file": "maitres-hollandais/05-l-astronome.jpg",
@@ -57,7 +65,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Astronomer_-_1668.jpg",
   "license": "Public domain",
-  "wikidata": "Q544315"
+  "wikidata": "Q544315",
+  "bytes": 508345,
+  "tbytes": 12489
  },
  {
   "file": "maitres-hollandais/06-le-geographe.jpg",
@@ -69,7 +79,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer%2C_Der_Geograf%2C_1669.png",
   "license": "Public domain",
-  "wikidata": "Q45130"
+  "wikidata": "Q45130",
+  "bytes": 390280,
+  "tbytes": 17105
  },
  {
   "file": "maitres-hollandais/07-la-ruelle.jpg",
@@ -81,7 +93,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Gezicht_op_huizen_in_Delft%2C_bekend_als_%27Het_straatje%27_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "Q586035"
+  "wikidata": "Q586035",
+  "bytes": 637415,
+  "tbytes": 19864
  },
  {
   "file": "maitres-hollandais/08-la-femme-a-la-balance.jpg",
@@ -93,7 +107,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Woman_Holding_a_Balance_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "Q969367"
+  "wikidata": "Q969367",
+  "bytes": 502077,
+  "tbytes": 13184
  },
  {
   "file": "maitres-hollandais/09-la-liseuse-a-la-fenetre.jpg",
@@ -105,7 +121,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Jan_Vermeer_van_Delft_-_Brieflezend_meisje_bij_het_venster_%28ca._1657-59%29.jpg",
   "license": "Public domain",
-  "wikidata": "Q700251"
+  "wikidata": "Q700251",
+  "bytes": 557849,
+  "tbytes": 17943
  },
  {
   "file": "maitres-hollandais/10-la-femme-en-bleu-lisant-une-lettre.jpg",
@@ -117,7 +135,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Vermeer%2C_Johannes_-_Woman_reading_a_letter_-_ca._1662-1663.jpg",
   "license": "Public domain",
-  "wikidata": "Q166937"
+  "wikidata": "Q166937",
+  "bytes": 386166,
+  "tbytes": 11232
  },
  {
   "file": "maitres-hollandais/11-la-lecon-de-musique.jpg",
@@ -129,7 +149,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Lady_at_the_Virginal_with_a_Gentleman%2C_%27The_Music_Lesson%27_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "Q2336984"
+  "wikidata": "Q2336984",
+  "bytes": 655858,
+  "tbytes": 20629
  },
  {
   "file": "maitres-hollandais/12-la-dentelliere.jpg",
@@ -141,7 +163,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_lacemaker_%28c.1669-1671%29.jpg",
   "license": "Public domain",
-  "wikidata": "Q1216387"
+  "wikidata": "Q1216387",
+  "bytes": 568835,
+  "tbytes": 18805
  },
  {
   "file": "maitres-hollandais/13-la-lettre-d-amour.jpg",
@@ -153,7 +177,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_%27De_liefdesbrief%27_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "Q735061"
+  "wikidata": "Q735061",
+  "bytes": 423473,
+  "tbytes": 13403
  },
  {
   "file": "maitres-hollandais/14-jeune-femme-au-collier-de-perles.jpg",
@@ -165,7 +191,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Jan_Vermeer_van_Delft_-_Young_Woman_with_a_Pearl_Necklace_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "Q151143"
+  "wikidata": "Q151143",
+  "bytes": 415365,
+  "tbytes": 11821
  },
  {
   "file": "maitres-hollandais/15-la-fille-au-chapeau-rouge.jpg",
@@ -177,7 +205,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Vermeer_-_Girl_with_a_Red_Hat.JPG",
   "license": "Public domain",
-  "wikidata": "Q614047"
+  "wikidata": "Q614047",
+  "bytes": 386282,
+  "tbytes": 13326
  },
  {
   "file": "maitres-hollandais/16-jeune-femme-a-l-aiguiere.jpg",
@@ -189,7 +219,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Jan_Vermeer_van_Delft_019.jpg",
   "license": "Public domain",
-  "wikidata": "Q386453"
+  "wikidata": "Q386453",
+  "bytes": 531738,
+  "tbytes": 17696
  },
  {
   "file": "maitres-hollandais/17-la-ronde-de-nuit.jpg",
@@ -201,7 +233,9 @@
   "h": 1302,
   "source": "https://commons.wikimedia.org/wiki/File:La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg",
   "license": "Public domain",
-  "wikidata": "Q219831"
+  "wikidata": "Q219831",
+  "bytes": 445645,
+  "tbytes": 16869
  },
  {
   "file": "maitres-hollandais/18-la-fiancee-juive.jpg",
@@ -213,7 +247,9 @@
   "h": 1167,
   "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_-_Portret_van_een_paar_als_oudtestamentische_figuren%2C_genaamd_%27Het_Joodse_bruidje%27_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "Q766782"
+  "wikidata": "Q766782",
+  "bytes": 448484,
+  "tbytes": 11863
  },
  {
   "file": "maitres-hollandais/19-la-tempete-sur-la-mer-de-galilee.jpg",
@@ -225,7 +261,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg",
   "license": "Public domain",
-  "wikidata": "Q2246489"
+  "wikidata": "Q2246489",
+  "bytes": 337480,
+  "tbytes": 12605
  },
  {
   "file": "maitres-hollandais/20-le-retour-du-fils-prodigue.jpg",
@@ -237,7 +275,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "Q512755"
+  "wikidata": "Q512755",
+  "bytes": 367257,
+  "tbytes": 11795
  },
  {
   "file": "maitres-hollandais/21-le-syndic-de-la-guilde-des-drapiers.jpg",
@@ -249,7 +289,9 @@
   "h": 1082,
   "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_%28waardijns%29_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "Q1170480"
+  "wikidata": "Q1170480",
+  "bytes": 347918,
+  "tbytes": 11521
  },
  {
   "file": "maitres-hollandais/22-aristote-contemplant-le-buste-dhomere.jpg",
@@ -261,7 +303,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Aristotle_with_a_Bust_of_Homer_-_WGA19232.jpg",
   "license": "Public domain",
-  "wikidata": "Q2404992"
+  "wikidata": "Q2404992",
+  "bytes": 470209,
+  "tbytes": 11583
  },
  {
   "file": "maitres-hollandais/23-le-joyeux-buveur.jpg",
@@ -273,7 +317,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Frans_Hals_002.jpg",
   "license": "Public domain",
-  "wikidata": "Q650635"
+  "wikidata": "Q650635",
+  "bytes": 484894,
+  "tbytes": 14022
  },
  {
   "file": "maitres-hollandais/24-le-cavalier-riant.jpg",
@@ -285,6 +331,8 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Frans_Hals_%E2%80%93_The_Laughing_Cavalier.jpg",
   "license": "Public domain",
-  "wikidata": "Q965124"
+  "wikidata": "Q965124",
+  "bytes": 446108,
+  "tbytes": 14800
  }
 ]

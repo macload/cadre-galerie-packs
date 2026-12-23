@@ -8,7 +8,9 @@
   "w": 2000,
   "h": 1125,
   "source": "Image générée par IA pour FrameWall",
-  "license": "Propre à FrameWall"
+  "license": "Propre à FrameWall",
+  "bytes": 429493,
+  "tbytes": 15111
  },
  {
   "file": "grand-prix/02-virage-au-bord-de-la-mer.jpg",
@@ -19,7 +21,9 @@
   "w": 2000,
   "h": 1125,
   "source": "Image générée par IA pour FrameWall",
-  "license": "Propre à FrameWall"
+  "license": "Propre à FrameWall",
+  "bytes": 502993,
+  "tbytes": 18837
  },
  {
   "file": "grand-prix/03-les-stands-la-nuit.jpg",
@@ -30,7 +34,9 @@
   "w": 2000,
   "h": 1125,
   "source": "Image générée par IA pour FrameWall",
-  "license": "Propre à FrameWall"
+  "license": "Propre à FrameWall",
+  "bytes": 509246,
+  "tbytes": 20038
  },
  {
   "file": "grand-prix/04-pleine-vitesse-au-couchant.jpg",
@@ -41,7 +47,9 @@
   "w": 2000,
   "h": 1125,
   "source": "Image générée par IA pour FrameWall",
-  "license": "Propre à FrameWall"
+  "license": "Propre à FrameWall",
+  "bytes": 365404,
+  "tbytes": 14138
  },
  {
   "file": "grand-prix/05-duel-dans-la-foret.jpg",
@@ -52,7 +60,9 @@
   "w": 2000,
   "h": 1125,
   "source": "Image générée par IA pour FrameWall",
-  "license": "Propre à FrameWall"
+  "license": "Propre à FrameWall",
+  "bytes": 524316,
+  "tbytes": 19808
  },
  {
   "file": "grand-prix/06-le-garage-avant-la-course.jpg",
@@ -63,7 +73,9 @@
   "w": 2000,
   "h": 1125,
   "source": "Image générée par IA pour FrameWall",
-  "license": "Propre à FrameWall"
+  "license": "Propre à FrameWall",
+  "bytes": 466263,
+  "tbytes": 17385
  },
  {
   "file": "grand-prix/07-le-drapeau-a-damier.jpg",
@@ -74,7 +86,9 @@
   "w": 1500,
   "h": 2000,
   "source": "Image générée par IA pour FrameWall",
-  "license": "Propre à FrameWall"
+  "license": "Propre à FrameWall",
+  "bytes": 712344,
+  "tbytes": 43370
  },
  {
   "file": "grand-prix/08-vue-du-ciel.jpg",
@@ -85,7 +99,9 @@
   "w": 1500,
   "h": 2000,
   "source": "Image générée par IA pour FrameWall",
-  "license": "Propre à FrameWall"
+  "license": "Propre à FrameWall",
+  "bytes": 542224,
+  "tbytes": 24293
  },
  {
   "file": "grand-prix/09-le-virage-en-epingle.jpg",
@@ -96,7 +112,9 @@
   "w": 1500,
   "h": 2000,
   "source": "Image générée par IA pour FrameWall",
-  "license": "Propre à FrameWall"
+  "license": "Propre à FrameWall",
+  "bytes": 666590,
+  "tbytes": 37821
  },
  {
   "file": "grand-prix/10-la-roue.jpg",
@@ -107,6 +125,8 @@
   "w": 1500,
   "h": 2000,
   "source": "Image générée par IA pour FrameWall",
-  "license": "Propre à FrameWall"
+  "license": "Propre à FrameWall",
+  "bytes": 612033,
+  "tbytes": 36288
  }
 ]

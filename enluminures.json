@@ -8,7 +8,9 @@
   "w": 999,
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_avril.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 348389,
+  "tbytes": 17873
  },
  {
   "file": "enluminures/02-fevrier-sous-la-neige.jpg",
@@ -19,7 +21,9 @@
   "w": 961,
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_f%C3%A9vrier.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 375511,
+  "tbytes": 18526
  },
  {
   "file": "enluminures/03-mars-le-chateau-de-lusignan.jpg",
@@ -30,7 +34,9 @@
   "w": 991,
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_mars.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 355941,
+  "tbytes": 17383
  },
  {
   "file": "enluminures/04-mai-la-cavalcade.jpg",
@@ -41,7 +47,9 @@
   "w": 1029,
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_mai.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 535865,
+  "tbytes": 19838
  },
  {
   "file": "enluminures/05-juin-les-foins-devant-paris.jpg",
@@ -52,7 +60,9 @@
   "w": 991,
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_juin.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 355437,
+  "tbytes": 16781
  },
  {
   "file": "enluminures/06-juillet-la-moisson-a-poitiers.jpg",
@@ -63,7 +73,9 @@
   "w": 984,
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_juillet.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 368306,
+  "tbytes": 17367
  },
  {
   "file": "enluminures/07-septembre-les-vendanges-a-saumur.jpg",
@@ -74,7 +86,9 @@
   "w": 965,
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_septembre.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 370163,
+  "tbytes": 17478
  },
  {
   "file": "enluminures/08-octobre-les-semailles-devant-le-louvre.jpg",
@@ -85,7 +99,9 @@
   "w": 960,
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 351119,
+  "tbytes": 16543
  },
  {
   "file": "enluminures/09-novembre-la-glandee.jpg",
@@ -96,7 +112,9 @@
   "w": 947,
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_novembre.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 377440,
+  "tbytes": 15840
  },
  {
   "file": "enluminures/10-decembre-la-chasse-a-vincennes.jpg",
@@ -107,7 +125,9 @@
   "w": 931,
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_d%C3%A9cembre.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 335883,
+  "tbytes": 16369
  },
  {
   "file": "enluminures/11-la-chute-des-anges-rebelles.jpg",
@@ -118,7 +138,9 @@
   "w": 1262,
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Fr%C3%A8res_Limbourg_-_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_-_chute_des_anges_rebelles_-_Google_Art_Project.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 597969,
+  "tbytes": 19065
  },
  {
   "file": "enluminures/12-le-monogramme-du-christ.jpg",
@@ -129,7 +151,9 @@
   "w": 1123,
   "h": 1558,
   "source": "https://commons.wikimedia.org/wiki/File:KellsFol034rChiRhoMonogram.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 527574,
+  "tbytes": 29679
  },
  {
   "file": "enluminures/13-la-page-tapis.jpg",
@@ -140,7 +164,9 @@
   "w": 1228,
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:KellsFol033rCarpetPage_v2.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 560339,
+  "tbytes": 25476
  },
  {
   "file": "enluminures/14-le-christ-en-majeste.jpg",
@@ -151,7 +177,9 @@
   "w": 1228,
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:KellsFol032vChristEnthroned.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 597841,
+  "tbytes": 27557
  },
  {
   "file": "enluminures/15-premiere-page-de-matthieu.jpg",
@@ -162,7 +190,9 @@
   "w": 1127,
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:LindisfarneFol27rIncipitMatt.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 510519,
+  "tbytes": 20377
  },
  {
   "file": "enluminures/16-saint-matthieu-ecrivant.jpg",
@@ -173,7 +203,9 @@
   "w": 1231,
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Meister_des_Book_of_Lindisfarne_001.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 478701,
+  "tbytes": 25831
  },
  {
   "file": "enluminures/17-le-dragon-et-l-elephant.jpg",
@@ -184,7 +216,9 @@
   "w": 1221,
   "h": 1024,
   "source": "https://commons.wikimedia.org/wiki/File:AberdeenBestiaryFolio065vDragonDetail.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 541033,
+  "tbytes": 33621
  },
  {
   "file": "enluminures/18-le-leopard.jpg",
@@ -195,7 +229,9 @@
   "w": 1329,
   "h": 1077,
   "source": "https://commons.wikimedia.org/wiki/File:AberdeenBestiaryFolio008vLeopardDetail.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 618516,
+  "tbytes": 32626
  },
  {
   "file": "enluminures/19-le-chevalier-et-la-tigresse.jpg",
@@ -206,7 +242,9 @@
   "w": 1600,
   "h": 934,
   "source": "https://commons.wikimedia.org/wiki/File:AberdeenBestiaryFolio008rTigerDetail.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 705695,
+  "tbytes": 25113
  },
  {
   "file": "enluminures/20-le-phenix.jpg",
@@ -217,7 +255,9 @@
   "w": 923,
   "h": 1044,
   "source": "https://commons.wikimedia.org/wiki/File:Phoenix_rising_from_its_ashes.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 391638,
+  "tbytes": 39012
  },
  {
   "file": "enluminures/21-le-hibou.jpg",
@@ -228,7 +268,9 @@
   "w": 1058,
   "h": 1034,
   "source": "https://commons.wikimedia.org/wiki/File:Aberdeen_Bestiary_-_Owl.JPG",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 450523,
+  "tbytes": 35549
  },
  {
   "file": "enluminures/22-le-bucher-du-phenix.jpg",
@@ -239,7 +281,9 @@
   "w": 1282,
   "h": 886,
   "source": "https://commons.wikimedia.org/wiki/File:Phoenix_royal_MS.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 361929,
+  "tbytes": 23930
  },
  {
   "file": "enluminures/23-le-repas-de-chasse.jpg",
@@ -250,7 +294,9 @@
   "w": 1600,
   "h": 1447,
   "source": "https://commons.wikimedia.org/wiki/File:Gaston_Ph%C3%A9bus%2C_Livre_de_la_chasse._67r.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 833060,
+  "tbytes": 31761
  },
  {
   "file": "enluminures/24-le-troubadour-songeur.jpg",
@@ -261,7 +307,9 @@
   "w": 904,
   "h": 1211,
   "source": "https://commons.wikimedia.org/wiki/File:Codex_Manesse_Walther_von_der_Vogelweide.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 454314,
+  "tbytes": 21974
  },
  {
   "file": "enluminures/25-le-dragon-a-sept-tetes.jpg",
@@ -272,7 +320,9 @@
   "w": 1600,
   "h": 1184,
   "source": "https://commons.wikimedia.org/wiki/File:B_Facundus_186v_187d%C3%A9t.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 679200,
+  "tbytes": 27720
  },
  {
   "file": "enluminures/26-les-cavaliers-de-l-apocalypse.jpg",
@@ -283,7 +333,9 @@
   "w": 1115,
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:B_Facundus_135.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 561814,
+  "tbytes": 22229
  },
  {
   "file": "enluminures/27-les-polo-quittent-constantinople.jpg",
@@ -294,7 +346,9 @@
   "w": 1359,
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:PolosLeavingConstantinople.JPG",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 422357,
+  "tbytes": 21549
  },
  {
   "file": "enluminures/28-les-polo-devant-kubilai-khan.jpg",
@@ -305,7 +359,9 @@
   "w": 1600,
   "h": 940,
   "source": "https://commons.wikimedia.org/wiki/File:PoloBrotherAndKubilai.JPG",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 284331,
+  "tbytes": 15241
  },
  {
   "file": "enluminures/29-saint-jean-et-l-aigle.jpg",
@@ -316,6 +372,8 @@
   "w": 907,
   "h": 1397,
   "source": "https://commons.wikimedia.org/wiki/File:Grandes_Heures_Anne_de_Bretagne_Saint_Jean.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "bytes": 493793,
+  "tbytes": 17138
  }
 ]

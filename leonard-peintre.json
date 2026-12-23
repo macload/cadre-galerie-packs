@@ -9,7 +9,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg",
   "license": "Public domain",
-  "wikidata": "Q12418"
+  "wikidata": "Q12418",
+  "bytes": 557223,
+  "tbytes": 12293
  },
  {
   "file": "leonard-peintre/02-la-dame-a-l-hermine.jpg",
@@ -21,7 +23,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Lady_with_an_Ermine_-_Leonardo_da_Vinci_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "Q474338"
+  "wikidata": "Q474338",
+  "bytes": 230471,
+  "tbytes": 8410
  },
  {
   "file": "leonard-peintre/03-portrait-de-ginevra-de-benci.jpg",
@@ -33,7 +37,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Ginevra_de%27_Benci_-_National_Gallery_of_Art.jpg",
   "license": "Public domain",
-  "wikidata": "Q1267893"
+  "wikidata": "Q1267893",
+  "bytes": 644381,
+  "tbytes": 19936
  },
  {
   "file": "leonard-peintre/04-la-belle-ferronniere.jpg",
@@ -45,7 +51,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:La_Belle_Ferroni%C3%A8re_-_Google_Arts.jpg",
   "license": "Public domain",
-  "wikidata": "Q656434"
+  "wikidata": "Q656434",
+  "bytes": 273732,
+  "tbytes": 7888
  },
  {
   "file": "leonard-peintre/05-la-cene.jpg",
@@ -57,7 +65,9 @@
   "h": 870,
   "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_The_Last_Supper_high_res.jpg",
   "license": "Public domain",
-  "wikidata": "c-cene"
+  "wikidata": "c-cene",
+  "bytes": 408038,
+  "tbytes": 11587
  },
  {
   "file": "leonard-peintre/06-l-annonciation.jpg",
@@ -69,7 +79,9 @@
   "h": 712,
   "source": "https://commons.wikimedia.org/wiki/File:Annunciation_%28Leonardo%29_%28cropped%29.jpg",
   "license": "Public domain",
-  "wikidata": "Q1217213"
+  "wikidata": "Q1217213",
+  "bytes": 307292,
+  "tbytes": 13026
  },
  {
   "file": "leonard-peintre/07-sainte-anne-la-vierge-et-l-enfant.jpg",
@@ -81,7 +93,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Sainte_Anne_Leonard.jpg",
   "license": "Public domain",
-  "wikidata": "Q563727"
+  "wikidata": "Q563727",
+  "bytes": 414465,
+  "tbytes": 15923
  },
  {
   "file": "leonard-peintre/08-la-vierge-aux-rochers.jpg",
@@ -93,7 +107,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Leonardo_Da_Vinci_-_Vergine_delle_Rocce_%28Louvre%29.jpg",
   "license": "Public domain",
-  "wikidata": "Q11935346"
+  "wikidata": "Q11935346",
+  "bytes": 396123,
+  "tbytes": 16253
  },
  {
   "file": "leonard-peintre/09-saint-jean-baptiste.jpg",
@@ -105,7 +121,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Saint_John_the_Baptist_C2RMF_retouched.jpg",
   "license": "Public domain",
-  "wikidata": "Q783215"
+  "wikidata": "Q783215",
+  "bytes": 325291,
+  "tbytes": 8055
  },
  {
   "file": "leonard-peintre/10-la-madone-benois.jpg",
@@ -117,7 +135,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Leonardo%2C_Madonna_Benois.JPG",
   "license": "Public domain",
-  "wikidata": "Q1142058"
+  "wikidata": "Q1142058",
+  "bytes": 528854,
+  "tbytes": 14300
  },
  {
   "file": "leonard-peintre/11-la-madone-a-l-illet.jpg",
@@ -129,7 +149,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:LEONARDO-DA-VINCI_-_MADONNA-MIT-DER-NELKE-7779_917154_BSTGS.jpg",
   "license": "Public domain",
-  "wikidata": "Q698015"
+  "wikidata": "Q698015",
+  "bytes": 532103,
+  "tbytes": 15216
  },
  {
   "file": "leonard-peintre/12-la-madone-litta.jpg",
@@ -141,7 +163,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_attributed_-_Madonna_Litta.jpg",
   "license": "Public domain",
-  "wikidata": "Q1327676"
+  "wikidata": "Q1327676",
+  "bytes": 565958,
+  "tbytes": 17666
  },
  {
   "file": "leonard-peintre/13-portrait-d-un-musicien.jpg",
@@ -153,7 +177,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Portrait_of_a_Musician_-_Pinacoteca_Ambrosiana.jpg",
   "license": "Public domain",
-  "wikidata": "Q2338404"
+  "wikidata": "Q2338404",
+  "bytes": 393316,
+  "tbytes": 11584
  },
  {
   "file": "leonard-peintre/15-saint-jerome.jpg",
@@ -165,7 +191,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_%E2%80%94_Jerome.jpg",
   "license": "CC0",
-  "wikidata": "Q972196"
+  "wikidata": "Q972196",
+  "bytes": 617230,
+  "tbytes": 14647
  },
  {
   "file": "leonard-peintre/16-la-scapigliata.jpg",
@@ -177,7 +205,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Lascapigliata.jpg",
   "license": "Public domain",
-  "wikidata": "Q797902"
+  "wikidata": "Q797902",
+  "bytes": 649042,
+  "tbytes": 18552
  },
  {
   "file": "leonard-peintre/17-le-carton-de-sainte-anne.jpg",
@@ -189,7 +219,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Virgin_and_Child_with_Ss_Anne_and_John_the_Baptist.jpg",
   "license": "Public domain",
-  "wikidata": "Q2471531"
+  "wikidata": "Q2471531",
+  "bytes": 399553,
+  "tbytes": 12464
  },
  {
   "file": "leonard-peintre/18-le-bapteme-du-christ-avec-verrocchio.jpg",
@@ -201,6 +233,8 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Verrocchio_and_Leonardo%2C_Baptism_of_Christ%2C_c1470-75%2C_Uffizi.jpg",
   "license": "Public domain",
-  "wikidata": "Q1059211"
+  "wikidata": "Q1059211",
+  "bytes": 589249,
+  "tbytes": 22008
  }
 ]

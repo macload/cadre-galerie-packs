@@ -9,7 +9,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Henry_Joseph_Redout%C3%A9_-_Provence_or_French_Rose_-_1943.139_-_Cleveland_Museum_of_Art.jpg",
   "license": "CC0",
-  "wikidata": "B01"
+  "wikidata": "B01",
+  "bytes": 270375,
+  "tbytes": 8419
  },
  {
   "file": "botanique/02-rose-pompon.jpg",
@@ -21,7 +23,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Henry_Joseph_Redout%C3%A9_-_Pompon_Rose_-_1943.142_-_Cleveland_Museum_of_Art.jpg",
   "license": "CC0",
-  "wikidata": "B02"
+  "wikidata": "B02",
+  "bytes": 313334,
+  "tbytes": 9979
  },
  {
   "file": "botanique/03-rosa-indica-stelligera.jpg",
@@ -33,7 +37,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Henry_Joseph_Redout%C3%A9_-_Rosa_Indica_Stelligera_-_1943.140_-_Cleveland_Museum_of_Art.jpg",
   "license": "CC0",
-  "wikidata": "B03"
+  "wikidata": "B03",
+  "bytes": 273569,
+  "tbytes": 8759
  },
  {
   "file": "botanique/04-rosa-damascena-subalba.jpg",
@@ -45,7 +51,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Henry_Joseph_Redout%C3%A9_-_Les_Roses-_Rosa_Damascena%2C_subalba_-_1965.291_-_Cleveland_Museum_of_Art.jpg",
   "license": "CC0",
-  "wikidata": "B04"
+  "wikidata": "B04",
+  "bytes": 332123,
+  "tbytes": 9909
  },
  {
   "file": "botanique/05-rosa-indica.jpg",
@@ -57,7 +65,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Henry_Joseph_Redout%C3%A9_-_Les_Roses-_Rosa_indica_-_1955.473_-_Cleveland_Museum_of_Art.jpg",
   "license": "CC0",
-  "wikidata": "B05"
+  "wikidata": "B05",
+  "bytes": 304222,
+  "tbytes": 9300
  },
  {
   "file": "botanique/06-rosa-villosa-pomifera.jpg",
@@ -69,7 +79,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Henry_Joseph_Redout%C3%A9_-_Les_Roses-_Rosa_villosa%2C_pomifera_-_1955.470_-_Cleveland_Museum_of_Art.jpg",
   "license": "CC0",
-  "wikidata": "B06"
+  "wikidata": "B06",
+  "bytes": 350794,
+  "tbytes": 11197
  },
  {
   "file": "botanique/07-rosa-cinnamomea.jpg",
@@ -81,7 +93,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Henry_Joseph_Redout%C3%A9_-_Les_Roses-_Rosa_cinnamomea_-_1955.472_-_Cleveland_Museum_of_Art.jpg",
   "license": "CC0",
-  "wikidata": "B07"
+  "wikidata": "B07",
+  "bytes": 334335,
+  "tbytes": 11583
  },
  {
   "file": "botanique/08-rosa-centifolia-foliacea.jpg",
@@ -93,7 +107,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Redoute_-_Rosa_centifolia_foliacea.jpg",
   "license": "Public domain",
-  "wikidata": "B08"
+  "wikidata": "B08",
+  "bytes": 238773,
+  "tbytes": 14817
  },
  {
   "file": "botanique/09-rosa-gallica-flore-giganteo.jpg",
@@ -105,7 +121,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Redoute_-_Rosa_gallica_flore_giganteo_-_brighter.jpg",
   "license": "Public domain",
-  "wikidata": "B09"
+  "wikidata": "B09",
+  "bytes": 298725,
+  "tbytes": 13616
  },
  {
   "file": "botanique/10-rosa-gallica-pontiana.jpg",
@@ -117,7 +135,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Redoute_-_Rosa_gallica_pontiana.jpg",
   "license": "Public domain",
-  "wikidata": "B10"
+  "wikidata": "B10",
+  "bytes": 205991,
+  "tbytes": 12893
  },
  {
   "file": "botanique/11-rosa-gallica-purpuro-violacea.jpg",
@@ -129,7 +149,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Redoute_-_Rosa_gallica_purpuro-violacea_magna.jpg",
   "license": "Public domain",
-  "wikidata": "B11"
+  "wikidata": "B11",
+  "bytes": 189077,
+  "tbytes": 11581
  },
  {
   "file": "botanique/12-rosa-gallica-regalis.jpg",
@@ -141,7 +163,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Redoute_-_Rosa_gallica_regalis.jpg",
   "license": "Public domain",
-  "wikidata": "B12"
+  "wikidata": "B12",
+  "bytes": 239475,
+  "tbytes": 14296
  },
  {
   "file": "botanique/13-rosa-sulfurea.jpg",
@@ -153,7 +177,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Rosa_sulfurea_001.JPG",
   "license": "Public domain",
-  "wikidata": "B13"
+  "wikidata": "B13",
+  "bytes": 465936,
+  "tbytes": 14346
  },
  {
   "file": "botanique/14-rosa-moschata.jpg",
@@ -165,7 +191,9 @@
   "h": 676,
   "source": "https://commons.wikimedia.org/wiki/File:Rosa_moschata.jpg",
   "license": "Public domain",
-  "wikidata": "B14"
+  "wikidata": "B14",
+  "bytes": 51072,
+  "tbytes": 16563
  },
  {
   "file": "botanique/16-rosa-muscosa-multiplex.jpg",
@@ -177,7 +205,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Rosa_muscosa_multiplex_001.JPG",
   "license": "Public domain",
-  "wikidata": "B16"
+  "wikidata": "B16",
+  "bytes": 432980,
+  "tbytes": 12020
  },
  {
   "file": "botanique/17-orchidees.jpg",
@@ -189,7 +219,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Haeckel_Orchidae.jpg",
   "license": "Public domain",
-  "wikidata": "B17"
+  "wikidata": "B17",
+  "bytes": 586652,
+  "tbytes": 27728
  },
  {
   "file": "botanique/18-nepenthes.jpg",
@@ -201,7 +233,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Haeckel_Nepenthaceae.jpg",
   "license": "Public domain",
-  "wikidata": "B18"
+  "wikidata": "B18",
+  "bytes": 542249,
+  "tbytes": 26160
  },
  {
   "file": "botanique/19-fougeres.jpg",
@@ -213,7 +247,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Haeckel_Filicinae.jpg",
   "license": "Public domain",
-  "wikidata": "B19"
+  "wikidata": "B19",
+  "bytes": 620183,
+  "tbytes": 24789
  },
  {
   "file": "botanique/20-lichens.jpg",
@@ -225,7 +261,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Haeckel_Lichenes.jpg",
   "license": "Public domain",
-  "wikidata": "B20"
+  "wikidata": "B20",
+  "bytes": 603290,
+  "tbytes": 31496
  },
  {
   "file": "botanique/21-champignons.jpg",
@@ -237,7 +275,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Haeckel_Basimycetes.jpg",
   "license": "Public domain",
-  "wikidata": "B21"
+  "wikidata": "B21",
+  "bytes": 491428,
+  "tbytes": 25848
  },
  {
   "file": "botanique/22-mousses.jpg",
@@ -249,7 +289,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Haeckel_Muscinae.jpg",
   "license": "Public domain",
-  "wikidata": "B22"
+  "wikidata": "B22",
+  "bytes": 707010,
+  "tbytes": 29761
  },
  {
   "file": "botanique/23-meduses.jpg",
@@ -261,7 +303,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Haeckel_Discomedusae_8.jpg",
   "license": "Public domain",
-  "wikidata": "B23"
+  "wikidata": "B23",
+  "bytes": 755492,
+  "tbytes": 30967
  },
  {
   "file": "botanique/24-colibris.jpg",
@@ -273,6 +317,8 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Haeckel_Trochilidae.jpg",
   "license": "Public domain",
-  "wikidata": "B24"
+  "wikidata": "B24",
+  "bytes": 658628,
+  "tbytes": 27229
  }
 ]

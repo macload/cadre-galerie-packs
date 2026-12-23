@@ -9,7 +9,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Title_Page_of_Atlas_Coelestius%2C_seu_Harmonia_Macrocosmica.jpg",
   "license": "Public domain",
-  "wikidata": "c-Title%20Page%20of%20Atlas%20Coelestius%2C%20seu%20Harmonia%2"
+  "wikidata": "c-Title%20Page%20of%20Atlas%20Coelestius%2C%20seu%20Harmonia%2",
+  "bytes": 578228,
+  "tbytes": 19487
  },
  {
   "file": "cartes-du-ciel/02-le-systeme-de-copernic.jpg",
@@ -21,7 +23,9 @@
   "h": 1324,
   "source": "https://commons.wikimedia.org/wiki/File:Scenographia_systematis_Copernicani_-_CBT_5869621.jpg",
   "license": "Public domain",
-  "wikidata": "c-Scenographia%20systematis%20Copernicani%20-%20CBT%205869621."
+  "wikidata": "c-Scenographia%20systematis%20Copernicani%20-%20CBT%205869621.",
+  "bytes": 900428,
+  "tbytes": 25307
  },
  {
   "file": "cartes-du-ciel/03-le-systeme-de-ptolemee.jpg",
@@ -33,7 +37,9 @@
   "h": 1324,
   "source": "https://commons.wikimedia.org/wiki/File:Scenographia_systematis_mundani_Ptolemaici_-_CBT_5869583.jpg",
   "license": "Public domain",
-  "wikidata": "c-Scenographia%20systematis%20mundani%20Ptolemaici%20-%20CBT%2"
+  "wikidata": "c-Scenographia%20systematis%20mundani%20Ptolemaici%20-%20CBT%2",
+  "bytes": 763087,
+  "tbytes": 26972
  },
  {
   "file": "cartes-du-ciel/04-le-systeme-de-tycho-brahe.jpg",
@@ -45,7 +51,9 @@
   "h": 1324,
   "source": "https://commons.wikimedia.org/wiki/File:Scenographia_compagis_mundanae_Brahea_-_CBT_5869647.jpg",
   "license": "Public domain",
-  "wikidata": "c-Scenographia%20compagis%20mundanae%20Brahea%20-%20CBT%205869"
+  "wikidata": "c-Scenographia%20compagis%20mundanae%20Brahea%20-%20CBT%205869",
+  "bytes": 815752,
+  "tbytes": 28675
  },
  {
   "file": "cartes-du-ciel/05-planisphere-de-copernic.jpg",
@@ -57,7 +65,9 @@
   "h": 1324,
   "source": "https://commons.wikimedia.org/wiki/File:Planisphaerium_Copernicanum%2C_sive%2C_Systema_vniuersi_totius_creati_ex_hypothesi_Copernicana_in..._-_CBT_5869605.jpg",
   "license": "Public domain",
-  "wikidata": "c-Planisphaerium%20Copernicanum%2C%20sive%2C%20Systema%20vniue"
+  "wikidata": "c-Planisphaerium%20Copernicanum%2C%20sive%2C%20Systema%20vniue",
+  "bytes": 883641,
+  "tbytes": 24927
  },
  {
   "file": "cartes-du-ciel/06-planisphere-de-ptolemee.jpg",
@@ -69,7 +79,9 @@
   "h": 1324,
   "source": "https://commons.wikimedia.org/wiki/File:Planisphaerium_Ptolemaicum%2C_sive%2C_Machina_orbium_mundi_ex_hypothesi_Ptolemaica_in_plano..._-_CBT_5869542.jpg",
   "license": "Public domain",
-  "wikidata": "c-Planisphaerium%20Ptolemaicum%2C%20sive%2C%20Machina%20orbium"
+  "wikidata": "c-Planisphaerium%20Ptolemaicum%2C%20sive%2C%20Machina%20orbium",
+  "bytes": 869493,
+  "tbytes": 25835
  },
  {
   "file": "cartes-du-ciel/07-planisphere-de-tycho-brahe.jpg",
@@ -81,7 +93,9 @@
   "h": 1324,
   "source": "https://commons.wikimedia.org/wiki/File:Planisphaerium_Braheum%2C_sive%2C_Structura_mundi_totius_ex_hypothesi_Tychonis_Brahei_in..._-_CBT_5869634.jpg",
   "license": "Public domain",
-  "wikidata": "c-Planisphaerium%20Braheum%2C%20sive%2C%20Structura%20mundi%20"
+  "wikidata": "c-Planisphaerium%20Braheum%2C%20sive%2C%20Structura%20mundi%20",
+  "bytes": 812194,
+  "tbytes": 23179
  },
  {
   "file": "cartes-du-ciel/08-planisphere-d-aratos.jpg",
@@ -93,7 +107,9 @@
   "h": 1324,
   "source": "https://commons.wikimedia.org/wiki/File:Planisphaerium_Arateum%2C_sive%2C_Compages_orbium_mundanorum_ex_hypothesi_Aratea_in_plano..._-_CBT_5869649.jpg",
   "license": "Public domain",
-  "wikidata": "c-Planisphaerium%20Arateum%2C%20sive%2C%20Compages%20orbium%20"
+  "wikidata": "c-Planisphaerium%20Arateum%2C%20sive%2C%20Compages%20orbium%20",
+  "bytes": 782593,
+  "tbytes": 24968
  },
  {
   "file": "cartes-du-ciel/09-les-constellations-du-nord.jpg",
@@ -105,7 +121,9 @@
   "h": 1333,
   "source": "https://commons.wikimedia.org/wiki/File:Haemisphaerium_stellatum_boreale_antiquum_-_CBT_5870375.jpg",
   "license": "Public domain",
-  "wikidata": "c-Haemisphaerium%20stellatum%20boreale%20antiquum%20-%20CBT%20"
+  "wikidata": "c-Haemisphaerium%20stellatum%20boreale%20antiquum%20-%20CBT%20",
+  "bytes": 889532,
+  "tbytes": 31976
  },
  {
   "file": "cartes-du-ciel/10-les-constellations-du-sud.jpg",
@@ -117,7 +135,9 @@
   "h": 1322,
   "source": "https://commons.wikimedia.org/wiki/File:Haemisphaerium_stellatum_australe_antiquum_-_CBT_5870414.jpg",
   "license": "Public domain",
-  "wikidata": "c-Haemisphaerium%20stellatum%20australe%20antiquum%20-%20CBT%2"
+  "wikidata": "c-Haemisphaerium%20stellatum%20australe%20antiquum%20-%20CBT%2",
+  "bytes": 862106,
+  "tbytes": 29208
  },
  {
   "file": "cartes-du-ciel/11-le-ciel-chretien-hemisphere-nord.jpg",
@@ -129,7 +149,9 @@
   "h": 1333,
   "source": "https://commons.wikimedia.org/wiki/File:Coeli_stellati_christiani_haemisphaerium_prius_-_CBT_5870336.jpg",
   "license": "Public domain",
-  "wikidata": "c-Coeli%20stellati%20christiani%20haemisphaerium%20prius%20-%2"
+  "wikidata": "c-Coeli%20stellati%20christiani%20haemisphaerium%20prius%20-%2",
+  "bytes": 1008972,
+  "tbytes": 33548
  },
  {
   "file": "cartes-du-ciel/12-le-ciel-chretien-hemisphere-sud.jpg",
@@ -141,7 +163,9 @@
   "h": 1333,
   "source": "https://commons.wikimedia.org/wiki/File:Coeli_stellati_christiani_haemisphaerium_posterius_-_CBT_5870364.jpg",
   "license": "Public domain",
-  "wikidata": "c-Coeli%20stellati%20christiani%20haemisphaerium%20posterius%2"
+  "wikidata": "c-Coeli%20stellati%20christiani%20haemisphaerium%20posterius%2",
+  "bytes": 953104,
+  "tbytes": 31716
  },
  {
   "file": "cartes-du-ciel/13-le-ciel-au-dessus-de-la-terre.jpg",
@@ -153,7 +177,9 @@
   "h": 1395,
   "source": "https://commons.wikimedia.org/wiki/File:Haemisphaerii_borealis_coeli_et_terrae_sphaerica_scenographia_-_CBT_5870392FXD.jpg",
   "license": "Public domain",
-  "wikidata": "c-Haemisphaerii%20borealis%20coeli%20et%20terrae%20sphaerica%2"
+  "wikidata": "c-Haemisphaerii%20borealis%20coeli%20et%20terrae%20sphaerica%2",
+  "bytes": 1121498,
+  "tbytes": 31250
  },
  {
   "file": "cartes-du-ciel/14-les-phases-de-la-lune.jpg",
@@ -165,7 +191,9 @@
   "h": 1333,
   "source": "https://commons.wikimedia.org/wiki/File:Typus_selenographicus_Lunae_phases_et_aspectus_varios_adumbrans_-_CBT_5870173.jpg",
   "license": "Public domain",
-  "wikidata": "c-Typus%20selenographicus%20Lunae%20phases%20et%20aspectus%20v"
+  "wikidata": "c-Typus%20selenographicus%20Lunae%20phases%20et%20aspectus%20v",
+  "bytes": 987538,
+  "tbytes": 21069
  },
  {
   "file": "cartes-du-ciel/15-la-taille-des-astres.jpg",
@@ -177,7 +205,9 @@
   "h": 1324,
   "source": "https://commons.wikimedia.org/wiki/File:Corporum_coelestium_magnitudines_-_CBT_5869938.jpg",
   "license": "Public domain",
-  "wikidata": "c-Corporum%20coelestium%20magnitudines%20-%20CBT%205869938.jpg"
+  "wikidata": "c-Corporum%20coelestium%20magnitudines%20-%20CBT%205869938.jpg",
+  "bytes": 866365,
+  "tbytes": 22446
  },
  {
   "file": "cartes-du-ciel/16-les-orbites-des-planetes.jpg",
@@ -189,6 +219,8 @@
   "h": 1324,
   "source": "https://commons.wikimedia.org/wiki/File:Orbium_planetarum_Terram_complectentium_scenographia_-_CBT_5869591.jpg",
   "license": "Public domain",
-  "wikidata": "c-Orbium%20planetarum%20Terram%20complectentium%20scenographia"
+  "wikidata": "c-Orbium%20planetarum%20Terram%20complectentium%20scenographia",
+  "bytes": 753132,
+  "tbytes": 27252
  }
 ]

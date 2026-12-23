@@ -9,7 +9,9 @@
   "h": 1241,
   "source": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression%2C_Sunrise.jpg",
   "license": "Public domain",
-  "wikidata": "Q328523"
+  "wikidata": "Q328523",
+  "bytes": 458698,
+  "tbytes": 11496
  },
  {
   "file": "impressionnistes/02-terrasse-a-sainte-adresse.jpg",
@@ -21,7 +23,9 @@
   "h": 1199,
   "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Jardin_%C3%A0_Sainte-Adresse.jpg",
   "license": "Public domain",
-  "wikidata": "Q432253"
+  "wikidata": "Q432253",
+  "bytes": 495570,
+  "tbytes": 19052
  },
  {
   "file": "impressionnistes/03-la-femme-a-l-ombrelle-madame-monet-et-so.jpg",
@@ -33,7 +37,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "Q2395218"
+  "wikidata": "Q2395218",
+  "bytes": 634894,
+  "tbytes": 20129
  },
  {
   "file": "impressionnistes/04-femmes-au-jardin.jpg",
@@ -45,7 +51,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_024.jpg",
   "license": "Public domain",
-  "wikidata": "Q2734892"
+  "wikidata": "Q2734892",
+  "bytes": 488668,
+  "tbytes": 29300
  },
  {
   "file": "impressionnistes/05-la-pie.jpg",
@@ -57,7 +65,9 @@
   "h": 1085,
   "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "Q4429116"
+  "wikidata": "Q4429116",
+  "bytes": 465185,
+  "tbytes": 17312
  },
  {
   "file": "impressionnistes/06-la-grenouillere.jpg",
@@ -69,7 +79,9 @@
   "h": 1197,
   "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_La_Grenouill%C3%A9re.jpg",
   "license": "Public domain",
-  "wikidata": "Q941549"
+  "wikidata": "Q941549",
+  "bytes": 786450,
+  "tbytes": 26705
  },
  {
   "file": "impressionnistes/07-la-japonaise.jpg",
@@ -81,7 +93,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_La_Japonaise_%28Museum_of_Fine_Arts%2C_Boston%29.jpg",
   "license": "Public domain",
-  "wikidata": "Q10322900"
+  "wikidata": "Q10322900",
+  "bytes": 495355,
+  "tbytes": 19834
  },
  {
   "file": "impressionnistes/08-les-regates-a-sainte-adresse.jpg",
@@ -93,7 +107,9 @@
   "h": 1178,
   "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet%2C_1867%2C_Regatta_at_Sainte-Adresse%2C_Metropolitan_Museum_of_Art.jpg",
   "license": "Public domain",
-  "wikidata": "Q734082"
+  "wikidata": "Q734082",
+  "bytes": 493204,
+  "tbytes": 16957
  },
  {
   "file": "impressionnistes/09-regates-a-argenteuil.jpg",
@@ -105,7 +121,9 @@
   "h": 1031,
   "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Regattas_at_Argenteuil_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "Q3454959"
+  "wikidata": "Q3454959",
+  "bytes": 491447,
+  "tbytes": 12471
  },
  {
   "file": "impressionnistes/10-le-jardin-de-l-artiste-a-giverny.jpg",
@@ -117,7 +135,9 @@
   "h": 871,
   "source": "https://commons.wikimedia.org/wiki/File:Monet_-_Monets_Garten_in_Giverny.jpg",
   "license": "Public domain",
-  "wikidata": "Q3794124"
+  "wikidata": "Q3794124",
+  "bytes": 308329,
+  "tbytes": 31934
  },
  {
   "file": "impressionnistes/11-printemps.jpg",
@@ -129,7 +149,9 @@
   "h": 1223,
   "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Springtime_-_Walters_3711.jpg",
   "license": "Public domain",
-  "wikidata": "Q7581196"
+  "wikidata": "Q7581196",
+  "bytes": 653738,
+  "tbytes": 19109
  },
  {
   "file": "impressionnistes/12-san-giorgio-maggiore-au-crepuscule.jpg",
@@ -141,7 +163,9 @@
   "h": 1134,
   "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet%2C_Saint-Georges_majeur_au_cr%C3%A9puscule.jpg",
   "license": "Public domain",
-  "wikidata": "Q3947218"
+  "wikidata": "Q3947218",
+  "bytes": 922987,
+  "tbytes": 17898
  },
  {
   "file": "impressionnistes/13-les-coquelicots.jpg",
@@ -153,7 +177,9 @@
   "h": 1220,
   "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Poppy_Field_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "Q3231771"
+  "wikidata": "Q3231771",
+  "bytes": 532449,
+  "tbytes": 14102
  },
  {
   "file": "impressionnistes/14-bal-du-moulin-de-la-galette.jpg",
@@ -165,7 +191,9 @@
   "h": 1189,
   "source": "https://commons.wikimedia.org/wiki/File:Renoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg",
   "license": "Public domain",
-  "wikidata": "Q683274"
+  "wikidata": "Q683274",
+  "bytes": 578647,
+  "tbytes": 25629
  },
  {
   "file": "impressionnistes/15-le-dejeuner-des-canotiers.jpg",
@@ -177,7 +205,9 @@
   "h": 1185,
   "source": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "Q1167907"
+  "wikidata": "Q1167907",
+  "bytes": 504769,
+  "tbytes": 21926
  },
  {
   "file": "impressionnistes/16-la-balancoire.jpg",
@@ -189,7 +219,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Swing-Renoir.jpeg",
   "license": "CC0",
-  "wikidata": "Q1118456"
+  "wikidata": "Q1118456",
+  "bytes": 686672,
+  "tbytes": 22200
  },
  {
   "file": "impressionnistes/17-jeunes-filles-au-piano.jpg",
@@ -201,7 +233,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Auguste_Renoir_-_Young_Girls_at_the_Piano_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "Q3808227"
+  "wikidata": "Q3808227",
+  "bytes": 407706,
+  "tbytes": 15343
  },
  {
   "file": "impressionnistes/18-les-deux-surs.jpg",
@@ -213,7 +247,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Two_Sisters_%28On_the_Terrace%29_-_1933.455_-_Art_Institute_of_Chicago.jpg",
   "license": "Public domain",
-  "wikidata": "Q630121"
+  "wikidata": "Q630121",
+  "bytes": 711296,
+  "tbytes": 24107
  },
  {
   "file": "impressionnistes/19-les-parapluies.jpg",
@@ -225,7 +261,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir%2C_The_Umbrellas%2C_ca._1881-86.jpg",
   "license": "Public domain",
-  "wikidata": "Q1114571"
+  "wikidata": "Q1114571",
+  "bytes": 363358,
+  "tbytes": 15948
  },
  {
   "file": "impressionnistes/20-lise-a-l-ombrelle.jpg",
@@ -237,7 +275,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Lise_with_a_Parasol.jpg",
   "license": "Public domain",
-  "wikidata": "Q2783729"
+  "wikidata": "Q2783729",
+  "bytes": 329152,
+  "tbytes": 12633
  },
  {
   "file": "impressionnistes/21-la-danse-a-bougival.jpg",
@@ -249,7 +289,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Dance-At-Bougival.jpg",
   "license": "Public domain",
-  "wikidata": "Q4451145"
+  "wikidata": "Q4451145",
+  "bytes": 320467,
+  "tbytes": 12272
  },
  {
   "file": "impressionnistes/22-la-classe-de-danse.jpg",
@@ -261,7 +303,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_The_Ballet_Class_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "Q3821820"
+  "wikidata": "Q3821820",
+  "bytes": 655431,
+  "tbytes": 18171
  },
  {
   "file": "impressionnistes/23-repetition-d-un-ballet-sur-la-scene.jpg",
@@ -273,7 +317,9 @@
   "h": 1275,
   "source": "https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_R%C3%A9p%C3%A9tition_d%27un_ballet_sur_la_sc%C3%A8ne.jpg",
   "license": "Public domain",
-  "wikidata": "Q3924416"
+  "wikidata": "Q3924416",
+  "bytes": 497186,
+  "tbytes": 16566
  },
  {
   "file": "impressionnistes/24-fenaison-a-eragny.jpg",
@@ -285,7 +331,9 @@
   "h": 1337,
   "source": "https://commons.wikimedia.org/wiki/File:Hay_Harvest_at_%C3%89ragny%2C_1901%2C_Camille_Pissarro.jpg",
   "license": "Public domain",
-  "wikidata": "Q5407253"
+  "wikidata": "Q5407253",
+  "bytes": 1023171,
+  "tbytes": 25846
  },
  {
   "file": "impressionnistes/25-boulevard-montmartre-mardi-gras.jpg",
@@ -297,7 +345,9 @@
   "h": 1264,
   "source": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Boulevard_Montmartre%2C_Mardi_Gras_%281897%29.jpg",
   "license": "Public domain",
-  "wikidata": "Q4949655"
+  "wikidata": "Q4949655",
+  "bytes": 734718,
+  "tbytes": 20449
  },
  {
   "file": "impressionnistes/26-rue-saint-honore-apres-midi-effet-de-plu.jpg",
@@ -309,7 +359,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Rue_Saint-Honor%C3%A9%2C_dans_l%27apr%C3%A8s-midi._Effet_de_pluie.jpg",
   "license": "Public domain",
-  "wikidata": "Q21191272"
+  "wikidata": "Q21191272",
+  "bytes": 638236,
+  "tbytes": 21512
  },
  {
   "file": "impressionnistes/27-la-corbeille-de-pommes.jpg",
@@ -321,7 +373,9 @@
   "h": 1281,
   "source": "https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_The_Basket_of_Apples_-_1926.252_-_Art_Institute_of_Chicago.jpg",
   "license": "Public domain",
-  "wikidata": "Q3956440"
+  "wikidata": "Q3956440",
+  "bytes": 747804,
+  "tbytes": 20347
  },
  {
   "file": "impressionnistes/28-la-montagne-sainte-victoire-vue-de-belle.jpg",
@@ -333,7 +387,9 @@
   "h": 1293,
   "source": "https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_Mont_Sainte-Victoire_%28La_Montagne_Sainte-Victoire%29_-_BF13_-_Barnes_Foundation.jpg",
   "license": "Public domain",
-  "wikidata": "Q3210778"
+  "wikidata": "Q3210778",
+  "bytes": 658354,
+  "tbytes": 24597
  },
  {
   "file": "impressionnistes/29-le-berceau.jpg",
@@ -345,7 +401,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Berthe_Morisot_-_Le_berceau.jpg",
   "license": "Public domain",
-  "wikidata": "Q5966403"
+  "wikidata": "Q5966403",
+  "bytes": 661795,
+  "tbytes": 15285
  },
  {
   "file": "impressionnistes/30-jour-d-ete.jpg",
@@ -357,6 +415,8 @@
   "h": 978,
   "source": "https://commons.wikimedia.org/wiki/File:Berthe_Morisot_-_Jour_d%27%C3%A9t%C3%A9%2C_1879.jpg",
   "license": "Public domain",
-  "wikidata": "Q14942039"
+  "wikidata": "Q14942039",
+  "bytes": 560723,
+  "tbytes": 18590
  }
 ]

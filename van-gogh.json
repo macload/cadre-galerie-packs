@@ -9,7 +9,9 @@
   "h": 1267,
   "source": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "Q45585"
+  "wikidata": "Q45585",
+  "bytes": 834380,
+  "tbytes": 25913
  },
  {
   "file": "van-gogh/02-les-tournesols.jpg",
@@ -21,7 +23,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Sunflowers_%281888%2C_National_Gallery_London%29.jpg",
   "license": "Public domain",
-  "wikidata": "Q21948567"
+  "wikidata": "Q21948567",
+  "bytes": 665771,
+  "tbytes": 17421
  },
  {
   "file": "van-gogh/03-la-chambre.jpg",
@@ -33,7 +37,9 @@
   "h": 1269,
   "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "Q18713070"
+  "wikidata": "Q18713070",
+  "bytes": 688951,
+  "tbytes": 18474
  },
  {
   "file": "van-gogh/04-les-iris.jpg",
@@ -45,7 +51,9 @@
   "h": 1223,
   "source": "https://commons.wikimedia.org/wiki/File:Irises-Vincent_van_Gogh.jpg",
   "license": "Public domain",
-  "wikidata": "Q2282256"
+  "wikidata": "Q2282256",
+  "bytes": 775261,
+  "tbytes": 30003
  },
  {
   "file": "van-gogh/05-terrasse-du-cafe-le-soir.jpg",
@@ -57,7 +65,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_%28Place_du_Forum%29_1888.jpg",
   "license": "Public domain",
-  "wikidata": "Q1025704"
+  "wikidata": "Q1025704",
+  "bytes": 599379,
+  "tbytes": 21485
  },
  {
   "file": "van-gogh/06-amandier-en-fleurs.jpg",
@@ -69,7 +79,9 @@
   "h": 1264,
   "source": "https://commons.wikimedia.org/wiki/File:Amandelbloesem_-_s0176V1962_-_Van_Gogh_Museum.jpg",
   "license": "Public domain",
-  "wikidata": "Q1432536"
+  "wikidata": "Q1432536",
+  "bytes": 652803,
+  "tbytes": 20325
  },
  {
   "file": "van-gogh/07-nuit-etoilee-sur-le-rhone.jpg",
@@ -81,7 +93,9 @@
   "h": 1236,
   "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "Q1464531"
+  "wikidata": "Q1464531",
+  "bytes": 728718,
+  "tbytes": 18565
  },
  {
   "file": "van-gogh/08-champ-de-ble-aux-corbeaux.jpg",
@@ -93,7 +107,9 @@
   "h": 767,
   "source": "https://commons.wikimedia.org/wiki/File:Korenveld_met_kraaien_-_s0149V1962_-_Van_Gogh_Museum.jpg",
   "license": "Public domain",
-  "wikidata": "Q634122"
+  "wikidata": "Q634122",
+  "bytes": 526779,
+  "tbytes": 16983
  },
  {
   "file": "van-gogh/09-le-cafe-de-nuit.jpg",
@@ -105,7 +121,9 @@
   "h": 1263,
   "source": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_The_Night_Caf%C3%A9_%281888%29.jpg",
   "license": "Public domain",
-  "wikidata": "Q674846"
+  "wikidata": "Q674846",
+  "bytes": 676604,
+  "tbytes": 21015
  },
  {
   "file": "van-gogh/10-la-maison-jaune.jpg",
@@ -117,7 +135,9 @@
   "h": 1241,
   "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_yellow_house_%28%27The_street%27%29.jpg",
   "license": "Public domain",
-  "wikidata": "Q2200610"
+  "wikidata": "Q2200610",
+  "bytes": 631471,
+  "tbytes": 15396
  },
  {
   "file": "van-gogh/11-la-vigne-rouge.jpg",
@@ -129,7 +149,9 @@
   "h": 1275,
   "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Red_Vineyard_at_Arles_%281888%29.jpg",
   "license": "Public domain",
-  "wikidata": "Q1926628"
+  "wikidata": "Q1926628",
+  "bytes": 892799,
+  "tbytes": 29293
  },
  {
   "file": "van-gogh/12-l-eglise-d-auvers-sur-oise.jpg",
@@ -141,7 +163,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "Q1213917"
+  "wikidata": "Q1213917",
+  "bytes": 706937,
+  "tbytes": 25144
  },
  {
   "file": "van-gogh/13-route-avec-un-cypres-et-une-etoile.jpg",
@@ -153,7 +177,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Road_with_Cypress_and_Star_-_c._12-15_May_1890.jpg",
   "license": "Public domain",
-  "wikidata": "Q5930190"
+  "wikidata": "Q5930190",
+  "bytes": 1066396,
+  "tbytes": 31349
  },
  {
   "file": "van-gogh/14-les-cypres.jpg",
@@ -165,7 +191,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Cypresses_MET_DP130999.jpg",
   "license": "CC0",
-  "wikidata": "Q867510"
+  "wikidata": "Q867510",
+  "bytes": 709246,
+  "tbytes": 26410
  },
  {
   "file": "van-gogh/15-champ-de-ble-avec-cypres.jpg",
@@ -177,7 +205,9 @@
   "h": 1273,
   "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Wheat_Field_with_Cypresses_%28National_Gallery_version%29.jpg",
   "license": "Public domain",
-  "wikidata": "Q26221169"
+  "wikidata": "Q26221169",
+  "bytes": 662431,
+  "tbytes": 21210
  },
  {
   "file": "van-gogh/17-pechers-en-fleurs.jpg",
@@ -189,7 +219,9 @@
   "h": 1274,
   "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Perzikbomen_in_bloei.jpg",
   "license": "Public domain",
-  "wikidata": "Q26221132"
+  "wikidata": "Q26221132",
+  "bytes": 779088,
+  "tbytes": 25078
  },
  {
   "file": "van-gogh/18-barques-aux-saintes-maries.jpg",
@@ -201,7 +233,9 @@
   "h": 1293,
   "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Vissersboten_op_het_strand_van_Les_Saintes-Maries-de-la-Mer_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "Q2884896"
+  "wikidata": "Q2884896",
+  "bytes": 757204,
+  "tbytes": 19601
  },
  {
   "file": "van-gogh/19-la-moisson.jpg",
@@ -213,7 +247,9 @@
   "h": 1263,
   "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_De_oogst_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "Q4892867"
+  "wikidata": "Q4892867",
+  "bytes": 811750,
+  "tbytes": 21777
  },
  {
   "file": "van-gogh/20-le-semeur-au-soleil-couchant.jpg",
@@ -225,7 +261,9 @@
   "h": 1265,
   "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Le_Semeur_au_soleil_couchant_-_49_-_Foundation_E.G._B%C3%BChrle_Collection.jpg",
   "license": "Public domain",
-  "wikidata": "Q26220279"
+  "wikidata": "Q26220279",
+  "bytes": 872660,
+  "tbytes": 19959
  },
  {
   "file": "van-gogh/22-la-meridienne.jpg",
@@ -237,7 +275,9 @@
   "h": 1261,
   "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_siesta_%28after_Millet%29_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "Q11826275"
+  "wikidata": "Q11826275",
+  "bytes": 789291,
+  "tbytes": 21196
  },
  {
   "file": "van-gogh/23-le-pont-de-langlois.jpg",
@@ -249,7 +289,9 @@
   "h": 1333,
   "source": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-Die_Br%C3%BCcke_von_Langlois_in_Arles_mit_W%C3%A4scherinnen.jpeg",
   "license": "Public domain",
-  "wikidata": "Q24020201"
+  "wikidata": "Q24020201",
+  "bytes": 845586,
+  "tbytes": 27875
  },
  {
   "file": "van-gogh/24-autoportrait-au-chapeau-de-paille.jpg",
@@ -261,7 +303,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Van_Gogh_Self-Portrait_with_Straw_Hat_1887-Metropolitan.jpg",
   "license": "Public domain",
-  "wikidata": "Q19911684"
+  "wikidata": "Q19911684",
+  "bytes": 869934,
+  "tbytes": 23794
  },
  {
   "file": "van-gogh/25-autoportrait.jpg",
@@ -273,7 +317,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "Q3630735"
+  "wikidata": "Q3630735",
+  "bytes": 691328,
+  "tbytes": 19982
  },
  {
   "file": "van-gogh/26-le-pere-tanguy.jpg",
@@ -285,7 +331,9 @@
   "h": 1008,
   "source": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Portrait_of_Pere_Tanguy_1887-8.JPG",
   "license": "Public domain",
-  "wikidata": "Q13528770"
+  "wikidata": "Q13528770",
+  "bytes": 214912,
+  "tbytes": 26685
  },
  {
   "file": "van-gogh/27-la-mousme.jpg",
@@ -297,7 +345,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Vangogh_mousme.jpg",
   "license": "Public domain",
-  "wikidata": "Q948894"
+  "wikidata": "Q948894",
+  "bytes": 670593,
+  "tbytes": 23569
  },
  {
   "file": "van-gogh/28-le-facteur-roulin.jpg",
@@ -309,6 +359,8 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Portret_van_de_postbode_Joseph_Roulin.jpg",
   "license": "Public domain",
-  "wikidata": "Q1117805"
+  "wikidata": "Q1117805",
+  "bytes": 405199,
+  "tbytes": 20459
  }
 ]

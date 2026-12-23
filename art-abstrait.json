@@ -9,7 +9,9 @@
   "h": 1199,
   "source": "https://commons.wikimedia.org/wiki/File:%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9_%D1%81%D1%83%D0%BF%D1%80%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B2%D0%B0%D0%B4%D1%80%D0%B0%D1%82._1915._%D0%93%D0%A2%D0%93.png",
   "license": "Public domain",
-  "wikidata": "Q1170315"
+  "wikidata": "Q1170315",
+  "bytes": 285726,
+  "tbytes": 16167
  },
  {
   "file": "art-abstrait/02-carre-blanc-sur-fond-blanc.jpg",
@@ -21,7 +23,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:White_on_White_%28Malevich%2C_1918%29.png",
   "license": "Public domain",
-  "wikidata": "Q579455"
+  "wikidata": "Q579455",
+  "bytes": 511453,
+  "tbytes": 9715
  },
  {
   "file": "art-abstrait/03-carre-rouge.jpg",
@@ -33,7 +37,9 @@
   "h": 700,
   "source": "https://commons.wikimedia.org/wiki/File:Red_Square._Visual_Realism_of_a_Peasant_Woman_in_Two_Dimensions.jpg",
   "license": "Public domain",
-  "wikidata": "Q17086791"
+  "wikidata": "Q17086791",
+  "bytes": 35798,
+  "tbytes": 8547
  },
  {
   "file": "art-abstrait/04-composition-suprematiste.jpg",
@@ -45,7 +51,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Suprematist_Composition_-_Kazimir_Malevich.jpg",
   "license": "Public domain",
-  "wikidata": "Q1523466"
+  "wikidata": "Q1523466",
+  "bytes": 327297,
+  "tbytes": 15790
  },
  {
   "file": "art-abstrait/05-croix-noire.jpg",
@@ -57,7 +65,9 @@
   "h": 600,
   "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D0%B5%D1%81%D1%82._1915.png",
   "license": "Public domain",
-  "wikidata": "Q18170345"
+  "wikidata": "Q18170345",
+  "bytes": 56434,
+  "tbytes": 10483
  },
  {
   "file": "art-abstrait/06-cercle-noir.jpg",
@@ -69,7 +79,9 @@
   "h": 543,
   "source": "https://commons.wikimedia.org/wiki/File:Black_circle.jpg",
   "license": "Public domain",
-  "wikidata": "Q4518897"
+  "wikidata": "Q4518897",
+  "bytes": 21515,
+  "tbytes": 9962
  },
  {
   "file": "art-abstrait/07-le-remouleur.jpg",
@@ -81,7 +93,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:The_Knife_Grinder_Principle_of_Glittering_by_Kazimir_Malevich.jpeg",
   "license": "Public domain",
-  "wikidata": "Q18112999"
+  "wikidata": "Q18112999",
+  "bytes": 622814,
+  "tbytes": 26601
  },
  {
   "file": "art-abstrait/08-un-anglais-a-moscou.jpg",
@@ -93,7 +107,9 @@
   "h": 850,
   "source": "https://commons.wikimedia.org/wiki/File:An_Englishman_in_Moscow%2C_by_Kazimir_Malevich.jpg",
   "license": "Public domain",
-  "wikidata": "Q24057722"
+  "wikidata": "Q24057722",
+  "bytes": 98760,
+  "tbytes": 19898
  },
  {
   "file": "art-abstrait/09-arbre-rouge.jpg",
@@ -105,7 +121,9 @@
   "h": 1129,
   "source": "https://commons.wikimedia.org/wiki/File:Piet_Mondrian%2C_1908-10%2C_Evening%3B_Red_Tree_%28Avond%3B_De_rode_boom%29%2C_oil_on_canvas%2C_70_x_99_cm%2C_Gemeentemuseum_Den_Haag.jpg",
   "license": "Public domain",
-  "wikidata": "Q3818263"
+  "wikidata": "Q3818263",
+  "bytes": 777168,
+  "tbytes": 24314
  },
  {
   "file": "art-abstrait/10-arbre-argente.jpg",
@@ -117,7 +135,9 @@
   "h": 1182,
   "source": "https://commons.wikimedia.org/wiki/File:Gray_Tree_1911.jpg",
   "license": "Public domain",
-  "wikidata": "Q5598238"
+  "wikidata": "Q5598238",
+  "bytes": 578527,
+  "tbytes": 22219
  },
  {
   "file": "art-abstrait/11-composition-ii-en-rouge-bleu-et-jaune.jpg",
@@ -129,7 +149,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan%2C_1930_-_Mondrian_Composition_II_in_Red%2C_Blue%2C_and_Yellow.jpg",
   "license": "Public domain",
-  "wikidata": "Q19609193"
+  "wikidata": "Q19609193",
+  "bytes": 401087,
+  "tbytes": 9003
  },
  {
   "file": "art-abstrait/12-composition-10-en-noir-et-blanc.jpg",
@@ -141,7 +163,9 @@
   "h": 1265,
   "source": "https://commons.wikimedia.org/wiki/File:Mondrian_-_Composition_10_in_Black_and_White_%281915%29.jpg",
   "license": "Public domain",
-  "wikidata": "Q19609196"
+  "wikidata": "Q19609196",
+  "bytes": 445319,
+  "tbytes": 21439
  },
  {
   "file": "art-abstrait/13-composition-vii.jpg",
@@ -153,7 +177,9 @@
   "h": 1063,
   "source": "https://commons.wikimedia.org/wiki/File:Composition_VII_-_Wassily_Kandinsky%2C_GAC.jpg",
   "license": "Public domain",
-  "wikidata": "Q2990634"
+  "wikidata": "Q2990634",
+  "bytes": 595921,
+  "tbytes": 25038
  },
  {
   "file": "art-abstrait/14-composition-vi.jpg",
@@ -165,7 +191,9 @@
   "h": 745,
   "source": "https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky%2C_1913_-_Composition_6.jpg",
   "license": "Public domain",
-  "wikidata": "Q16543389"
+  "wikidata": "Q16543389",
+  "bytes": 203829,
+  "tbytes": 24156
  },
  {
   "file": "art-abstrait/15-composition-iv.jpg",
@@ -177,7 +205,9 @@
   "h": 1000,
   "source": "https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky%2C_1911_-_Composition_No_4.jpg",
   "license": "Public domain",
-  "wikidata": "Q8348832"
+  "wikidata": "Q8348832",
+  "bytes": 363021,
+  "tbytes": 25818
  },
  {
   "file": "art-abstrait/16-composition-v.jpg",
@@ -189,7 +219,9 @@
   "h": 1118,
   "source": "https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky%2C_Komposition_V%2C_1911.jpg",
   "license": "Public domain",
-  "wikidata": "Q18709552"
+  "wikidata": "Q18709552",
+  "bytes": 428824,
+  "tbytes": 23990
  },
  {
   "file": "art-abstrait/17-le-cavalier-bleu.jpg",
@@ -201,7 +233,9 @@
   "h": 600,
   "source": "https://commons.wikimedia.org/wiki/File:Kandinsky-Blue_Rider.jpg",
   "license": "Public domain",
-  "wikidata": "Q3793374"
+  "wikidata": "Q3793374",
+  "bytes": 104253,
+  "tbytes": 31245
  },
  {
   "file": "art-abstrait/18-sur-blanc-ii.jpg",
@@ -213,7 +247,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky%2C_1923_-_On_White_II.jpg",
   "license": "Public domain",
-  "wikidata": "Q18705520"
+  "wikidata": "Q18705520",
+  "bytes": 510557,
+  "tbytes": 19559
  },
  {
   "file": "art-abstrait/19-jaune-rouge-bleu.jpg",
@@ -225,7 +261,9 @@
   "h": 1029,
   "source": "https://commons.wikimedia.org/wiki/File:Kandinsky_-_Jaune_Rouge_Bleu.jpg",
   "license": "Public domain",
-  "wikidata": "Q18705525"
+  "wikidata": "Q18705525",
+  "bytes": 340724,
+  "tbytes": 18488
  },
  {
   "file": "art-abstrait/20-la-vie-coloree.jpg",
@@ -237,7 +275,9 @@
   "h": 800,
   "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%BD%D0%B4%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%9A%D1%80%D0%B0%D1%81%D0%BE%D1%87%D0%BD%D0%B0%D1%8F_%D0%B6%D0%B8%D0%B7%D0%BD%D1%8C_1.jpg",
   "license": "Public domain",
-  "wikidata": "Q3825010"
+  "wikidata": "Q3825010",
+  "bytes": 274284,
+  "tbytes": 32267
  },
  {
   "file": "art-abstrait/21-composition-viii.jpg",
@@ -249,7 +289,9 @@
   "h": 1166,
   "source": "https://commons.wikimedia.org/wiki/File:Kandinsky_-_Composition_8%2C_July_1923.jpg",
   "license": "CC0",
-  "wikidata": "Q19609199"
+  "wikidata": "Q19609199",
+  "bytes": 459192,
+  "tbytes": 21804
  },
  {
   "file": "art-abstrait/22-quelques-cercles.jpg",
@@ -261,7 +303,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky%2C_1926_-_Several_Circles%2C_Gugg_0910_25.jpg",
   "license": "Public domain",
-  "wikidata": "Q3609042"
+  "wikidata": "Q3609042",
+  "bytes": 375259,
+  "tbytes": 16606
  },
  {
   "file": "art-abstrait/23-dans-le-gris.jpg",
@@ -273,7 +317,9 @@
   "h": 1162,
   "source": "https://commons.wikimedia.org/wiki/File:Kandinsky_-_Im_Grau%2C_1919%2C_GAC.jpg",
   "license": "Public domain",
-  "wikidata": "Q3874360"
+  "wikidata": "Q3874360",
+  "bytes": 564684,
+  "tbytes": 23433
  },
  {
   "file": "art-abstrait/24-accent-en-rose.jpg",
@@ -285,7 +331,9 @@
   "h": 1600,
   "source": "https://commons.wikimedia.org/wiki/File:Accent_on_Pink_-_Wassily_Kandinsky.jpg",
   "license": "Public domain",
-  "wikidata": "Q3604080"
+  "wikidata": "Q3604080",
+  "bytes": 441442,
+  "tbytes": 16768
  },
  {
   "file": "art-abstrait/25-trame-noire.jpg",
@@ -297,7 +345,9 @@
   "h": 1448,
   "source": "https://commons.wikimedia.org/wiki/File:Trame_noire_%28Schwarzer_Raster%29_Vassily_Kandinsky_%281922%29_Mus%C3%A9e_d%27Arts_de_Nantes_F%C3%A9vrier_2024_%28sans_cadre%29.jpg",
   "license": "Public domain",
-  "wikidata": "Q18705518"
+  "wikidata": "Q18705518",
+  "bytes": 363236,
+  "tbytes": 24370
  },
  {
   "file": "art-abstrait/26-impression-iii.jpg",
@@ -309,7 +359,9 @@
   "h": 1248,
   "source": "https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky_-_Impression_III_%28Concert%29_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "wikidata": "Q3797004"
+  "wikidata": "Q3797004",
+  "bytes": 556711,
+  "tbytes": 21127
  },
  {
   "file": "art-abstrait/27-improvisation-19.jpg",
@@ -321,7 +373,9 @@
   "h": 1362,
   "source": "https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky_-_Improvisation_19_-_GMS_79_-_Lenbachhaus.jpg",
   "license": "Public domain",
-  "wikidata": "Q3797022"
+  "wikidata": "Q3797022",
+  "bytes": 572406,
+  "tbytes": 23075
  },
  {
   "file": "art-abstrait/28-tache-rouge-ii.jpg",
@@ -333,6 +387,8 @@
   "h": 1210,
   "source": "https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky_-_Roter_Fleck_II_-_G_17562_-_Lenbachhaus.jpg",
   "license": "Public domain",
-  "wikidata": "Q3842006"
+  "wikidata": "Q3842006",
+  "bytes": 372876,
+  "tbytes": 20968
  }
 ]

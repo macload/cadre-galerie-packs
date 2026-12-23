@@ -8,7 +8,9 @@
   "w": 1449,
   "h": 2576,
   "source": "Image générée par IA pour Cadre Galerie",
-  "license": "Propre à Cadre Galerie"
+  "license": "Propre à Cadre Galerie",
+  "bytes": 224475,
+  "tbytes": 9393
  },
  {
   "file": "murs/02-argile.jpg",
@@ -19,7 +21,9 @@
   "w": 1449,
   "h": 2576,
   "source": "Image générée par IA pour Cadre Galerie",
-  "license": "Propre à Cadre Galerie"
+  "license": "Propre à Cadre Galerie",
+  "bytes": 275830,
+  "tbytes": 9290
  },
  {
   "file": "murs/03-brique-blanche.jpg",
@@ -30,7 +34,9 @@
   "w": 1449,
   "h": 2576,
   "source": "Image générée par IA pour Cadre Galerie",
-  "license": "Propre à Cadre Galerie"
+  "license": "Propre à Cadre Galerie",
+  "bytes": 405091,
+  "tbytes": 23843
  },
  {
   "file": "murs/04-lambris.jpg",
@@ -41,7 +47,9 @@
   "w": 1449,
   "h": 2576,
   "source": "Image générée par IA pour Cadre Galerie",
-  "license": "Propre à Cadre Galerie"
+  "license": "Propre à Cadre Galerie",
+  "bytes": 129977,
+  "tbytes": 9994
  },
  {
   "file": "murs/05-vert-sauge.jpg",
@@ -52,7 +60,9 @@
   "w": 1449,
   "h": 2576,
   "source": "Image générée par IA pour Cadre Galerie",
-  "license": "Propre à Cadre Galerie"
+  "license": "Propre à Cadre Galerie",
+  "bytes": 184110,
+  "tbytes": 7481
  },
  {
   "file": "murs/06-bleu-nuit.jpg",
@@ -63,7 +73,9 @@
   "w": 1449,
   "h": 2576,
   "source": "Image générée par IA pour Cadre Galerie",
-  "license": "Propre à Cadre Galerie"
+  "license": "Propre à Cadre Galerie",
+  "bytes": 135789,
+  "tbytes": 7463
  },
  {
   "file": "murs/07-terracotta.jpg",
@@ -74,7 +86,9 @@
   "w": 1449,
   "h": 2576,
   "source": "Image générée par IA pour Cadre Galerie",
-  "license": "Propre à Cadre Galerie"
+  "license": "Propre à Cadre Galerie",
+  "bytes": 294606,
+  "tbytes": 14155
  },
  {
   "file": "murs/08-anthracite-galerie.jpg",
@@ -85,7 +99,9 @@
   "w": 1449,
   "h": 2576,
   "source": "Image générée par IA pour Cadre Galerie",
-  "license": "Propre à Cadre Galerie"
+  "license": "Propre à Cadre Galerie",
+  "bytes": 111183,
+  "tbytes": 8301
  },
  {
   "file": "murs/09-papier-peint-feuillage.jpg",
@@ -96,7 +112,9 @@
   "w": 1449,
   "h": 2576,
   "source": "Image générée par IA pour Cadre Galerie",
-  "license": "Propre à Cadre Galerie"
+  "license": "Propre à Cadre Galerie",
+  "bytes": 268173,
+  "tbytes": 16387
  },
  {
   "file": "murs/10-moulures-parisiennes.jpg",
@@ -107,7 +125,9 @@
   "w": 1449,
   "h": 2576,
   "source": "Image générée par IA pour Cadre Galerie",
-  "license": "Propre à Cadre Galerie"
+  "license": "Propre à Cadre Galerie",
+  "bytes": 203461,
+  "tbytes": 14602
  },
  {
   "file": "murs/11-noyer.jpg",
@@ -118,7 +138,9 @@
   "w": 1449,
   "h": 2576,
   "source": "Image générée par IA pour Cadre Galerie",
-  "license": "Propre à Cadre Galerie"
+  "license": "Propre à Cadre Galerie",
+  "bytes": 410742,
+  "tbytes": 22223
  },
  {
   "file": "murs/12-rose-poudre.jpg",
@@ -129,7 +151,9 @@
   "w": 1449,
   "h": 2576,
   "source": "Image générée par IA pour Cadre Galerie",
-  "license": "Propre à Cadre Galerie"
+  "license": "Propre à Cadre Galerie",
+  "bytes": 260218,
+  "tbytes": 9419
  },
  {
   "file": "murs/13-atelier-d-artiste.jpg",
@@ -140,7 +164,9 @@
   "artist": "",
   "year": "",
   "source": "Image générée par IA pour Cadre Galerie",
-  "license": "Propre à Cadre Galerie"
+  "license": "Propre à Cadre Galerie",
+  "bytes": 253483,
+  "tbytes": 12961
  },
  {
   "file": "murs/14-paddock.jpg",
@@ -151,7 +177,9 @@
   "w": 1449,
   "h": 2576,
   "source": "Image générée par IA pour FrameWall",
-  "license": "Propre à FrameWall"
+  "license": "Propre à FrameWall",
+  "bytes": 68694,
+  "tbytes": 8927
  },
  {
   "file": "murs/15-vieux-garage.jpg",
@@ -162,6 +190,8 @@
   "w": 1449,
   "h": 2576,
   "source": "Image générée par IA pour FrameWall",
-  "license": "Propre à FrameWall"
+  "license": "Propre à FrameWall",
+  "bytes": 417524,
+  "tbytes": 28352
  }
 ]
