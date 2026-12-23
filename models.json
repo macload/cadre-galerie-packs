@@ -89,6 +89,15 @@
    "preview": "models/vieux-garage.jpg",
    "file": "models/vieux-garage.json",
    "version": 2
+  },
+  {
+   "id": "moyen-age",
+   "name": "Moyen Âge",
+   "desc": "Trois mois des Très Riches Heures dans des arches dorées, et un bestiaire en quadrilobes, sur un mur de terre cuite.",
+   "packs": "Enluminures · Murs",
+   "preview": "models/moyen-age.jpg",
+   "file": "models/moyen-age.json",
+   "version": 1
   }
  ]
 }

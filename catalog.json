@@ -125,6 +125,22 @@
    ]
   },
   {
+   "id": "enluminures",
+   "name": "Enluminures",
+   "desc": "Les mois des Très Riches Heures, le Livre de Kells, dragons et phénix des bestiaires, chevaliers et marchands : les plus belles pages du Moyen Âge.",
+   "count": 29,
+   "size": 14512692,
+   "free": true,
+   "version": 1,
+   "cover": "enluminures/thumbs/04-mai-la-cavalcade.jpg",
+   "index": "enluminures.json",
+   "kind": "art",
+   "cats": [
+    "Moyen Âge",
+    "Peinture"
+   ]
+  },
+  {
    "id": "renaissance-italienne",
    "name": "Renaissance italienne",
    "desc": "La Naissance de Vénus, Le Printemps, la Madone Sixtine, La Création d'Adam : Botticelli, Raphaël et Michel-Ange.",

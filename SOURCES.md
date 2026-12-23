@@ -389,6 +389,40 @@ Tous les packs générés par IA ont `"ai": true` dans `catalog.json` : l'appli 
 - La Taille des astres — Andreas Cellarius, 1660 · Public domain · https://commons.wikimedia.org/wiki/File:Corporum_coelestium_magnitudines_-_CBT_5869938.jpg
 - Les Orbites des planètes — Andreas Cellarius, 1660 · Public domain · https://commons.wikimedia.org/wiki/File:Orbium_planetarum_Terram_complectentium_scenographia_-_CBT_5869591.jpg
 
+## Enluminures
+
+Manuscrits du VIIIe au XVIe siècle.
+
+- Avril, les fiançailles — Très Riches Heures du duc de Berry, v. 1415 · Public domain · https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_avril.jpg
+- Février sous la neige — Très Riches Heures du duc de Berry, v. 1415 · Public domain · https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_f%C3%A9vrier.jpg
+- Mars, le château de Lusignan — Très Riches Heures du duc de Berry, v. 1415 · Public domain · https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_mars.jpg
+- Mai, la cavalcade — Très Riches Heures du duc de Berry, v. 1415 · Public domain · https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_mai.jpg
+- Juin, les foins devant Paris — Très Riches Heures du duc de Berry, v. 1415 · Public domain · https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_juin.jpg
+- Juillet, la moisson à Poitiers — Très Riches Heures du duc de Berry, v. 1415 · Public domain · https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_juillet.jpg
+- Septembre, les vendanges à Saumur — Très Riches Heures du duc de Berry, XVe siècle · Public domain · https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_septembre.jpg
+- Octobre, les semailles devant le Louvre — Très Riches Heures du duc de Berry, XVe siècle · Public domain · https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg
+- Novembre, la glandée — Très Riches Heures du duc de Berry, v. 1485 · Public domain · https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_novembre.jpg
+- Décembre, la chasse à Vincennes — Très Riches Heures du duc de Berry, v. 1415 · Public domain · https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_d%C3%A9cembre.jpg
+- La Chute des anges rebelles — Très Riches Heures du duc de Berry, v. 1415 · Public domain · https://commons.wikimedia.org/wiki/File:Fr%C3%A8res_Limbourg_-_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_-_chute_des_anges_rebelles_-_Google_Art_Project.jpg
+- Le Monogramme du Christ — Livre de Kells, v. 800 · Public domain · https://commons.wikimedia.org/wiki/File:KellsFol034rChiRhoMonogram.jpg
+- La Page-tapis — Livre de Kells, v. 800 · Public domain · https://commons.wikimedia.org/wiki/File:KellsFol033rCarpetPage_v2.jpg
+- Le Christ en majesté — Livre de Kells, v. 800 · Public domain · https://commons.wikimedia.org/wiki/File:KellsFol032vChristEnthroned.jpg
+- Première page de Matthieu — Évangiles de Lindisfarne, v. 715 · Public domain · https://commons.wikimedia.org/wiki/File:LindisfarneFol27rIncipitMatt.jpg
+- Saint Matthieu écrivant — Évangiles de Lindisfarne, v. 715 · Public domain · https://commons.wikimedia.org/wiki/File:Meister_des_Book_of_Lindisfarne_001.jpg
+- Le Dragon et l'Éléphant — Bestiaire d'Aberdeen, v. 1200 · Public domain · https://commons.wikimedia.org/wiki/File:AberdeenBestiaryFolio065vDragonDetail.jpg
+- Le Léopard — Bestiaire d'Aberdeen, v. 1200 · Public domain · https://commons.wikimedia.org/wiki/File:AberdeenBestiaryFolio008vLeopardDetail.jpg
+- Le Chevalier et la Tigresse — Bestiaire d'Aberdeen, v. 1200 · Public domain · https://commons.wikimedia.org/wiki/File:AberdeenBestiaryFolio008rTigerDetail.jpg
+- Le Phénix — Bestiaire d'Aberdeen, v. 1200 · Public domain · https://commons.wikimedia.org/wiki/File:Phoenix_rising_from_its_ashes.jpg
+- Le Hibou — Bestiaire d'Aberdeen, v. 1200 · Public domain · https://commons.wikimedia.org/wiki/File:Aberdeen_Bestiary_-_Owl.JPG
+- Le Bûcher du phénix — Bestiaire Royal, Angleterre, v. 1210 · Public domain · https://commons.wikimedia.org/wiki/File:Phoenix_royal_MS.jpg
+- Le Repas de chasse — Livre de la chasse de Gaston Phébus, v. 1407 · Public domain · https://commons.wikimedia.org/wiki/File:Gaston_Ph%C3%A9bus%2C_Livre_de_la_chasse._67r.jpg
+- Le Troubadour songeur — Codex Manesse, v. 1310 · Public domain · https://commons.wikimedia.org/wiki/File:Codex_Manesse_Walther_von_der_Vogelweide.jpg
+- Le Dragon à sept têtes — Beatus de Facundus, 1047 · Public domain · https://commons.wikimedia.org/wiki/File:B_Facundus_186v_187d%C3%A9t.jpg
+- Les Cavaliers de l'Apocalypse — Beatus de Facundus, 1047 · Public domain · https://commons.wikimedia.org/wiki/File:B_Facundus_135.jpg
+- Les Polo quittent Constantinople — Livre des merveilles, v. 1410 · Public domain · https://commons.wikimedia.org/wiki/File:PolosLeavingConstantinople.JPG
+- Les Polo devant Kubilai Khan — Livre des merveilles, v. 1410 · Public domain · https://commons.wikimedia.org/wiki/File:PoloBrotherAndKubilai.JPG
+- Saint Jean et l'aigle — Grandes Heures d'Anne de Bretagne, v. 1505 · Public domain · https://commons.wikimedia.org/wiki/File:Grandes_Heures_Anne_de_Bretagne_Saint_Jean.jpg
+
 ## Grand Prix (`grand-prix`)
 
 Images générées par IA pour FrameWall. Voitures, circuits et pilotes inventés : aucune marque, écurie, course ou personne réelle citée. Dix tableaux (`kind: art`, paysage 2000 × 1125 et portrait 1500 × 2000) ; les deux murs assortis, Paddock et Vieux garage, sont dans `murs`. Retouches : fausses inscriptions effacées, couleurs de deux voitures changées.
