@@ -1,6 +1,15 @@
 {
  "models": [
   {
+   "id": "noel",
+   "name": "Noël",
+   "desc": "Un grand tableau d'hiver, trois cadres ronds comme des boules de Noël, et le nombre de jours avant le 25 décembre, sur un mur bleu nuit.",
+   "packs": "Hiver & Noël · Murs",
+   "preview": "models/noel.jpg",
+   "file": "models/noel.json",
+   "version": 1
+  },
+  {
    "id": "musee-impressionniste",
    "name": "Musée impressionniste",
    "desc": "Un triptyque et un nid d'abeille sur un mur blanc au soleil : Monet, Renoir, Degas, Pissarro, Cézanne.",

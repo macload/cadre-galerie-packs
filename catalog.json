@@ -2,6 +2,22 @@
  "version": 1,
  "packs": [
   {
+   "id": "hiver-noel",
+   "name": "Hiver & Noël",
+   "desc": "Chasseurs dans la neige, patineurs, sapin illuminé, Nativités : l'hiver de Bruegel à Munch, en passant par Monet et Hiroshige.",
+   "count": 39,
+   "size": 21890715,
+   "free": true,
+   "version": 1,
+   "cover": "hiver-noel/thumbs/01-chasseurs-dans-la-neige.jpg",
+   "index": "hiver-noel.json",
+   "kind": "art",
+   "cats": [
+    "Peinture",
+    "Nature"
+   ]
+  },
+  {
    "id": "impressionnistes",
    "name": "Impressionnistes",
    "desc": "Monet, Renoir, Degas, Pissarro, Cézanne, Morisot : jardins, régates, bals et lumière d'été.",

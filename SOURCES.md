@@ -2,6 +2,50 @@
 
 Toutes les œuvres sont dans le domaine public (artistes morts depuis plus de 70 ans). Les fichiers viennent de Wikimedia Commons, où chaque reproduction est marquée « Public domain » ou « CC0 ».
 
+## Hiver & Noël
+
+Bords de scan recadrés sur quelques images ; « Joyeux Noël » de Johansen éclairci.
+
+- Chasseurs dans la neige — Pieter Bruegel l'Ancien, 1565 · Public domain · https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg
+- Joyeux Noël — Viggo Johansen, 1891 · Public domain · https://commons.wikimedia.org/wiki/File:Viggo_Johansen_-_Glade_jul_-_1891.jpg
+- Le Réveillon de Noël — Carl Larsson, 1904 · Public domain · https://commons.wikimedia.org/wiki/File:Julaftonen_av_Carl_Larsson_1904.jpg
+- Nuit d'hiver dans les montagnes — Harald Sohlberg, 1914 · Public domain · https://commons.wikimedia.org/wiki/File:Harald_Sohlberg_-_Winter_Night_in_the_Mountains_-_Google_Art_Project.jpg
+- Les Plaisirs de la glace — Hendrick Avercamp, v. 1608 · Public domain · https://commons.wikimedia.org/wiki/File:Hendrick_Avercamp_-_Winterlandschap_met_ijsvermaak.jpg
+- Neige à Argenteuil — Claude Monet, 1875 · Public domain · https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Neige_%C3%A0_Argenteuil_%281874-75%29.jpg
+- Le Dénombrement de Bethléem — Pieter Bruegel l'Ancien, 1566 · Public domain · https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Numbering_at_Bethlehem_-_Google_Art_Project.jpg
+- La Trappe aux oiseaux — Pieter Brueghel le Jeune, v. 1620 · Public domain · https://commons.wikimedia.org/wiki/File:Pieter_Brueghel_the_Younger_-_Winter_landscape_with_a_bird_trap_-_Google_Art_Project.jpg
+- Scène d'hiver sur un canal gelé — Hendrick Avercamp, v. 1620 · Public domain · https://commons.wikimedia.org/wiki/File:Hendrick_Avercamp_-_Winter_Scene_on_a_Frozen_Canal_-_Google_Art_Project.jpg
+- Patineurs au coucher du soleil — Aert van der Neer, v. 1655 · Public domain · https://commons.wikimedia.org/wiki/File:Aert_van_der_Neer_%28ca._1603_-_1677%29_-_Winter_Landscape_with_Ice_Skaters_at_Sunset_-_842E_-_Gem%C3%A4ldegalerie.jpg
+- Le Révérend Walker patinant — Henry Raeburn, v. 1795 · Public domain · https://commons.wikimedia.org/wiki/File:The_Skating_Minister.jpg
+- Paysage d'hiver — Caspar David Friedrich, 1811 · Public domain · https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Winterlandschaft_%28London%29.jpg
+- Dolmen sous la neige — Caspar David Friedrich, 1807 · Public domain · https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Cairn_in_Snow_-_Google_Art_Project.jpg
+- Renard dans la neige — Gustave Courbet, 1860 · Public domain · https://commons.wikimedia.org/wiki/File:Fox_In_The_Snow_-_Courbet_%281860%29.JPG
+- Effet de neige à Petit-Montrouge — Édouard Manet, 1870 · Public domain · https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet_-_Effet_de_neige_%C3%A0_Petit%E2%80%93Montrouge.jpg
+- Meules, effet de neige, le matin — Claude Monet, 1891 · Public domain · https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Meules%2C_Effet_de_Neige%2C_Le_Matin_%281891%29_-_Getty_Center.jpg
+- Sandvika sous la neige — Claude Monet, 1895 · Public domain · https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Sandvika_Village_in_the_Snow_%281895%29.jpg
+- Neige à Louveciennes — Alfred Sisley, 1874 · Public domain · https://commons.wikimedia.org/wiki/File:Alfred_Sisley_-_Snow_at_Louveciennes_-_Google_Art_Project.jpg
+- Avenue de l'Opéra, effet de neige — Camille Pissarro, 1898 · Public domain · https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Avenue_de_l%27Op%C3%A9ra%2C_effet_de_neige%2C_le_matin_%28Pushkin_Museum%29.jpg
+- La Maison de la Piette sous la neige — Camille Pissarro, 1874 · Public domain · https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_La_Maison_de_la_Piette%2C_Montfoucault%2C_effet_de_neige_%281874%29_-_Fitzwilliam_Museum.jpg
+- Toits sous la neige — Gustave Caillebotte, 1878 · Public domain · https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_Rooftops_in_the_Snow_%28snow_effect%29_-_Google_Art_Project.jpg
+- Paysage de neige — Auguste Renoir, v. 1875 · Public domain · https://commons.wikimedia.org/wiki/File:Auguste_Renoir_-_Snow-covered_Landscape_-_Google_Art_Project.jpg
+- L'Hiver à Union Square — Childe Hassam, v. 1890 · Public domain · https://commons.wikimedia.org/wiki/File:Childe_Hassam%2C_Winter_in_Union_Square.jpg
+- Hiver, minuit — Childe Hassam, 1894 · Public domain · https://commons.wikimedia.org/wiki/File:Childe_Hassam_-_Winter%2C_Midnight_%281894%29.jpg
+- Une rue de Røros en hiver — Harald Sohlberg, 1903 · Public domain · https://commons.wikimedia.org/wiki/File:Harald_Sohlberg_-_Street_in_R%C3%B8ros_in_Winter_-_Google_Art_Project.jpg
+- Reflets du soleil sur la neige — Gustaf Fjæstad, 1917 · Public domain · https://commons.wikimedia.org/wiki/File:Gustaf_Fj%C3%A6stad_-_Sun_reflections_on_a_winter_landscape_1917.jpg
+- Nuit d'hiver sur la glace — Gustaf Fjæstad, v. 1900 · Public domain · https://commons.wikimedia.org/wiki/File:Gustaf_Fj%C3%A6stad%2C_Winter_Night_on_the_Ice.jpg
+- Neige fraîche dans l'avenue — Edvard Munch, 1906 · Public domain · https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_New_Snow_in_the_Avenue_-_MM.M.00288_-_Munch_Museum.jpg
+- Chien couché dans la neige — Franz Marc, 1911 · Public domain · https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Dog_Lying_in_the_Snow_-_Google_Art_Project.jpg
+- La Lessive sur la glace — Pekka Halonen, 1900 · Public domain · https://commons.wikimedia.org/wiki/File:Pekka_Halonen_-_Washing_on_the_Ice_-_Google_Art_Project.jpg
+- La Fin d'un court jour d'hiver — Joseph Farquharson, 1903 · Public domain · https://commons.wikimedia.org/wiki/File:The_shortening_winter%27s_day_is_near_a_close_Farquharson.jpg
+- La Fille des neiges — Viktor Vasnetsov, 1899 · Public domain · https://commons.wikimedia.org/wiki/File:Vasnetsov_Snegurochka.jpg
+- Le Sanctuaire de Gion sous la neige — Utagawa Hiroshige, v. 1834 · CC0 · https://commons.wikimedia.org/wiki/File:%E4%BA%AC%E9%83%BD%E5%90%8D%E6%89%80%E4%B9%8B%E5%86%85_%E7%A5%87%E5%9C%92%E7%A4%BE%E9%9B%AA%E4%B8%AD-The_Gion_Shrine_in_Snow_MET_DP121470.jpg
+- Le Pont Bikuni sous la neige — Utagawa Hiroshige, 1858 · Public domain · https://commons.wikimedia.org/wiki/File:Hiroshige%2C_Bikuni_bridge_in_snow%2C_Meisho_Edo_Hyakkei_114.jpg
+- Une ferme américaine en hiver — Currier & Ives, 1868 · Public domain · https://commons.wikimedia.org/wiki/File:American_homestead_winter_LCCN90708553.jpg
+- La Nativité — Fra Angelico et son atelier, XVe siècle · Public domain · https://commons.wikimedia.org/wiki/File:Fra_Angelico_-_Nativity_-_2014.89_-_Indianapolis_Museum_of_Art.jpg
+- La Nativité — Lorenzo Monaco, v. 1406-1410 · CC0 · https://commons.wikimedia.org/wiki/File:Lorenzo_Monaco_-_The_Nativity_%28ca._1406-1410%29.jpg
+- La Sainte Nuit — Le Corrège, v. 1530 · Public domain · https://commons.wikimedia.org/wiki/File:Correggio_-_The_Holy_Night_-_Google_Art_Project.jpg
+- L'Adoration des bergers — Gerard van Honthorst, 1622 · Public domain · https://commons.wikimedia.org/wiki/File:Gerard_van_Honthorst_-_Adoration_of_the_Shepherds_%281622%29.jpg
+
 ## Impressionnistes
 
 - Impression, Soleil levant — Claude Monet, 1872 · Public domain · https://commons.wikimedia.org/wiki/File:Monet_-_Impression%2C_Sunrise.jpg

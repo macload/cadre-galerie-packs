@@ -1,0 +1,109 @@
+{
+ "name": "Noël",
+ "wall": "murs/06-bleu-nuit.jpg",
+ "blocks": [
+  {
+   "x": 0.06,
+   "y": 0.262,
+   "w": 0.88,
+   "h": 0.245,
+   "config": {
+    "frame": "GALLERY",
+    "frameColor": "GOLD",
+    "finish": "METAL",
+    "honeycomb": false,
+    "depth": 1,
+    "interval": 60,
+    "shuffle": true,
+    "margin": 0,
+    "frameWidth": 5,
+    "matWidth": 3,
+    "matColor": "CREAM",
+    "arrangement": "SINGLE",
+    "shape": "RECT",
+    "corner": 0
+   },
+   "images": [
+    "hiver-noel/01-chasseurs-dans-la-neige.jpg",
+    "hiver-noel/02-joyeux-noel.jpg",
+    "hiver-noel/03-le-reveillon-de-noel.jpg",
+    "hiver-noel/07-le-denombrement-de-bethleem.jpg",
+    "hiver-noel/08-la-trappe-aux-oiseaux.jpg",
+    "hiver-noel/05-les-plaisirs-de-la-glace.jpg",
+    "hiver-noel/16-meules-effet-de-neige-le-matin.jpg",
+    "hiver-noel/31-la-fin-d-un-court-jour-d-hiver.jpg",
+    "hiver-noel/25-une-rue-de-rros-en-hiver.jpg",
+    "hiver-noel/39-l-adoration-des-bergers.jpg"
+   ]
+  },
+  {
+   "x": 0.045,
+   "y": 0.523,
+   "w": 0.91,
+   "h": 0.15,
+   "config": {
+    "frame": "GALLERY",
+    "frameColor": "GOLD",
+    "finish": "METAL",
+    "honeycomb": false,
+    "depth": 1,
+    "interval": 60,
+    "shuffle": true,
+    "margin": 0,
+    "frameWidth": 5,
+    "matWidth": 2,
+    "matColor": "CREAM",
+    "arrangement": "TRIPTYCH",
+    "shape": "ROUND"
+   },
+   "images": [
+    "hiver-noel/37-la-nativite.jpg",
+    "hiver-noel/04-nuit-d-hiver-dans-les-montagnes.jpg",
+    "hiver-noel/32-la-fille-des-neiges.jpg",
+    "hiver-noel/26-reflets-du-soleil-sur-la-neige.jpg",
+    "hiver-noel/11-le-reverend-walker-patinant.jpg",
+    "hiver-noel/33-le-sanctuaire-de-gion-sous-la-neige.jpg",
+    "hiver-noel/29-chien-couche-dans-la-neige.jpg",
+    "hiver-noel/28-neige-fraiche-dans-l-avenue.jpg",
+    "hiver-noel/12-paysage-d-hiver.jpg",
+    "hiver-noel/24-hiver-minuit.jpg"
+   ]
+  },
+  {
+   "x": 0.1,
+   "y": 0.688,
+   "w": 0.8,
+   "h": 0.115,
+   "config": {
+    "frame": "NONE",
+    "arrangement": "SINGLE",
+    "shape": "RECT",
+    "margin": 0,
+    "depth": 0,
+    "interval": 0,
+    "cells": {
+     "0": {
+      "content": "COUNT",
+      "font": "DANCING",
+      "bgAlpha": 0,
+      "color": "GOLD",
+      "countPos": 1,
+      "tap": "NONE",
+      "scale": 230,
+      "events": [
+       {
+        "name": "Noël",
+        "date": "2026-12-25",
+        "yearly": true,
+        "dayText": "Joyeux Noël !"
+       }
+      ]
+     }
+    }
+   },
+   "images": [
+    "hiver-noel/12-paysage-d-hiver.jpg"
+   ]
+  }
+ ]
+}
