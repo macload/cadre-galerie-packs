@@ -19,6 +19,24 @@
    "version": 1
   },
   {
+   "id": "voliere",
+   "name": "Volière",
+   "desc": "Quatre grandes planches d'oiseaux d'Audubon dans un cadre en chêne, sur un mur vert sauge.",
+   "packs": "Oiseaux d'Audubon · Murs",
+   "preview": "models/voliere.jpg",
+   "file": "models/voliere.json",
+   "version": 1
+  },
+  {
+   "id": "menagerie",
+   "name": "La Ménagerie",
+   "desc": "Des chiens qui jouent au poker, et trois portraits d'animaux en médaillon doré, sur un mur lambrissé.",
+   "packs": "Chats, chiens & compagnie · Murs",
+   "preview": "models/menagerie.jpg",
+   "file": "models/menagerie.json",
+   "version": 1
+  },
+  {
    "id": "musee-impressionniste",
    "name": "Musée impressionniste",
    "desc": "Un triptyque et un nid d'abeille sur un mur blanc au soleil : Monet, Renoir, Degas, Pissarro, Cézanne.",

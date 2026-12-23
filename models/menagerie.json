@@ -1,0 +1,71 @@
+{
+ "name": "La Ménagerie",
+ "wall": "murs/04-lambris.jpg",
+ "blocks": [
+  {
+   "x": 0.06,
+   "y": 0.265,
+   "w": 0.88,
+   "h": 0.25,
+   "config": {
+    "frame": "GALLERY",
+    "honeycomb": false,
+    "depth": 1,
+    "interval": 60,
+    "shuffle": true,
+    "margin": 0,
+    "frameColor": "GOLD",
+    "finish": "METAL",
+    "matColor": "CREAM",
+    "frameWidth": 7,
+    "matWidth": 5,
+    "arrangement": "SINGLE",
+    "shape": "RECT",
+    "corner": 0
+   },
+   "images": [
+    "chats-chiens/39-un-ami-dans-le-besoin.jpg",
+    "chats-chiens/22-sympathie-au-poker.jpg",
+    "chats-chiens/31-les-teckels-et-la-grenouille.jpg",
+    "chats-chiens/25-les-grands-chevaux-bleus.jpg",
+    "chats-chiens/32-chatons-espiegles.jpg",
+    "chats-chiens/36-les-chats-au-theatre.jpg",
+    "chats-chiens/15-hector-neron-et-dash-avec-le-perroquet.jpg",
+    "chats-chiens/09-le-marche-aux-chevaux.jpg",
+    "chats-chiens/30-conversation-entre-chats.jpg"
+   ]
+  },
+  {
+   "x": 0.05,
+   "y": 0.54,
+   "w": 0.9,
+   "h": 0.22,
+   "config": {
+    "frame": "GALLERY",
+    "honeycomb": false,
+    "depth": 1,
+    "interval": 60,
+    "shuffle": true,
+    "margin": 0,
+    "frameColor": "GOLD",
+    "finish": "METAL",
+    "matColor": "CREAM",
+    "frameWidth": 6,
+    "matWidth": 3,
+    "arrangement": "TRIPTYCH",
+    "shape": "OVAL"
+   },
+   "images": [
+    "chats-chiens/07-le-chat-blanc.jpg",
+    "chats-chiens/43-un-epagneul-king-charles.jpg",
+    "chats-chiens/44-femme-au-chat.jpg",
+    "chats-chiens/11-portrait-d-un-lion.jpg",
+    "chats-chiens/01-deux-chats.jpg",
+    "chats-chiens/04-le-lievre.jpg",
+    "chats-chiens/41-le-chardonneret.jpg",
+    "chats-chiens/26-cheval-bleu-i.jpg",
+    "chats-chiens/21-chat-dans-la-verdure.jpg"
+   ]
+  }
+ ]
+}

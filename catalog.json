@@ -77,6 +77,44 @@
    "zipSha": "84099a3c2177ca9e25171a74acddb2dfd032d1a505602796dedb71794b42be30"
   },
   {
+   "id": "oiseaux-audubon",
+   "name": "Oiseaux d'Audubon",
+   "desc": "Flamant rose, harfang des neiges, macareux, colibris : 46 grandes planches des Oiseaux d'Amérique, gravées entre 1827 et 1838.",
+   "count": 46,
+   "size": 20568837,
+   "free": true,
+   "version": 1,
+   "cover": "oiseaux-audubon/thumbs/01-flamant-rose.jpg",
+   "index": "oiseaux-audubon.json",
+   "kind": "art",
+   "cats": [
+    "Nature",
+    "Dessin"
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/oiseaux-audubon-1.zip",
+   "zipBytes": 20583779,
+   "zipSha": "02c8773e274850938f24efd319fec32be0bd2f57350093c07e66e2f10d7d3385"
+  },
+  {
+   "id": "chats-chiens",
+   "name": "Chats, chiens & compagnie",
+   "desc": "Les chats de Steinlen et de Kuniyoshi, le lièvre de Dürer, les chevaux bleus de Franz Marc, et des chiens qui jouent au poker.",
+   "count": 46,
+   "size": 24512577,
+   "free": true,
+   "version": 1,
+   "cover": "chats-chiens/thumbs/07-le-chat-blanc.jpg",
+   "index": "chats-chiens.json",
+   "kind": "art",
+   "cats": [
+    "Peinture",
+    "Nature"
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/chats-chiens-1.zip",
+   "zipBytes": 24527363,
+   "zipSha": "91af12e5ecaf1b99e93613f716e588d92c50d83f58e17dfb4d4dcc308514cde8"
+  },
+  {
    "id": "leonard-peintre",
    "name": "Léonard de Vinci",
    "desc": "La Joconde, La Cène, La Dame à l'hermine, La Vierge aux rochers : les tableaux du maître de la Renaissance.",

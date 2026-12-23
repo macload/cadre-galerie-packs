@@ -567,3 +567,105 @@ Motifs recadrés à la forme d’un écran de téléphone.
 - Pimprenelle (Pimpernel) — William Morris, 1876 · Public domain · https://commons.wikimedia.org/wiki/File:William_Morris_-_%22Pimpernel%22_-_Google_Art_Project.jpg
 - Souci (Marigold) — William Morris, 1875 · CC0 · https://commons.wikimedia.org/wiki/File:Marigold_MET_DP306733.jpg
 - L'Oranger — Walter Crane, 1902 · Public domain · https://commons.wikimedia.org/wiki/File:Sidewall%2C_The_Orange_Tree%2C_1902_%28CH_18562375-2%29.jpg
+
+## Oiseaux d'Audubon
+
+Planches de John James Audubon gravées par Robert Havell, National Gallery of Art (Washington). Marges et légendes recadrées.
+
+- Flamant rose — John James Audubon, 1838 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_American_Flamingo%2C_1838%2C_NGA_32572.jpg
+- Harfang des neiges — John James Audubon, 1831 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Snowy_Owl%2C_1831%2C_NGA_32262.jpg
+- Conures de Caroline — John James Audubon, 1827 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Carolina_Parrot%2C_1827%2C_NGA_32167.jpg
+- Pélican blanc — John James Audubon, 1836 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_American_White_Pelican%2C_1836%2C_NGA_32452.jpg
+- Grand Héron — John James Audubon, 1834 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Great_blue_Heron%2C_1834%2C_NGA_32352.jpg
+- Spatule rosée — John James Audubon, 1836 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Roseate_Spoonbill%2C_1836%2C_NGA_32462.jpg
+- Geais bleus — John James Audubon, 1831 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Blue_Jay%2C_1831%2C_NGA_32243.jpg
+- Cardinal rouge — John James Audubon, 1833 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Cardinal_Grosbeak%2C_1833%2C_NGA_32300.jpg
+- Aigrette neigeuse — John James Audubon, 1835 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Snowy_Heron%2C_or_White_Egret%2C_1835%2C_NGA_32380.jpg
+- Colibris à gorge rubis — John James Audubon, 1828 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Ruby-throated_Humming_Bird%2C_1828%2C_NGA_32188.jpg
+- Effraies des clochers — John James Audubon, 1833 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Barn_Owl%2C_1833%2C_NGA_32312.jpg
+- Canards colverts — John James Audubon, 1834 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Mallard_Duck%2C_1834%2C_NGA_32359.jpg
+- Cygne trompette — John James Audubon, 1837 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Trumpeter_Swan%2C_1837%2C_NGA_32517.jpg
+- Cygne siffleur — John James Audubon, 1838 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Common_American_Swan%2C_1838%2C_NGA_32552.jpg
+- Macareux moines — John James Audubon, 1834 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Puffin%2C_1834%2C_NGA_32387.jpg
+- Orioles de Baltimore — John James Audubon, 1827 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Baltimore_Oriole%2C_1827%2C_NGA_32153.jpg
+- Tourtes voyageuses — John James Audubon, 1829 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Passenger_Pigeon%2C_1829%2C_NGA_32203.jpg
+- Aigle royal — John James Audubon, 1833 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Golden_Eagle%2C_1833%2C_NGA_32322.jpg
+- Jeune Pygargue à tête blanche — John James Audubon, 1832 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_White-Headed_Eagle%2C_1832%2C_NGA_32267.jpg
+- Aigrette roussâtre — John James Audubon, 1835 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Purple_Heron%2C_1835%2C_NGA_32397.jpg
+- Grue blanche — John James Audubon, 1834 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Hooping_Crane%2C_1834%2C_NGA_32364.jpg
+- Aigrette tricolore — John James Audubon, 1834 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Louisiana_Heron%2C_1834%2C_NGA_32355.jpg
+- Pie d'Amérique — John James Audubon, 1837 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_American_Magpie%2C_1837%2C_NGA_32498.jpg
+- Geais à face blanche — John James Audubon, 1830 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Columbia_Jay%2C_1830%2C_NGA_32237.jpg
+- Pics à bec ivoire — John James Audubon, 1829 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Ivory-billed_Woodpecker%2C_1829%2C_NGA_32207.jpg
+- Grands Pics — John James Audubon, 1831 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Pileated_Woodpecker%2C_1831%2C_NGA_32252.jpg
+- Grands-ducs d'Amérique — John James Audubon, 1829 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Great_Horned_Owl%2C_1829%2C_NGA_32202.jpg
+- Chouette lapone — John James Audubon, 1837 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Great_Cinereous_Owl%2C_1837%2C_NGA_32492.jpg
+- Faucons gerfauts — John James Audubon, 1837 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Iceland_or_Jer_Falcon%2C_1837%2C_NGA_32507.jpg
+- Pélican brun — John James Audubon, 1835 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Brown_Pelican%2C_1835%2C_NGA_32392.jpg
+- Ibis rouges — John James Audubon, 1837 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Scarlet_Ibis%2C_1837%2C_NGA_32538.jpg
+- Ibis blancs — John James Audubon, 1834 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_White_Ibis%2C_1834%2C_NGA_32360.jpg
+- Martins-pêcheurs — John James Audubon, 1830 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Belted_Kingsfisher%2C_1830%2C_NGA_32218.jpg
+- Hirondelles rustiques — John James Audubon, 1833 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Barn_Swallow%2C_1833%2C_NGA_32314.jpg
+- Canards branchus — John James Audubon, 1834 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Summer_or_Wood_Duck%2C_1834%2C_NGA_32347.jpg
+- Bernaches du Canada — John James Audubon, 1834 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Canada_Goose%2C_1834%2C_NGA_32342.jpg
+- Milan à queue fourchue — John James Audubon, 1829 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Swallow-tailed_Hawk%2C_1829%2C_NGA_32213.jpg
+- Jaseurs d'Amérique — John James Audubon, 1828 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Cedar_Bird%2C_1828%2C_NGA_32184.jpg
+- Passerins nonpareils — John James Audubon, 1829 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Painted_Bunting%2C_1829%2C_NGA_32194.jpg
+- Moqueurs et serpent — John James Audubon, 1827 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_The_Mocking_Bird%2C_1827%2C_NGA_32162.jpg
+- Merles d'Amérique — John James Audubon, 1832 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_American_Robin%2C_1832%2C_NGA_32272.jpg
+- Pies et Geais de l'Ouest — John James Audubon, 1837 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Yellow-billed_Magpie%2C_Stellers_Jay%2C_Ultramarine_Jay_and_Clark%27s_Crow%2C_1837%2C_NGA_32503.jpg
+- Pigeons à queue barrée — John James Audubon, 1837 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Band-tailed_Pigeon%2C_1837%2C_NGA_32508.jpg
+- Sterne arctique — John James Audubon, 1835 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Arctic_Tern%2C_1835%2C_NGA_32391.jpg
+- Grande Aigrette — John James Audubon, 1835 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Great_White_Heron%2C_1835%2C_NGA_32422.jpg
+- Grand Corbeau — John James Audubon, 1831 · CC0 · https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Raven%2C_1831%2C_NGA_32242.jpg
+
+## Chats, chiens & compagnie
+
+Bords recadrés sur quelques images.
+
+- Deux chats — Théophile Steinlen, v. 1900 · Public domain · https://commons.wikimedia.org/wiki/File:Th%C3%A9ophile-Alexandre_Steinlen_Zwei_Katzen.jpg
+- Quatre chats — Utagawa Kuniyoshi, v. 1840 · Public domain · https://commons.wikimedia.org/wiki/File:Kuniyoshi_Utagawa%2C_For_cats_in_different_poses.jpg
+- Le Tigre — Utagawa Kuniyoshi, v. 1840 · Public domain · https://commons.wikimedia.org/wiki/File:Kuniyoshi_Utagawa%2C_Tiger.jpg
+- Le Lièvre — Albrecht Dürer, 1502 · Public domain · https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Hare%2C_1502_-_Google_Art_Project.jpg
+- Le Rhinocéros — Albrecht Dürer, 1515 · Public domain · https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_The_Rhinoceros_%28NGA_1964.8.697%29.jpg
+- Le Chat et les Dominos — Henriëtte Ronner-Knip, v. 1890 · Public domain · https://commons.wikimedia.org/wiki/File:Henri%C3%ABtte_Ronner-Knip_-_Katjesspel.jpg
+- Le Chat blanc — Henriëtte Ronner-Knip, v. 1890 · Public domain · https://commons.wikimedia.org/wiki/File:Henri%C3%ABtte_Ronner-Knip_-_kat_05.jpg
+- Le Réveil du chaton — Henriëtte Ronner-Knip, v. 1890 · Public domain · https://commons.wikimedia.org/wiki/File:Henri%C3%ABtte_Ronner-Knip_-_Studies_van_ontwakend_katje.jpg
+- Le Marché aux chevaux — Rosa Bonheur, 1855 · Public domain · https://commons.wikimedia.org/wiki/File:Rosa_Bonheur%2C_The_Horse_Fair%2C_1852%E2%80%9355.jpg
+- Vaches des Highlands — Rosa Bonheur, 1876 · Public domain · https://commons.wikimedia.org/wiki/File:Rosa_Bonheur_-_Highland_cattle_%281876%29.jpg
+- Portrait d'un lion — Rosa Bonheur, 1879 · Public domain · https://commons.wikimedia.org/wiki/File:Rosa_Bonheur_-_Portrait_of_a_Lion_-_Prado.jpg
+- Le Limier — Rosa Bonheur, v. 1856 · Public domain · https://commons.wikimedia.org/wiki/File:Rosa_Bonheur_-_A_Limier_Briquet_Hound.jpg
+- Moutons au bord de la mer — Rosa Bonheur, 1865 · Public domain · https://commons.wikimedia.org/wiki/File:Rosa_Bonheur_-_Sheep_by_the_Sea_%281865%29.jpg
+- Un chien à poil dur — George Stubbs, 1790 · Public domain · https://commons.wikimedia.org/wiki/File:George_Stubbs_%281724-1806%29_-_A_Rough_Dog_-_RCIN_405001_-_Royal_Collection.jpg
+- Hector, Néron et Dash avec le perroquet — Edwin Landseer, 1838 · Public domain · https://commons.wikimedia.org/wiki/File:Sir_Edwin_Landseer_%281803-73%29_-_Hector%2C_Nero%2C_and_Dash_with_the_parrot%2C_Lory_-_RCIN_405969_-_Royal_Collection.jpg
+- Islay, Tilco, un ara et deux perruches — Edwin Landseer, 1839 · Public domain · https://commons.wikimedia.org/wiki/File:Sir_Edwin_Landseer_%281803-73%29_-_Islay%2C_Tilco%2C_a_Macaw_and_two_Lovebirds_-_RCIN_403194_-_Royal_Collection.jpg
+- Clara le rhinocéros — Jean-Baptiste Oudry, 1749 · Public domain · https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Oudry_-_Rhinozeros_Clara_%281749%29.jpg
+- Une famille de renards — Bruno Liljefors, 1886 · Public domain · https://commons.wikimedia.org/wiki/File:Bruno_Liljefors_-_A_Fox_Family_-_Google_Art_Project.jpg
+- Chat dans un pré fleuri — Bruno Liljefors, 1919 · Public domain · https://commons.wikimedia.org/wiki/File:Bruno_Liljefors_-_Cat_on_a_flowering_summer_meadow_1919.jpg
+- Lièvre courant — Bruno Liljefors, 1918 · CC0 · https://commons.wikimedia.org/wiki/File:Bruno_Liljefors%2C_Running_hare_%281918%29.jpg
+- Chat dans la verdure — Bruno Liljefors, 1884 · Public domain · https://commons.wikimedia.org/wiki/File:Bruno_Liljefors_-_Cat_in_Summer_Greenery_1884.jpg
+- Sympathie au poker — Cassius Marcellus Coolidge, 1903 · Public domain · https://commons.wikimedia.org/wiki/File:Cassius_Marcellus_Coolidge_-_Poker_Sympathy.jpg
+- La Chatte et ses petits — Julius Adam, v. 1890 · Public domain · https://commons.wikimedia.org/wiki/File:Julius_Adam_-_Cat_with_her_Kittens.jpg
+- Chatons en train de jouer — Julius Adam, v. 1890 · Public domain · https://commons.wikimedia.org/wiki/File:Julius_Adam_Spielende_Katzen.jpg
+- Les Grands Chevaux bleus — Franz Marc, 1911 · Public domain · https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Die_gro%C3%9Fen_blauen_Pferde_1911.jpg
+- Cheval bleu I — Franz Marc, 1911 · Public domain · https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Blaues_Pferd_I_-_G_13324_-_Lenbachhaus.jpg
+- Trois chats — Franz Marc, 1913 · Public domain · https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Drei_Katzen_gro%C3%9F.jpg
+- Chat blanc et papillons — Arthur Heyer, v. 1910 · Public domain · https://commons.wikimedia.org/wiki/File:Arthur_Heyer_-_White_Cat_and_Butterflies.jpg
+- Le Chien et le Chat — Arthur Heyer, v. 1910 · Public domain · https://commons.wikimedia.org/wiki/File:Arthur_Heyer_-_Dog_and_Cat.jpg
+- Conversation entre chats — Arthur Heyer, v. 1910 · Public domain · https://commons.wikimedia.org/wiki/File:Arthur_Heyer_-_Conversation_amongst_Cats%2C.jpg
+- Les Teckels et la Grenouille — Carl Reichert, v. 1900 · Public domain · https://commons.wikimedia.org/wiki/File:Carl_Reichert_-_Curious_dachshund_puppies_and_a_frog.jpg
+- Chatons espiègles — Carl Reichert, v. 1890 · Public domain · https://commons.wikimedia.org/wiki/File:Carl_Reichert_-_Playful_kittens.jpg
+- Trois chiens — Carl Reichert, 1906 · Public domain · https://commons.wikimedia.org/wiki/File:Carl_Reichert_Drei_Hunde_1906.jpg
+- Tigre royal — Eugène Delacroix, 1829 · Public domain · https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_Royal_Tiger_-_Google_Art_Project.jpg
+- Cheval gris — Théodore Géricault, v. 1815 · Public domain · https://commons.wikimedia.org/wiki/File:Th%C3%A9odore_G%C3%A9ricault_Cheval_gris_blanc.jpg
+- Les Chats au théâtre — Louis Wain, v. 1900 · Public domain · https://commons.wikimedia.org/wiki/File:Louis_Wain_Cats_At_the_play_Tucks.jpg
+- Tigre assis — Maruyama Ōkyo, v. 1777 · Public domain · https://commons.wikimedia.org/wiki/File:Maruyama_%C5%8Ckyo_-_Sitting_Tiger_-_2012.1.8_-_Minneapolis_Institute_of_Art.jpg
+- Whistlejacket — George Stubbs, v. 1762 · Public domain · https://commons.wikimedia.org/wiki/File:Whistlejacket_by_George_Stubbs.jpg
+- Un ami dans le besoin — Cassius Marcellus Coolidge, 1903 · Public domain · https://commons.wikimedia.org/wiki/File:A_Friend_in_Need_1903_C.M.Coolidge.jpg
+- Surpris ! — Henri Rousseau, 1891 · Public domain · https://commons.wikimedia.org/wiki/File:Surprised-Rousseau.jpg
+- Le Chardonneret — Carel Fabritius, 1654 · Public domain · https://commons.wikimedia.org/wiki/File:Carel_Fabritius_-_The_Goldfinch.jpg
+- Table d'hôte au refuge pour chiens — John Charles Dollman, 1879 · Public domain · https://commons.wikimedia.org/wiki/File:John_Charles_Dollman_-_Table_d%27Hote_at_a_Dogs%27_Home_-_Google_Art_Project.jpg
+- Un épagneul King Charles — Édouard Manet, v. 1866 · Public domain · https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet_-_A_King_Charles_Spaniel.jpg
+- Femme au chat — Auguste Renoir, v. 1875 · Public domain · https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Femme_au_chat.jpg
+- Chatons et bocal à poissons — Horatio Henry Couldery, v. 1880 · Public domain · https://commons.wikimedia.org/wiki/File:Horatio_Henry_Couldery_-_Cats_by_a_fishbowl.jpg
+- Combat du tigre et du buffle — Henri Rousseau, 1908 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Fight_between_a_Tiger_and_a_Buffalo_-_1949.186_-_Cleveland_Museum_of_Art.jpg

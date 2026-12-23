@@ -1,0 +1,46 @@
+{
+ "name": "Volière",
+ "wall": "murs/05-vert-sauge.jpg",
+ "blocks": [
+  {
+   "x": 0.08,
+   "y": 0.262,
+   "w": 0.84,
+   "h": 0.545,
+   "config": {
+    "frame": "GALLERY",
+    "honeycomb": false,
+    "depth": 1,
+    "interval": 60,
+    "shuffle": true,
+    "margin": 0,
+    "frameColor": "OAK",
+    "finish": "WOOD",
+    "frameWidth": 7,
+    "matWidth": 9,
+    "matColor": "CREAM",
+    "arrangement": "CUSTOM",
+    "gridCols": 2,
+    "gridRows": 2,
+    "shape": "RECT",
+    "corner": 0
+   },
+   "images": [
+    "oiseaux-audubon/01-flamant-rose.jpg",
+    "oiseaux-audubon/02-harfang-des-neiges.jpg",
+    "oiseaux-audubon/07-geais-bleus.jpg",
+    "oiseaux-audubon/05-grand-heron.jpg",
+    "oiseaux-audubon/04-pelican-blanc.jpg",
+    "oiseaux-audubon/09-aigrette-neigeuse.jpg",
+    "oiseaux-audubon/24-geais-a-face-blanche.jpg",
+    "oiseaux-audubon/11-effraies-des-clochers.jpg",
+    "oiseaux-audubon/30-pelican-brun.jpg",
+    "oiseaux-audubon/03-conures-de-caroline.jpg",
+    "oiseaux-audubon/27-grands-ducs-d-amerique.jpg",
+    "oiseaux-audubon/17-tourtes-voyageuses.jpg",
+    "oiseaux-audubon/36-bernaches-du-canada.jpg",
+    "oiseaux-audubon/44-sterne-arctique.jpg"
+   ]
+  }
+ ]
+}
