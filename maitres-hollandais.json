@@ -11,7 +11,8 @@
   "license": "Public domain",
   "wikidata": "Q185372",
   "bytes": 589353,
-  "tbytes": 13438
+  "tbytes": 13438,
+  "title_en": "Girl with a Pearl Earring"
  },
  {
   "file": "maitres-hollandais/02-la-laitiere.jpg",
@@ -25,7 +26,8 @@
   "license": "Public domain",
   "wikidata": "Q167605",
   "bytes": 680923,
-  "tbytes": 16268
+  "tbytes": 16268,
+  "title_en": "The Milkmaid"
  },
  {
   "file": "maitres-hollandais/03-vue-de-delft.jpg",
@@ -39,7 +41,8 @@
   "license": "Public domain",
   "wikidata": "Q523974",
   "bytes": 462603,
-  "tbytes": 14321
+  "tbytes": 14321,
+  "title_en": "View of Delft"
  },
  {
   "file": "maitres-hollandais/04-l-art-de-la-peinture.jpg",
@@ -53,7 +56,8 @@
   "license": "Public domain",
   "wikidata": "Q588695",
   "bytes": 447181,
-  "tbytes": 18754
+  "tbytes": 18754,
+  "title_en": "The Art of Painting"
  },
  {
   "file": "maitres-hollandais/05-l-astronome.jpg",
@@ -67,7 +71,8 @@
   "license": "Public domain",
   "wikidata": "Q544315",
   "bytes": 508345,
-  "tbytes": 12489
+  "tbytes": 12489,
+  "title_en": "The Astronomer"
  },
  {
   "file": "maitres-hollandais/06-le-geographe.jpg",
@@ -81,7 +86,8 @@
   "license": "Public domain",
   "wikidata": "Q45130",
   "bytes": 390280,
-  "tbytes": 17105
+  "tbytes": 17105,
+  "title_en": "The Geographer"
  },
  {
   "file": "maitres-hollandais/07-la-ruelle.jpg",
@@ -95,7 +101,8 @@
   "license": "Public domain",
   "wikidata": "Q586035",
   "bytes": 637415,
-  "tbytes": 19864
+  "tbytes": 19864,
+  "title_en": "The Little Street"
  },
  {
   "file": "maitres-hollandais/08-la-femme-a-la-balance.jpg",
@@ -109,7 +116,8 @@
   "license": "Public domain",
   "wikidata": "Q969367",
   "bytes": 502077,
-  "tbytes": 13184
+  "tbytes": 13184,
+  "title_en": "Woman Holding a Balance"
  },
  {
   "file": "maitres-hollandais/09-la-liseuse-a-la-fenetre.jpg",
@@ -123,7 +131,8 @@
   "license": "Public domain",
   "wikidata": "Q700251",
   "bytes": 557849,
-  "tbytes": 17943
+  "tbytes": 17943,
+  "title_en": "Girl Reading a Letter at an Open Window"
  },
  {
   "file": "maitres-hollandais/10-la-femme-en-bleu-lisant-une-lettre.jpg",
@@ -137,7 +146,8 @@
   "license": "Public domain",
   "wikidata": "Q166937",
   "bytes": 386166,
-  "tbytes": 11232
+  "tbytes": 11232,
+  "title_en": "Woman in Blue Reading a Letter"
  },
  {
   "file": "maitres-hollandais/11-la-lecon-de-musique.jpg",
@@ -151,7 +161,8 @@
   "license": "Public domain",
   "wikidata": "Q2336984",
   "bytes": 655858,
-  "tbytes": 20629
+  "tbytes": 20629,
+  "title_en": "The Music Lesson"
  },
  {
   "file": "maitres-hollandais/12-la-dentelliere.jpg",
@@ -165,7 +176,8 @@
   "license": "Public domain",
   "wikidata": "Q1216387",
   "bytes": 568835,
-  "tbytes": 18805
+  "tbytes": 18805,
+  "title_en": "The Lacemaker"
  },
  {
   "file": "maitres-hollandais/13-la-lettre-d-amour.jpg",
@@ -179,7 +191,8 @@
   "license": "Public domain",
   "wikidata": "Q735061",
   "bytes": 423473,
-  "tbytes": 13403
+  "tbytes": 13403,
+  "title_en": "The Love Letter"
  },
  {
   "file": "maitres-hollandais/14-jeune-femme-au-collier-de-perles.jpg",
@@ -193,7 +206,8 @@
   "license": "Public domain",
   "wikidata": "Q151143",
   "bytes": 415365,
-  "tbytes": 11821
+  "tbytes": 11821,
+  "title_en": "Woman with a Pearl Necklace"
  },
  {
   "file": "maitres-hollandais/15-la-fille-au-chapeau-rouge.jpg",
@@ -207,7 +221,8 @@
   "license": "Public domain",
   "wikidata": "Q614047",
   "bytes": 386282,
-  "tbytes": 13326
+  "tbytes": 13326,
+  "title_en": "Girl with a Red Hat"
  },
  {
   "file": "maitres-hollandais/16-jeune-femme-a-l-aiguiere.jpg",
@@ -221,7 +236,8 @@
   "license": "Public domain",
   "wikidata": "Q386453",
   "bytes": 531738,
-  "tbytes": 17696
+  "tbytes": 17696,
+  "title_en": "Young Woman with a Water Pitcher"
  },
  {
   "file": "maitres-hollandais/17-la-ronde-de-nuit.jpg",
@@ -235,7 +251,8 @@
   "license": "Public domain",
   "wikidata": "Q219831",
   "bytes": 445645,
-  "tbytes": 16869
+  "tbytes": 16869,
+  "title_en": "The Night Watch"
  },
  {
   "file": "maitres-hollandais/18-la-fiancee-juive.jpg",
@@ -249,7 +266,8 @@
   "license": "Public domain",
   "wikidata": "Q766782",
   "bytes": 448484,
-  "tbytes": 11863
+  "tbytes": 11863,
+  "title_en": "The Jewish Bride"
  },
  {
   "file": "maitres-hollandais/19-la-tempete-sur-la-mer-de-galilee.jpg",
@@ -263,7 +281,8 @@
   "license": "Public domain",
   "wikidata": "Q2246489",
   "bytes": 337480,
-  "tbytes": 12605
+  "tbytes": 12605,
+  "title_en": "The Storm on the Sea of Galilee"
  },
  {
   "file": "maitres-hollandais/20-le-retour-du-fils-prodigue.jpg",
@@ -277,7 +296,8 @@
   "license": "Public domain",
   "wikidata": "Q512755",
   "bytes": 367257,
-  "tbytes": 11795
+  "tbytes": 11795,
+  "title_en": "The Return of the Prodigal Son"
  },
  {
   "file": "maitres-hollandais/21-le-syndic-de-la-guilde-des-drapiers.jpg",
@@ -291,7 +311,8 @@
   "license": "Public domain",
   "wikidata": "Q1170480",
   "bytes": 347918,
-  "tbytes": 11521
+  "tbytes": 11521,
+  "title_en": "The Syndics of the Drapers’ Guild"
  },
  {
   "file": "maitres-hollandais/22-aristote-contemplant-le-buste-dhomere.jpg",
@@ -305,7 +326,8 @@
   "license": "Public domain",
   "wikidata": "Q2404992",
   "bytes": 470209,
-  "tbytes": 11583
+  "tbytes": 11583,
+  "title_en": "Aristotle with a Bust of Homer"
  },
  {
   "file": "maitres-hollandais/23-le-joyeux-buveur.jpg",
@@ -319,7 +341,8 @@
   "license": "Public domain",
   "wikidata": "Q650635",
   "bytes": 484894,
-  "tbytes": 14022
+  "tbytes": 14022,
+  "title_en": "The Merry Drinker"
  },
  {
   "file": "maitres-hollandais/24-le-cavalier-riant.jpg",
@@ -333,6 +356,7 @@
   "license": "Public domain",
   "wikidata": "Q965124",
   "bytes": 446108,
-  "tbytes": 14800
+  "tbytes": 14800,
+  "title_en": "The Laughing Cavalier"
  }
 ]

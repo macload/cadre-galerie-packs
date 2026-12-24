@@ -10,7 +10,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Th%C3%A9ophile-Alexandre_Steinlen_Zwei_Katzen.jpg",
   "license": "Public domain",
   "bytes": 752256,
-  "tbytes": 16839
+  "tbytes": 16839,
+  "title_en": "Two Cats",
+  "year_en": "c. 1900"
  },
  {
   "file": "chats-chiens/02-quatre-chats.jpg",
@@ -23,7 +25,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Kuniyoshi_Utagawa%2C_For_cats_in_different_poses.jpg",
   "license": "Public domain",
   "bytes": 545619,
-  "tbytes": 19019
+  "tbytes": 19019,
+  "title_en": "Four Cats",
+  "year_en": "c. 1840"
  },
  {
   "file": "chats-chiens/03-le-tigre.jpg",
@@ -36,7 +40,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Kuniyoshi_Utagawa%2C_Tiger.jpg",
   "license": "Public domain",
   "bytes": 338232,
-  "tbytes": 13902
+  "tbytes": 13902,
+  "title_en": "The Tiger",
+  "year_en": "c. 1840"
  },
  {
   "file": "chats-chiens/04-le-lievre.jpg",
@@ -49,7 +55,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Hare%2C_1502_-_Google_Art_Project.jpg",
   "license": "Public domain",
   "bytes": 562840,
-  "tbytes": 15604
+  "tbytes": 15604,
+  "title_en": "Young Hare"
  },
  {
   "file": "chats-chiens/05-le-rhinoceros.jpg",
@@ -62,7 +69,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_The_Rhinoceros_%28NGA_1964.8.697%29.jpg",
   "license": "Public domain",
   "bytes": 913607,
-  "tbytes": 28113
+  "tbytes": 28113,
+  "title_en": "The Rhinoceros"
  },
  {
   "file": "chats-chiens/06-le-chat-et-les-dominos.jpg",
@@ -75,7 +83,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Henri%C3%ABtte_Ronner-Knip_-_Katjesspel.jpg",
   "license": "Public domain",
   "bytes": 484768,
-  "tbytes": 14917
+  "tbytes": 14917,
+  "title_en": "The Cat and the Dominoes",
+  "year_en": "c. 1890"
  },
  {
   "file": "chats-chiens/07-le-chat-blanc.jpg",
@@ -88,7 +98,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Henri%C3%ABtte_Ronner-Knip_-_kat_05.jpg",
   "license": "Public domain",
   "bytes": 595079,
-  "tbytes": 17124
+  "tbytes": 17124,
+  "title_en": "The White Cat",
+  "year_en": "c. 1890"
  },
  {
   "file": "chats-chiens/08-le-reveil-du-chaton.jpg",
@@ -101,7 +113,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Henri%C3%ABtte_Ronner-Knip_-_Studies_van_ontwakend_katje.jpg",
   "license": "Public domain",
   "bytes": 484325,
-  "tbytes": 13114
+  "tbytes": 13114,
+  "title_en": "The Kitten’s Awakening",
+  "year_en": "c. 1890"
  },
  {
   "file": "chats-chiens/09-le-marche-aux-chevaux.jpg",
@@ -114,7 +128,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Rosa_Bonheur%2C_The_Horse_Fair%2C_1852%E2%80%9355.jpg",
   "license": "Public domain",
   "bytes": 288976,
-  "tbytes": 11094
+  "tbytes": 11094,
+  "title_en": "The Horse Fair"
  },
  {
   "file": "chats-chiens/10-vaches-des-highlands.jpg",
@@ -127,7 +142,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Rosa_Bonheur_-_Highland_cattle_%281876%29.jpg",
   "license": "Public domain",
   "bytes": 723868,
-  "tbytes": 18643
+  "tbytes": 18643,
+  "title_en": "Highland Cattle"
  },
  {
   "file": "chats-chiens/11-portrait-d-un-lion.jpg",
@@ -140,7 +156,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Rosa_Bonheur_-_Portrait_of_a_Lion_-_Prado.jpg",
   "license": "Public domain",
   "bytes": 667650,
-  "tbytes": 14077
+  "tbytes": 14077,
+  "title_en": "Portrait of a Lion"
  },
  {
   "file": "chats-chiens/12-le-limier.jpg",
@@ -153,7 +170,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Rosa_Bonheur_-_A_Limier_Briquet_Hound.jpg",
   "license": "Public domain",
   "bytes": 536209,
-  "tbytes": 14976
+  "tbytes": 14976,
+  "title_en": "The Bloodhound",
+  "year_en": "c. 1856"
  },
  {
   "file": "chats-chiens/13-moutons-au-bord-de-la-mer.jpg",
@@ -166,7 +185,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Rosa_Bonheur_-_Sheep_by_the_Sea_%281865%29.jpg",
   "license": "Public domain",
   "bytes": 372398,
-  "tbytes": 12069
+  "tbytes": 12069,
+  "title_en": "Sheep by the Sea"
  },
  {
   "file": "chats-chiens/14-un-chien-a-poil-dur.jpg",
@@ -179,7 +199,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:George_Stubbs_%281724-1806%29_-_A_Rough_Dog_-_RCIN_405001_-_Royal_Collection.jpg",
   "license": "Public domain",
   "bytes": 336239,
-  "tbytes": 14003
+  "tbytes": 14003,
+  "title_en": "A Wirehaired Dog"
  },
  {
   "file": "chats-chiens/15-hector-neron-et-dash-avec-le-perroquet.jpg",
@@ -192,7 +213,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Sir_Edwin_Landseer_%281803-73%29_-_Hector%2C_Nero%2C_and_Dash_with_the_parrot%2C_Lory_-_RCIN_405969_-_Royal_Collection.jpg",
   "license": "Public domain",
   "bytes": 330643,
-  "tbytes": 17656
+  "tbytes": 17656,
+  "title_en": "Hector, Nero and Dash with the Parrot"
  },
  {
   "file": "chats-chiens/16-islay-tilco-un-ara-et-deux-perruches.jpg",
@@ -205,7 +227,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Sir_Edwin_Landseer_%281803-73%29_-_Islay%2C_Tilco%2C_a_Macaw_and_two_Lovebirds_-_RCIN_403194_-_Royal_Collection.jpg",
   "license": "Public domain",
   "bytes": 191585,
-  "tbytes": 10733
+  "tbytes": 10733,
+  "title_en": "Islay, Tilco, a Macaw and Two Lovebirds"
  },
  {
   "file": "chats-chiens/17-clara-le-rhinoceros.jpg",
@@ -218,7 +241,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Oudry_-_Rhinozeros_Clara_%281749%29.jpg",
   "license": "Public domain",
   "bytes": 262754,
-  "tbytes": 9867
+  "tbytes": 9867,
+  "title_en": "Clara the Rhinoceros"
  },
  {
   "file": "chats-chiens/18-une-famille-de-renards.jpg",
@@ -231,7 +255,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Bruno_Liljefors_-_A_Fox_Family_-_Google_Art_Project.jpg",
   "license": "Public domain",
   "bytes": 548100,
-  "tbytes": 16277
+  "tbytes": 16277,
+  "title_en": "A Family of Foxes"
  },
  {
   "file": "chats-chiens/19-chat-dans-un-pre-fleuri.jpg",
@@ -244,7 +269,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Bruno_Liljefors_-_Cat_on_a_flowering_summer_meadow_1919.jpg",
   "license": "Public domain",
   "bytes": 900555,
-  "tbytes": 25448
+  "tbytes": 25448,
+  "title_en": "Cat in a Flowery Meadow"
  },
  {
   "file": "chats-chiens/20-lievre-courant.jpg",
@@ -257,7 +283,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Bruno_Liljefors%2C_Running_hare_%281918%29.jpg",
   "license": "CC0",
   "bytes": 487632,
-  "tbytes": 7882
+  "tbytes": 7882,
+  "title_en": "Running Hare"
  },
  {
   "file": "chats-chiens/21-chat-dans-la-verdure.jpg",
@@ -270,7 +297,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Bruno_Liljefors_-_Cat_in_Summer_Greenery_1884.jpg",
   "license": "Public domain",
   "bytes": 574668,
-  "tbytes": 14852
+  "tbytes": 14852,
+  "title_en": "Cat in the Greenery"
  },
  {
   "file": "chats-chiens/22-sympathie-au-poker.jpg",
@@ -283,7 +311,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Cassius_Marcellus_Coolidge_-_Poker_Sympathy.jpg",
   "license": "Public domain",
   "bytes": 490037,
-  "tbytes": 20753
+  "tbytes": 20753,
+  "title_en": "A Bold Bluff"
  },
  {
   "file": "chats-chiens/23-la-chatte-et-ses-petits.jpg",
@@ -296,7 +325,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Julius_Adam_-_Cat_with_her_Kittens.jpg",
   "license": "Public domain",
   "bytes": 683171,
-  "tbytes": 17567
+  "tbytes": 17567,
+  "title_en": "The Mother Cat and Her Kittens",
+  "year_en": "c. 1890"
  },
  {
   "file": "chats-chiens/24-chatons-en-train-de-jouer.jpg",
@@ -309,7 +340,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Julius_Adam_Spielende_Katzen.jpg",
   "license": "Public domain",
   "bytes": 372107,
-  "tbytes": 17713
+  "tbytes": 17713,
+  "title_en": "Kittens at Play",
+  "year_en": "c. 1890"
  },
  {
   "file": "chats-chiens/25-les-grands-chevaux-bleus.jpg",
@@ -322,7 +355,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Die_gro%C3%9Fen_blauen_Pferde_1911.jpg",
   "license": "Public domain",
   "bytes": 214286,
-  "tbytes": 14923
+  "tbytes": 14923,
+  "title_en": "The Large Blue Horses"
  },
  {
   "file": "chats-chiens/26-cheval-bleu-i.jpg",
@@ -335,7 +369,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Blaues_Pferd_I_-_G_13324_-_Lenbachhaus.jpg",
   "license": "Public domain",
   "bytes": 501991,
-  "tbytes": 17754
+  "tbytes": 17754,
+  "title_en": "Blue Horse I"
  },
  {
   "file": "chats-chiens/27-trois-chats.jpg",
@@ -348,7 +383,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Drei_Katzen_gro%C3%9F.jpg",
   "license": "Public domain",
   "bytes": 370539,
-  "tbytes": 20053
+  "tbytes": 20053,
+  "title_en": "Three Cats"
  },
  {
   "file": "chats-chiens/28-chat-blanc-et-papillons.jpg",
@@ -361,7 +397,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Arthur_Heyer_-_White_Cat_and_Butterflies.jpg",
   "license": "Public domain",
   "bytes": 607142,
-  "tbytes": 14285
+  "tbytes": 14285,
+  "title_en": "White Cat and Butterflies",
+  "year_en": "c. 1910"
  },
  {
   "file": "chats-chiens/29-le-chien-et-le-chat.jpg",
@@ -374,7 +412,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Arthur_Heyer_-_Dog_and_Cat.jpg",
   "license": "Public domain",
   "bytes": 880986,
-  "tbytes": 17002
+  "tbytes": 17002,
+  "title_en": "The Dog and the Cat",
+  "year_en": "c. 1910"
  },
  {
   "file": "chats-chiens/30-conversation-entre-chats.jpg",
@@ -387,7 +427,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Arthur_Heyer_-_Conversation_amongst_Cats%2C.jpg",
   "license": "Public domain",
   "bytes": 713202,
-  "tbytes": 14154
+  "tbytes": 14154,
+  "title_en": "Cats in Conversation",
+  "year_en": "c. 1910"
  },
  {
   "file": "chats-chiens/31-les-teckels-et-la-grenouille.jpg",
@@ -400,7 +442,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Carl_Reichert_-_Curious_dachshund_puppies_and_a_frog.jpg",
   "license": "Public domain",
   "bytes": 600287,
-  "tbytes": 14816
+  "tbytes": 14816,
+  "title_en": "The Dachshunds and the Frog",
+  "year_en": "c. 1900"
  },
  {
   "file": "chats-chiens/32-chatons-espiegles.jpg",
@@ -413,7 +457,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Carl_Reichert_-_Playful_kittens.jpg",
   "license": "Public domain",
   "bytes": 660263,
-  "tbytes": 16642
+  "tbytes": 16642,
+  "title_en": "Mischievous Kittens",
+  "year_en": "c. 1890"
  },
  {
   "file": "chats-chiens/33-trois-chiens.jpg",
@@ -426,7 +472,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Carl_Reichert_Drei_Hunde_1906.jpg",
   "license": "Public domain",
   "bytes": 415064,
-  "tbytes": 15388
+  "tbytes": 15388,
+  "title_en": "Three Dogs"
  },
  {
   "file": "chats-chiens/34-tigre-royal.jpg",
@@ -439,7 +486,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_Royal_Tiger_-_Google_Art_Project.jpg",
   "license": "Public domain",
   "bytes": 498380,
-  "tbytes": 13251
+  "tbytes": 13251,
+  "title_en": "Royal Tiger"
  },
  {
   "file": "chats-chiens/35-cheval-gris.jpg",
@@ -452,7 +500,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Th%C3%A9odore_G%C3%A9ricault_Cheval_gris_blanc.jpg",
   "license": "Public domain",
   "bytes": 652554,
-  "tbytes": 15258
+  "tbytes": 15258,
+  "title_en": "Gray Horse",
+  "year_en": "c. 1815"
  },
  {
   "file": "chats-chiens/36-les-chats-au-theatre.jpg",
@@ -465,7 +515,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Louis_Wain_Cats_At_the_play_Tucks.jpg",
   "license": "Public domain",
   "bytes": 407454,
-  "tbytes": 14479
+  "tbytes": 14479,
+  "title_en": "The Cats at the Theater",
+  "year_en": "c. 1900"
  },
  {
   "file": "chats-chiens/37-tigre-assis.jpg",
@@ -478,7 +530,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Maruyama_%C5%8Ckyo_-_Sitting_Tiger_-_2012.1.8_-_Minneapolis_Institute_of_Art.jpg",
   "license": "Public domain",
   "bytes": 433263,
-  "tbytes": 10993
+  "tbytes": 10993,
+  "title_en": "Sitting Tiger",
+  "year_en": "c. 1777"
  },
  {
   "file": "chats-chiens/38-whistlejacket.jpg",
@@ -491,7 +545,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Whistlejacket_by_George_Stubbs.jpg",
   "license": "Public domain",
   "bytes": 194557,
-  "tbytes": 7260
+  "tbytes": 7260,
+  "title_en": "Whistlejacket",
+  "year_en": "c. 1762"
  },
  {
   "file": "chats-chiens/39-un-ami-dans-le-besoin.jpg",
@@ -504,7 +560,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:A_Friend_in_Need_1903_C.M.Coolidge.jpg",
   "license": "Public domain",
   "bytes": 368989,
-  "tbytes": 20066
+  "tbytes": 20066,
+  "title_en": "A Friend in Need"
  },
  {
   "file": "chats-chiens/40-surpris.jpg",
@@ -517,7 +574,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Surprised-Rousseau.jpg",
   "license": "Public domain",
   "bytes": 770592,
-  "tbytes": 23915
+  "tbytes": 23915,
+  "title_en": "Surprised!"
  },
  {
   "file": "chats-chiens/41-le-chardonneret.jpg",
@@ -530,7 +588,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Carel_Fabritius_-_The_Goldfinch.jpg",
   "license": "Public domain",
   "bytes": 359193,
-  "tbytes": 12992
+  "tbytes": 12992,
+  "title_en": "The Goldfinch"
  },
  {
   "file": "chats-chiens/42-table-d-hote-au-refuge-pour-chiens.jpg",
@@ -543,7 +602,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:John_Charles_Dollman_-_Table_d%27Hote_at_a_Dogs%27_Home_-_Google_Art_Project.jpg",
   "license": "Public domain",
   "bytes": 387232,
-  "tbytes": 12116
+  "tbytes": 12116,
+  "title_en": "Table d’Hôte at a Dogs’ Home"
  },
  {
   "file": "chats-chiens/43-un-epagneul-king-charles.jpg",
@@ -556,7 +616,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet_-_A_King_Charles_Spaniel.jpg",
   "license": "Public domain",
   "bytes": 530845,
-  "tbytes": 12095
+  "tbytes": 12095,
+  "title_en": "A King Charles Spaniel",
+  "year_en": "c. 1866"
  },
  {
   "file": "chats-chiens/44-femme-au-chat.jpg",
@@ -569,7 +631,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Femme_au_chat.jpg",
   "license": "Public domain",
   "bytes": 681499,
-  "tbytes": 16731
+  "tbytes": 16731,
+  "title_en": "Woman with a Cat",
+  "year_en": "c. 1875"
  },
  {
   "file": "chats-chiens/45-chatons-et-bocal-a-poissons.jpg",
@@ -582,7 +646,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Horatio_Henry_Couldery_-_Cats_by_a_fishbowl.jpg",
   "license": "Public domain",
   "bytes": 517718,
-  "tbytes": 14103
+  "tbytes": 14103,
+  "title_en": "Kittens and Goldfish Bowl",
+  "year_en": "c. 1880"
  },
  {
   "file": "chats-chiens/46-combat-du-tigre-et-du-buffle.jpg",
@@ -595,6 +661,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Fight_between_a_Tiger_and_a_Buffalo_-_1949.186_-_Cleveland_Museum_of_Art.jpg",
   "license": "Public domain",
   "bytes": 578749,
-  "tbytes": 23956
+  "tbytes": 23956,
+  "title_en": "Tiger and Buffalo Fight"
  }
 ]

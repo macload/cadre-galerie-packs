@@ -11,7 +11,9 @@
   "license": "Public domain",
   "wikidata": "c-carn-0",
   "bytes": 622415,
-  "tbytes": 17460
+  "tbytes": 17460,
+  "title_en": "Vitruvian Man",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "carnets-de-leonard/02-autoportrait.jpg",
@@ -25,7 +27,9 @@
   "license": "Public domain",
   "wikidata": "Q993743",
   "bytes": 421321,
-  "tbytes": 17197
+  "tbytes": 17197,
+  "title_en": "Self-Portrait",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "carnets-de-leonard/03-machine-volante.jpg",
@@ -39,7 +43,9 @@
   "license": "CC0",
   "wikidata": "c-carn-1",
   "bytes": 329037,
-  "tbytes": 9857
+  "tbytes": 9857,
+  "title_en": "Flying Machine",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "carnets-de-leonard/04-vis-aerienne.jpg",
@@ -53,7 +59,9 @@
   "license": "Public domain",
   "wikidata": "c-carn-2",
   "bytes": 371738,
-  "tbytes": 15342
+  "tbytes": 15342,
+  "title_en": "Aerial Screw",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "carnets-de-leonard/05-ailes-battantes.jpg",
@@ -67,7 +75,9 @@
   "license": "Public domain",
   "wikidata": "c-carn-3",
   "bytes": 663342,
-  "tbytes": 14753
+  "tbytes": 14753,
+  "title_en": "Flapping Wings",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "carnets-de-leonard/07-codex-sur-le-vol-des-oiseaux.jpg",
@@ -81,7 +91,9 @@
   "license": "Public domain",
   "wikidata": "c-carn-5",
   "bytes": 361147,
-  "tbytes": 19579
+  "tbytes": 19579,
+  "title_en": "Codex on the Flight of Birds",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "carnets-de-leonard/08-arbalete-geante.jpg",
@@ -95,7 +107,9 @@
   "license": "Public domain",
   "wikidata": "c-carn-6",
   "bytes": 457088,
-  "tbytes": 19442
+  "tbytes": 19442,
+  "title_en": "Giant Crossbow",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "carnets-de-leonard/09-chars-a-faux.jpg",
@@ -109,7 +123,9 @@
   "license": "Public domain",
   "wikidata": "c-carn-7",
   "bytes": 306547,
-  "tbytes": 15711
+  "tbytes": 15711,
+  "title_en": "Scythed Chariot",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "carnets-de-leonard/10-canons-a-tubes-multiples.jpg",
@@ -123,7 +139,9 @@
   "license": "Public domain",
   "wikidata": "c-carn-8",
   "bytes": 423984,
-  "tbytes": 16017
+  "tbytes": 16017,
+  "title_en": "Multi-barreled Guns",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "carnets-de-leonard/11-scene-dans-un-arsenal.jpg",
@@ -137,7 +155,9 @@
   "license": "Public domain",
   "wikidata": "c-carn-9",
   "bytes": 475373,
-  "tbytes": 16164
+  "tbytes": 16164,
+  "title_en": "Scene in an Arsenal",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "carnets-de-leonard/12-plan-d-imola.jpg",
@@ -151,7 +171,9 @@
   "license": "Public domain",
   "wikidata": "c-carn-10",
   "bytes": 482832,
-  "tbytes": 13077
+  "tbytes": 13077,
+  "title_en": "Map of Imola",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "carnets-de-leonard/13-paysage-de-la-vallee-de-l-arno.jpg",
@@ -165,7 +187,9 @@
   "license": "Public domain",
   "wikidata": "c-carn-11",
   "bytes": 451920,
-  "tbytes": 17202
+  "tbytes": 17202,
+  "title_en": "Landscape of the Arno Valley",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "carnets-de-leonard/14-le-deluge.jpg",
@@ -179,7 +203,9 @@
   "license": "Public domain",
   "wikidata": "c-carn-12",
   "bytes": 813922,
-  "tbytes": 26190
+  "tbytes": 26190,
+  "title_en": "The Deluge",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "carnets-de-leonard/16-etudes-de-l-eau.jpg",
@@ -193,7 +219,9 @@
   "license": "Public domain",
   "wikidata": "c-carn-14",
   "bytes": 643932,
-  "tbytes": 25476
+  "tbytes": 25476,
+  "title_en": "Studies of Water",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "carnets-de-leonard/17-etoile-de-bethleem.jpg",
@@ -207,7 +235,9 @@
   "license": "Public domain",
   "wikidata": "c-carn-15",
   "bytes": 687535,
-  "tbytes": 17894
+  "tbytes": 17894,
+  "title_en": "Star of Bethlehem",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "carnets-de-leonard/18-cheval-cabre.jpg",
@@ -221,7 +251,9 @@
   "license": "Public domain",
   "wikidata": "c-carn-16",
   "bytes": 570161,
-  "tbytes": 12459
+  "tbytes": 12459,
+  "title_en": "Rearing Horse",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "carnets-de-leonard/19-ours-qui-marche.jpg",
@@ -235,7 +267,9 @@
   "license": "CC0",
   "wikidata": "c-carn-17",
   "bytes": 520287,
-  "tbytes": 12686
+  "tbytes": 12686,
+  "title_en": "Walking Bear",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "carnets-de-leonard/20-chats-lions-et-un-dragon.jpg",
@@ -249,7 +283,9 @@
   "license": "Public domain",
   "wikidata": "c-carn-18",
   "bytes": 381304,
-  "tbytes": 14112
+  "tbytes": 14112,
+  "title_en": "Cats, Lions and a Dragon",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "carnets-de-leonard/21-etudes-de-dragons.jpg",
@@ -263,7 +299,9 @@
   "license": "Public domain",
   "wikidata": "c-carn-19",
   "bytes": 291303,
-  "tbytes": 9419
+  "tbytes": 9419,
+  "title_en": "Studies of Dragons",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "carnets-de-leonard/22-le-crane.jpg",
@@ -277,7 +315,9 @@
   "license": "Public domain",
   "wikidata": "c-carn-20",
   "bytes": 325954,
-  "tbytes": 10798
+  "tbytes": 10798,
+  "title_en": "The Skull",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "carnets-de-leonard/23-le-cur.jpg",
@@ -291,7 +331,9 @@
   "license": "Public domain",
   "wikidata": "c-carn-21",
   "bytes": 487027,
-  "tbytes": 15279
+  "tbytes": 15279,
+  "title_en": "The Heart",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "carnets-de-leonard/24-l-enfant-dans-le-ventre.jpg",
@@ -305,7 +347,9 @@
   "license": "Public domain",
   "wikidata": "c-carn-22",
   "bytes": 631973,
-  "tbytes": 20583
+  "tbytes": 20583,
+  "title_en": "The Child in the Womb",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "carnets-de-leonard/25-le-squelette.jpg",
@@ -319,6 +363,8 @@
   "license": "Public domain",
   "wikidata": "c-carn-23",
   "bytes": 432645,
-  "tbytes": 16285
+  "tbytes": 16285,
+  "title_en": "The Skeleton",
+  "artist_en": "Leonardo da Vinci"
  }
 ]

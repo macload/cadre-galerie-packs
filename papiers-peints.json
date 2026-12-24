@@ -10,7 +10,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Blackthorn_MET_DP306737.jpg",
   "license": "CC0",
   "bytes": 647530,
-  "tbytes": 16381
+  "tbytes": 16381,
+  "title_en": "Blackthorn"
  },
  {
   "file": "papiers-peints/02-rameaux-de-saule.jpg",
@@ -23,7 +24,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Willow_Bough_MET_DP306734.jpg",
   "license": "CC0",
   "bytes": 625768,
-  "tbytes": 16122
+  "tbytes": 16122,
+  "title_en": "Willow Bough"
  },
  {
   "file": "papiers-peints/03-fruits-sur-fond-sombre.jpg",
@@ -36,7 +38,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Sidewall%2C_Fruit%2C_1862_%28CH_18340051-2%29.jpg",
   "license": "Public domain",
   "bytes": 761783,
-  "tbytes": 17096
+  "tbytes": 17096,
+  "title_en": "Fruit on a Dark Ground",
+  "year_en": "c. 1866"
  },
  {
   "file": "papiers-peints/04-le-treillage.jpg",
@@ -49,7 +53,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Trellis_MET_DT255077.jpg",
   "license": "CC0",
   "bytes": 683040,
-  "tbytes": 16781
+  "tbytes": 16781,
+  "title_en": "Trellis"
  },
  {
   "file": "papiers-peints/05-pimprenelle.jpg",
@@ -62,7 +67,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:William_Morris_-_%22Pimpernel%22_-_Google_Art_Project.jpg",
   "license": "Public domain",
   "bytes": 656234,
-  "tbytes": 15483
+  "tbytes": 15483,
+  "title_en": "Pimpernel"
  },
  {
   "file": "papiers-peints/06-souci.jpg",
@@ -75,7 +81,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Marigold_MET_DP306733.jpg",
   "license": "CC0",
   "bytes": 1301817,
-  "tbytes": 22784
+  "tbytes": 22784,
+  "title_en": "Marigold"
  },
  {
   "file": "papiers-peints/07-l-oranger.jpg",
@@ -88,6 +95,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Sidewall%2C_The_Orange_Tree%2C_1902_%28CH_18562375-2%29.jpg",
   "license": "Public domain",
   "bytes": 636815,
-  "tbytes": 16372
+  "tbytes": 16372,
+  "title_en": "The Orange Tree"
  }
 ]

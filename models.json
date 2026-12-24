@@ -7,7 +7,10 @@
    "packs": "Hiver & Noël · Murs",
    "preview": "models/noel.jpg",
    "file": "models/noel.json",
-   "version": 1
+   "version": 1,
+   "name_en": "Christmas",
+   "desc_en": "A large winter painting, three round frames like Christmas baubles, and the number of days until December 25, on a midnight blue wall.",
+   "packs_en": "Winter & Christmas · Walls"
   },
   {
    "id": "jardin-anglais",
@@ -16,7 +19,10 @@
    "packs": "William Morris · Papiers peints",
    "preview": "models/jardin-anglais.jpg",
    "file": "models/jardin-anglais.json",
-   "version": 1
+   "version": 1,
+   "name_en": "English garden",
+   "desc_en": "A blue dragon and six ceramic tiles in walnut frames, on a floral wallpaper by William Morris.",
+   "packs_en": "William Morris · Wallpapers"
   },
   {
    "id": "voliere",
@@ -25,7 +31,10 @@
    "packs": "Oiseaux d'Audubon · Murs",
    "preview": "models/voliere.jpg",
    "file": "models/voliere.json",
-   "version": 1
+   "version": 1,
+   "name_en": "Aviary",
+   "desc_en": "Four large plates of Audubon’s birds in an oak frame, on a sage green wall.",
+   "packs_en": "Audubon’s birds · Walls"
   },
   {
    "id": "menagerie",
@@ -34,7 +43,10 @@
    "packs": "Chats, chiens & compagnie · Murs",
    "preview": "models/menagerie.jpg",
    "file": "models/menagerie.json",
-   "version": 1
+   "version": 1,
+   "name_en": "The Menagerie",
+   "desc_en": "Dogs playing poker, and three animal portraits in gilded medallions, on a paneled wall.",
+   "packs_en": "Cats, dogs & company · Walls"
   },
   {
    "id": "musee-impressionniste",
@@ -43,7 +55,10 @@
    "packs": "Impressionnistes · Murs",
    "preview": "models/musee-impressionniste.jpg",
    "file": "models/musee-impressionniste.json",
-   "version": 3
+   "version": 3,
+   "name_en": "Impressionist museum",
+   "desc_en": "A triptych and a honeycomb on a sunlit white wall: Monet, Renoir, Degas, Pissarro, Cézanne.",
+   "packs_en": "Impressionists · Walls"
   },
   {
    "id": "cinema-retro",
@@ -52,7 +67,10 @@
    "packs": "Affiches de films imaginaires · Murs",
    "preview": "models/cinema-retro.jpg",
    "file": "models/cinema-retro.json",
-   "version": 2
+   "version": 2,
+   "name_en": "Retro cinema",
+   "desc_en": "Posters of invented movies in gold frames, on a charcoal wall, like the lobby of an old movie theater.",
+   "packs_en": "Imaginary movie posters · Walls"
   },
   {
    "id": "esprit-anime",
@@ -61,7 +79,10 @@
    "packs": "Esprit anime · Murs cartoon",
    "preview": "models/esprit-anime.jpg",
    "file": "models/esprit-anime.json",
-   "version": 2
+   "version": 2,
+   "name_en": "Anime spirit",
+   "desc_en": "One large scene and two smaller ones, thin white frames, on a wall drawn at night.",
+   "packs_en": "Anime spirit · Cartoon walls"
   },
   {
    "id": "japon",
@@ -70,7 +91,10 @@
    "packs": "Estampes japonaises · Murs",
    "preview": "models/japon.jpg",
    "file": "models/japon.json",
-   "version": 2
+   "version": 2,
+   "name_en": "Japan",
+   "desc_en": "Hokusai and Hiroshige: a triptych of tall prints and a honeycomb of landscapes, walnut frames.",
+   "packs_en": "Japanese prints · Walls"
   },
   {
    "id": "nuit-etoilee",
@@ -79,7 +103,10 @@
    "packs": "Van Gogh · Murs",
    "preview": "models/nuit-etoilee.jpg",
    "file": "models/nuit-etoilee.json",
-   "version": 2
+   "version": 2,
+   "name_en": "Starry night",
+   "desc_en": "A collage and a honeycomb of Van Goghs in gold frames on a midnight blue wall: sunflowers, irises, cafés and starry nights.",
+   "packs_en": "Van Gogh · Walls"
   },
   {
    "id": "minimal-abstrait",
@@ -88,7 +115,10 @@
    "packs": "Art abstrait · Murs",
    "preview": "models/minimal-abstrait.jpg",
    "file": "models/minimal-abstrait.json",
-   "version": 2
+   "version": 2,
+   "name_en": "Minimal",
+   "desc_en": "Malevich, Mondrian and Kandinsky in thin black frames on a white brick wall.",
+   "packs_en": "Abstract art · Walls"
   },
   {
    "id": "cabinet-de-curiosites",
@@ -97,7 +127,10 @@
    "packs": "Carnets de Léonard · Cartes du ciel · Murs",
    "preview": "models/cabinet-de-curiosites.jpg",
    "file": "models/cabinet-de-curiosites.json",
-   "version": 2
+   "version": 2,
+   "name_en": "Cabinet of curiosities",
+   "desc_en": "Leonardo’s drawings in a large gold frame, and Cellarius’s maps of the heavens in round frames, on a walnut wall.",
+   "packs_en": "Leonardo’s notebooks · Maps of the heavens · Walls"
   },
   {
    "id": "l-or-de-klimt",
@@ -106,7 +139,10 @@
    "packs": "Klimt & Mucha · Murs",
    "preview": "models/l-or-de-klimt.jpg",
    "file": "models/l-or-de-klimt.json",
-   "version": 2
+   "version": 2,
+   "name_en": "Klimt’s gold",
+   "desc_en": "A large Klimt in a gold frame with three Mucha posters below, on a charcoal wall.",
+   "packs_en": "Klimt & Mucha · Walls"
   },
   {
    "id": "grand-prix",
@@ -115,7 +151,10 @@
    "packs": "Grand Prix · Murs",
    "preview": "models/grand-prix.jpg",
    "file": "models/grand-prix.json",
-   "version": 2
+   "version": 2,
+   "name_en": "Grand Prix",
+   "desc_en": "A triptych and a large racing picture in white frames, on the charcoal wall of a pit.",
+   "packs_en": "Grand Prix · Walls"
   },
   {
    "id": "vieux-garage",
@@ -124,7 +163,10 @@
    "packs": "Grand Prix · Murs",
    "preview": "models/vieux-garage.jpg",
    "file": "models/vieux-garage.json",
-   "version": 2
+   "version": 2,
+   "name_en": "Old garage",
+   "desc_en": "Races from the 1950s to the 1970s in walnut frames, on the painted bricks of an old garage.",
+   "packs_en": "Grand Prix · Walls"
   },
   {
    "id": "moyen-age",
@@ -133,7 +175,10 @@
    "packs": "Enluminures · Murs",
    "preview": "models/moyen-age.jpg",
    "file": "models/moyen-age.json",
-   "version": 1
+   "version": 1,
+   "name_en": "Middle Ages",
+   "desc_en": "Three months from the Très Riches Heures in golden arches, and a bestiary in quatrefoils, on a terracotta wall.",
+   "packs_en": "Illuminated manuscripts · Walls"
   },
   {
    "id": "musee-antique",
@@ -142,7 +187,10 @@
    "packs": "Sculptures antiques · Murs",
    "preview": "models/musee-antique.jpg",
    "file": "models/musee-antique.json",
-   "version": 1
+   "version": 1,
+   "name_en": "Museum of antiquities",
+   "desc_en": "Three statues in arched niches and a large marble below, bronze frames on a charcoal wall, like a museum room.",
+   "packs_en": "Ancient sculpture · Walls"
   }
  ]
 }

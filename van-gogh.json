@@ -11,7 +11,8 @@
   "license": "Public domain",
   "wikidata": "Q45585",
   "bytes": 834380,
-  "tbytes": 25913
+  "tbytes": 25913,
+  "title_en": "The Starry Night"
  },
  {
   "file": "van-gogh/02-les-tournesols.jpg",
@@ -25,7 +26,8 @@
   "license": "Public domain",
   "wikidata": "Q21948567",
   "bytes": 665771,
-  "tbytes": 17421
+  "tbytes": 17421,
+  "title_en": "Sunflowers"
  },
  {
   "file": "van-gogh/03-la-chambre.jpg",
@@ -39,7 +41,8 @@
   "license": "Public domain",
   "wikidata": "Q18713070",
   "bytes": 688951,
-  "tbytes": 18474
+  "tbytes": 18474,
+  "title_en": "The Bedroom"
  },
  {
   "file": "van-gogh/04-les-iris.jpg",
@@ -53,7 +56,8 @@
   "license": "Public domain",
   "wikidata": "Q2282256",
   "bytes": 775261,
-  "tbytes": 30003
+  "tbytes": 30003,
+  "title_en": "Irises"
  },
  {
   "file": "van-gogh/05-terrasse-du-cafe-le-soir.jpg",
@@ -67,7 +71,8 @@
   "license": "Public domain",
   "wikidata": "Q1025704",
   "bytes": 599379,
-  "tbytes": 21485
+  "tbytes": 21485,
+  "title_en": "Café Terrace at Night"
  },
  {
   "file": "van-gogh/06-amandier-en-fleurs.jpg",
@@ -81,7 +86,8 @@
   "license": "Public domain",
   "wikidata": "Q1432536",
   "bytes": 652803,
-  "tbytes": 20325
+  "tbytes": 20325,
+  "title_en": "Almond Blossom"
  },
  {
   "file": "van-gogh/07-nuit-etoilee-sur-le-rhone.jpg",
@@ -95,7 +101,8 @@
   "license": "Public domain",
   "wikidata": "Q1464531",
   "bytes": 728718,
-  "tbytes": 18565
+  "tbytes": 18565,
+  "title_en": "Starry Night over the Rhône"
  },
  {
   "file": "van-gogh/08-champ-de-ble-aux-corbeaux.jpg",
@@ -109,7 +116,8 @@
   "license": "Public domain",
   "wikidata": "Q634122",
   "bytes": 526779,
-  "tbytes": 16983
+  "tbytes": 16983,
+  "title_en": "Wheatfield with Crows"
  },
  {
   "file": "van-gogh/09-le-cafe-de-nuit.jpg",
@@ -123,7 +131,8 @@
   "license": "Public domain",
   "wikidata": "Q674846",
   "bytes": 676604,
-  "tbytes": 21015
+  "tbytes": 21015,
+  "title_en": "The Night Café"
  },
  {
   "file": "van-gogh/10-la-maison-jaune.jpg",
@@ -137,7 +146,8 @@
   "license": "Public domain",
   "wikidata": "Q2200610",
   "bytes": 631471,
-  "tbytes": 15396
+  "tbytes": 15396,
+  "title_en": "The Yellow House"
  },
  {
   "file": "van-gogh/11-la-vigne-rouge.jpg",
@@ -151,7 +161,8 @@
   "license": "Public domain",
   "wikidata": "Q1926628",
   "bytes": 892799,
-  "tbytes": 29293
+  "tbytes": 29293,
+  "title_en": "The Red Vineyard"
  },
  {
   "file": "van-gogh/12-l-eglise-d-auvers-sur-oise.jpg",
@@ -165,7 +176,8 @@
   "license": "Public domain",
   "wikidata": "Q1213917",
   "bytes": 706937,
-  "tbytes": 25144
+  "tbytes": 25144,
+  "title_en": "The Church at Auvers"
  },
  {
   "file": "van-gogh/13-route-avec-un-cypres-et-une-etoile.jpg",
@@ -179,7 +191,8 @@
   "license": "Public domain",
   "wikidata": "Q5930190",
   "bytes": 1066396,
-  "tbytes": 31349
+  "tbytes": 31349,
+  "title_en": "Road with Cypress and Star"
  },
  {
   "file": "van-gogh/14-les-cypres.jpg",
@@ -193,7 +206,8 @@
   "license": "CC0",
   "wikidata": "Q867510",
   "bytes": 709246,
-  "tbytes": 26410
+  "tbytes": 26410,
+  "title_en": "Cypresses"
  },
  {
   "file": "van-gogh/15-champ-de-ble-avec-cypres.jpg",
@@ -207,7 +221,8 @@
   "license": "Public domain",
   "wikidata": "Q26221169",
   "bytes": 662431,
-  "tbytes": 21210
+  "tbytes": 21210,
+  "title_en": "Wheat Field with Cypresses"
  },
  {
   "file": "van-gogh/17-pechers-en-fleurs.jpg",
@@ -221,7 +236,8 @@
   "license": "Public domain",
   "wikidata": "Q26221132",
   "bytes": 779088,
-  "tbytes": 25078
+  "tbytes": 25078,
+  "title_en": "Peach Trees in Blossom"
  },
  {
   "file": "van-gogh/18-barques-aux-saintes-maries.jpg",
@@ -235,7 +251,8 @@
   "license": "Public domain",
   "wikidata": "Q2884896",
   "bytes": 757204,
-  "tbytes": 19601
+  "tbytes": 19601,
+  "title_en": "Fishing Boats at Saintes-Maries"
  },
  {
   "file": "van-gogh/19-la-moisson.jpg",
@@ -249,7 +266,8 @@
   "license": "Public domain",
   "wikidata": "Q4892867",
   "bytes": 811750,
-  "tbytes": 21777
+  "tbytes": 21777,
+  "title_en": "The Harvest"
  },
  {
   "file": "van-gogh/20-le-semeur-au-soleil-couchant.jpg",
@@ -263,7 +281,8 @@
   "license": "Public domain",
   "wikidata": "Q26220279",
   "bytes": 872660,
-  "tbytes": 19959
+  "tbytes": 19959,
+  "title_en": "The Sower at Sunset"
  },
  {
   "file": "van-gogh/22-la-meridienne.jpg",
@@ -277,7 +296,8 @@
   "license": "Public domain",
   "wikidata": "Q11826275",
   "bytes": 789291,
-  "tbytes": 21196
+  "tbytes": 21196,
+  "title_en": "Noon – Rest from Work"
  },
  {
   "file": "van-gogh/23-le-pont-de-langlois.jpg",
@@ -291,7 +311,8 @@
   "license": "Public domain",
   "wikidata": "Q24020201",
   "bytes": 845586,
-  "tbytes": 27875
+  "tbytes": 27875,
+  "title_en": "The Langlois Bridge"
  },
  {
   "file": "van-gogh/24-autoportrait-au-chapeau-de-paille.jpg",
@@ -305,7 +326,8 @@
   "license": "Public domain",
   "wikidata": "Q19911684",
   "bytes": 869934,
-  "tbytes": 23794
+  "tbytes": 23794,
+  "title_en": "Self-Portrait with a Straw Hat"
  },
  {
   "file": "van-gogh/25-autoportrait.jpg",
@@ -319,7 +341,8 @@
   "license": "Public domain",
   "wikidata": "Q3630735",
   "bytes": 691328,
-  "tbytes": 19982
+  "tbytes": 19982,
+  "title_en": "Self-Portrait"
  },
  {
   "file": "van-gogh/26-le-pere-tanguy.jpg",
@@ -333,7 +356,8 @@
   "license": "Public domain",
   "wikidata": "Q13528770",
   "bytes": 214912,
-  "tbytes": 26685
+  "tbytes": 26685,
+  "title_en": "Père Tanguy"
  },
  {
   "file": "van-gogh/27-la-mousme.jpg",
@@ -347,7 +371,8 @@
   "license": "Public domain",
   "wikidata": "Q948894",
   "bytes": 670593,
-  "tbytes": 23569
+  "tbytes": 23569,
+  "title_en": "La Mousmé"
  },
  {
   "file": "van-gogh/28-le-facteur-roulin.jpg",
@@ -361,6 +386,7 @@
   "license": "Public domain",
   "wikidata": "Q1117805",
   "bytes": 405199,
-  "tbytes": 20459
+  "tbytes": 20459,
+  "title_en": "The Postman Roulin"
  }
 ]

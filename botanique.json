@@ -11,7 +11,8 @@
   "license": "CC0",
   "wikidata": "B01",
   "bytes": 270375,
-  "tbytes": 8419
+  "tbytes": 8419,
+  "title_en": "Provence Rose"
  },
  {
   "file": "botanique/02-rose-pompon.jpg",
@@ -25,7 +26,8 @@
   "license": "CC0",
   "wikidata": "B02",
   "bytes": 313334,
-  "tbytes": 9979
+  "tbytes": 9979,
+  "title_en": "Pompon Rose"
  },
  {
   "file": "botanique/03-rosa-indica-stelligera.jpg",
@@ -39,7 +41,8 @@
   "license": "CC0",
   "wikidata": "B03",
   "bytes": 273569,
-  "tbytes": 8759
+  "tbytes": 8759,
+  "title_en": "Rosa indica stelligera"
  },
  {
   "file": "botanique/04-rosa-damascena-subalba.jpg",
@@ -53,7 +56,8 @@
   "license": "CC0",
   "wikidata": "B04",
   "bytes": 332123,
-  "tbytes": 9909
+  "tbytes": 9909,
+  "title_en": "Rosa damascena subalba"
  },
  {
   "file": "botanique/05-rosa-indica.jpg",
@@ -67,7 +71,8 @@
   "license": "CC0",
   "wikidata": "B05",
   "bytes": 304222,
-  "tbytes": 9300
+  "tbytes": 9300,
+  "title_en": "Rosa indica"
  },
  {
   "file": "botanique/06-rosa-villosa-pomifera.jpg",
@@ -81,7 +86,8 @@
   "license": "CC0",
   "wikidata": "B06",
   "bytes": 350794,
-  "tbytes": 11197
+  "tbytes": 11197,
+  "title_en": "Rosa villosa pomifera"
  },
  {
   "file": "botanique/07-rosa-cinnamomea.jpg",
@@ -95,7 +101,8 @@
   "license": "CC0",
   "wikidata": "B07",
   "bytes": 334335,
-  "tbytes": 11583
+  "tbytes": 11583,
+  "title_en": "Rosa cinnamomea"
  },
  {
   "file": "botanique/08-rosa-centifolia-foliacea.jpg",
@@ -109,7 +116,8 @@
   "license": "Public domain",
   "wikidata": "B08",
   "bytes": 238773,
-  "tbytes": 14817
+  "tbytes": 14817,
+  "title_en": "Rosa centifolia foliacea"
  },
  {
   "file": "botanique/09-rosa-gallica-flore-giganteo.jpg",
@@ -123,7 +131,8 @@
   "license": "Public domain",
   "wikidata": "B09",
   "bytes": 298725,
-  "tbytes": 13616
+  "tbytes": 13616,
+  "title_en": "Rosa gallica flore giganteo"
  },
  {
   "file": "botanique/10-rosa-gallica-pontiana.jpg",
@@ -137,7 +146,8 @@
   "license": "Public domain",
   "wikidata": "B10",
   "bytes": 205991,
-  "tbytes": 12893
+  "tbytes": 12893,
+  "title_en": "Rosa gallica pontiana"
  },
  {
   "file": "botanique/11-rosa-gallica-purpuro-violacea.jpg",
@@ -151,7 +161,8 @@
   "license": "Public domain",
   "wikidata": "B11",
   "bytes": 189077,
-  "tbytes": 11581
+  "tbytes": 11581,
+  "title_en": "Rosa gallica purpuro-violacea"
  },
  {
   "file": "botanique/12-rosa-gallica-regalis.jpg",
@@ -165,7 +176,8 @@
   "license": "Public domain",
   "wikidata": "B12",
   "bytes": 239475,
-  "tbytes": 14296
+  "tbytes": 14296,
+  "title_en": "Rosa gallica regalis"
  },
  {
   "file": "botanique/13-rosa-sulfurea.jpg",
@@ -179,7 +191,8 @@
   "license": "Public domain",
   "wikidata": "B13",
   "bytes": 465936,
-  "tbytes": 14346
+  "tbytes": 14346,
+  "title_en": "Rosa sulfurea"
  },
  {
   "file": "botanique/14-rosa-moschata.jpg",
@@ -193,7 +206,8 @@
   "license": "Public domain",
   "wikidata": "B14",
   "bytes": 51072,
-  "tbytes": 16563
+  "tbytes": 16563,
+  "title_en": "Rosa moschata"
  },
  {
   "file": "botanique/16-rosa-muscosa-multiplex.jpg",
@@ -207,7 +221,8 @@
   "license": "Public domain",
   "wikidata": "B16",
   "bytes": 432980,
-  "tbytes": 12020
+  "tbytes": 12020,
+  "title_en": "Rosa muscosa multiplex"
  },
  {
   "file": "botanique/17-orchidees.jpg",
@@ -221,7 +236,8 @@
   "license": "Public domain",
   "wikidata": "B17",
   "bytes": 586652,
-  "tbytes": 27728
+  "tbytes": 27728,
+  "title_en": "Orchids"
  },
  {
   "file": "botanique/18-nepenthes.jpg",
@@ -235,7 +251,8 @@
   "license": "Public domain",
   "wikidata": "B18",
   "bytes": 542249,
-  "tbytes": 26160
+  "tbytes": 26160,
+  "title_en": "Pitcher Plants"
  },
  {
   "file": "botanique/19-fougeres.jpg",
@@ -249,7 +266,8 @@
   "license": "Public domain",
   "wikidata": "B19",
   "bytes": 620183,
-  "tbytes": 24789
+  "tbytes": 24789,
+  "title_en": "Ferns"
  },
  {
   "file": "botanique/20-lichens.jpg",
@@ -263,7 +281,8 @@
   "license": "Public domain",
   "wikidata": "B20",
   "bytes": 603290,
-  "tbytes": 31496
+  "tbytes": 31496,
+  "title_en": "Lichens"
  },
  {
   "file": "botanique/21-champignons.jpg",
@@ -277,7 +296,8 @@
   "license": "Public domain",
   "wikidata": "B21",
   "bytes": 491428,
-  "tbytes": 25848
+  "tbytes": 25848,
+  "title_en": "Mushrooms"
  },
  {
   "file": "botanique/22-mousses.jpg",
@@ -291,7 +311,8 @@
   "license": "Public domain",
   "wikidata": "B22",
   "bytes": 707010,
-  "tbytes": 29761
+  "tbytes": 29761,
+  "title_en": "Mosses"
  },
  {
   "file": "botanique/23-meduses.jpg",
@@ -305,7 +326,8 @@
   "license": "Public domain",
   "wikidata": "B23",
   "bytes": 755492,
-  "tbytes": 30967
+  "tbytes": 30967,
+  "title_en": "Jellyfish"
  },
  {
   "file": "botanique/24-colibris.jpg",
@@ -319,6 +341,7 @@
   "license": "Public domain",
   "wikidata": "B24",
   "bytes": 658628,
-  "tbytes": 27229
+  "tbytes": 27229,
+  "title_en": "Hummingbirds"
  }
 ]

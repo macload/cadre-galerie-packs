@@ -11,7 +11,9 @@
   "license": "Public domain",
   "wikidata": "Q12418",
   "bytes": 557223,
-  "tbytes": 12293
+  "tbytes": 12293,
+  "title_en": "Mona Lisa",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "leonard-peintre/02-la-dame-a-l-hermine.jpg",
@@ -25,7 +27,9 @@
   "license": "Public domain",
   "wikidata": "Q474338",
   "bytes": 230471,
-  "tbytes": 8410
+  "tbytes": 8410,
+  "title_en": "Lady with an Ermine",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "leonard-peintre/03-portrait-de-ginevra-de-benci.jpg",
@@ -39,7 +43,9 @@
   "license": "Public domain",
   "wikidata": "Q1267893",
   "bytes": 644381,
-  "tbytes": 19936
+  "tbytes": 19936,
+  "title_en": "Ginevra de’ Benci",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "leonard-peintre/04-la-belle-ferronniere.jpg",
@@ -53,7 +59,9 @@
   "license": "Public domain",
   "wikidata": "Q656434",
   "bytes": 273732,
-  "tbytes": 7888
+  "tbytes": 7888,
+  "title_en": "La Belle Ferronnière",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "leonard-peintre/05-la-cene.jpg",
@@ -67,7 +75,9 @@
   "license": "Public domain",
   "wikidata": "c-cene",
   "bytes": 408038,
-  "tbytes": 11587
+  "tbytes": 11587,
+  "title_en": "The Last Supper",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "leonard-peintre/06-l-annonciation.jpg",
@@ -81,7 +91,9 @@
   "license": "Public domain",
   "wikidata": "Q1217213",
   "bytes": 307292,
-  "tbytes": 13026
+  "tbytes": 13026,
+  "title_en": "The Annunciation",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "leonard-peintre/07-sainte-anne-la-vierge-et-l-enfant.jpg",
@@ -95,7 +107,9 @@
   "license": "Public domain",
   "wikidata": "Q563727",
   "bytes": 414465,
-  "tbytes": 15923
+  "tbytes": 15923,
+  "title_en": "The Virgin and Child with Saint Anne",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "leonard-peintre/08-la-vierge-aux-rochers.jpg",
@@ -109,7 +123,9 @@
   "license": "Public domain",
   "wikidata": "Q11935346",
   "bytes": 396123,
-  "tbytes": 16253
+  "tbytes": 16253,
+  "title_en": "Virgin of the Rocks",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "leonard-peintre/09-saint-jean-baptiste.jpg",
@@ -123,7 +139,9 @@
   "license": "Public domain",
   "wikidata": "Q783215",
   "bytes": 325291,
-  "tbytes": 8055
+  "tbytes": 8055,
+  "title_en": "Saint John the Baptist",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "leonard-peintre/10-la-madone-benois.jpg",
@@ -137,7 +155,9 @@
   "license": "Public domain",
   "wikidata": "Q1142058",
   "bytes": 528854,
-  "tbytes": 14300
+  "tbytes": 14300,
+  "title_en": "Benois Madonna",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "leonard-peintre/11-la-madone-a-l-illet.jpg",
@@ -151,7 +171,9 @@
   "license": "Public domain",
   "wikidata": "Q698015",
   "bytes": 532103,
-  "tbytes": 15216
+  "tbytes": 15216,
+  "title_en": "Madonna of the Carnation",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "leonard-peintre/12-la-madone-litta.jpg",
@@ -165,7 +187,9 @@
   "license": "Public domain",
   "wikidata": "Q1327676",
   "bytes": 565958,
-  "tbytes": 17666
+  "tbytes": 17666,
+  "title_en": "Madonna Litta",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "leonard-peintre/13-portrait-d-un-musicien.jpg",
@@ -179,7 +203,9 @@
   "license": "Public domain",
   "wikidata": "Q2338404",
   "bytes": 393316,
-  "tbytes": 11584
+  "tbytes": 11584,
+  "title_en": "Portrait of a Musician",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "leonard-peintre/15-saint-jerome.jpg",
@@ -193,7 +219,9 @@
   "license": "CC0",
   "wikidata": "Q972196",
   "bytes": 617230,
-  "tbytes": 14647
+  "tbytes": 14647,
+  "title_en": "Saint Jerome",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "leonard-peintre/16-la-scapigliata.jpg",
@@ -207,7 +235,9 @@
   "license": "Public domain",
   "wikidata": "Q797902",
   "bytes": 649042,
-  "tbytes": 18552
+  "tbytes": 18552,
+  "title_en": "La Scapigliata",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "leonard-peintre/17-le-carton-de-sainte-anne.jpg",
@@ -221,7 +251,9 @@
   "license": "Public domain",
   "wikidata": "Q2471531",
   "bytes": 399553,
-  "tbytes": 12464
+  "tbytes": 12464,
+  "title_en": "The Burlington House Cartoon",
+  "artist_en": "Leonardo da Vinci"
  },
  {
   "file": "leonard-peintre/18-le-bapteme-du-christ-avec-verrocchio.jpg",
@@ -235,6 +267,8 @@
   "license": "Public domain",
   "wikidata": "Q1059211",
   "bytes": 589249,
-  "tbytes": 22008
+  "tbytes": 22008,
+  "title_en": "The Baptism of Christ (with Verrocchio)",
+  "artist_en": "Leonardo da Vinci"
  }
 ]

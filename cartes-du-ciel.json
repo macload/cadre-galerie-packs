@@ -11,7 +11,8 @@
   "license": "Public domain",
   "wikidata": "c-Title%20Page%20of%20Atlas%20Coelestius%2C%20seu%20Harmonia%2",
   "bytes": 578228,
-  "tbytes": 19487
+  "tbytes": 19487,
+  "title_en": "Frontispiece of the Celestial Atlas"
  },
  {
   "file": "cartes-du-ciel/02-le-systeme-de-copernic.jpg",
@@ -25,7 +26,8 @@
   "license": "Public domain",
   "wikidata": "c-Scenographia%20systematis%20Copernicani%20-%20CBT%205869621.",
   "bytes": 900428,
-  "tbytes": 25307
+  "tbytes": 25307,
+  "title_en": "The System of Copernicus"
  },
  {
   "file": "cartes-du-ciel/03-le-systeme-de-ptolemee.jpg",
@@ -39,7 +41,8 @@
   "license": "Public domain",
   "wikidata": "c-Scenographia%20systematis%20mundani%20Ptolemaici%20-%20CBT%2",
   "bytes": 763087,
-  "tbytes": 26972
+  "tbytes": 26972,
+  "title_en": "The System of Ptolemy"
  },
  {
   "file": "cartes-du-ciel/04-le-systeme-de-tycho-brahe.jpg",
@@ -53,7 +56,8 @@
   "license": "Public domain",
   "wikidata": "c-Scenographia%20compagis%20mundanae%20Brahea%20-%20CBT%205869",
   "bytes": 815752,
-  "tbytes": 28675
+  "tbytes": 28675,
+  "title_en": "The System of Tycho Brahe"
  },
  {
   "file": "cartes-du-ciel/05-planisphere-de-copernic.jpg",
@@ -67,7 +71,8 @@
   "license": "Public domain",
   "wikidata": "c-Planisphaerium%20Copernicanum%2C%20sive%2C%20Systema%20vniue",
   "bytes": 883641,
-  "tbytes": 24927
+  "tbytes": 24927,
+  "title_en": "Planisphere of Copernicus"
  },
  {
   "file": "cartes-du-ciel/06-planisphere-de-ptolemee.jpg",
@@ -81,7 +86,8 @@
   "license": "Public domain",
   "wikidata": "c-Planisphaerium%20Ptolemaicum%2C%20sive%2C%20Machina%20orbium",
   "bytes": 869493,
-  "tbytes": 25835
+  "tbytes": 25835,
+  "title_en": "Planisphere of Ptolemy"
  },
  {
   "file": "cartes-du-ciel/07-planisphere-de-tycho-brahe.jpg",
@@ -95,7 +101,8 @@
   "license": "Public domain",
   "wikidata": "c-Planisphaerium%20Braheum%2C%20sive%2C%20Structura%20mundi%20",
   "bytes": 812194,
-  "tbytes": 23179
+  "tbytes": 23179,
+  "title_en": "Planisphere of Tycho Brahe"
  },
  {
   "file": "cartes-du-ciel/08-planisphere-d-aratos.jpg",
@@ -109,7 +116,8 @@
   "license": "Public domain",
   "wikidata": "c-Planisphaerium%20Arateum%2C%20sive%2C%20Compages%20orbium%20",
   "bytes": 782593,
-  "tbytes": 24968
+  "tbytes": 24968,
+  "title_en": "Planisphere of Aratus"
  },
  {
   "file": "cartes-du-ciel/09-les-constellations-du-nord.jpg",
@@ -123,7 +131,8 @@
   "license": "Public domain",
   "wikidata": "c-Haemisphaerium%20stellatum%20boreale%20antiquum%20-%20CBT%20",
   "bytes": 889532,
-  "tbytes": 31976
+  "tbytes": 31976,
+  "title_en": "The Northern Constellations"
  },
  {
   "file": "cartes-du-ciel/10-les-constellations-du-sud.jpg",
@@ -137,7 +146,8 @@
   "license": "Public domain",
   "wikidata": "c-Haemisphaerium%20stellatum%20australe%20antiquum%20-%20CBT%2",
   "bytes": 862106,
-  "tbytes": 29208
+  "tbytes": 29208,
+  "title_en": "The Southern Constellations"
  },
  {
   "file": "cartes-du-ciel/11-le-ciel-chretien-hemisphere-nord.jpg",
@@ -151,7 +161,8 @@
   "license": "Public domain",
   "wikidata": "c-Coeli%20stellati%20christiani%20haemisphaerium%20prius%20-%2",
   "bytes": 1008972,
-  "tbytes": 33548
+  "tbytes": 33548,
+  "title_en": "The Christian Heavens, Northern Hemisphere"
  },
  {
   "file": "cartes-du-ciel/12-le-ciel-chretien-hemisphere-sud.jpg",
@@ -165,7 +176,8 @@
   "license": "Public domain",
   "wikidata": "c-Coeli%20stellati%20christiani%20haemisphaerium%20posterius%2",
   "bytes": 953104,
-  "tbytes": 31716
+  "tbytes": 31716,
+  "title_en": "The Christian Heavens, Southern Hemisphere"
  },
  {
   "file": "cartes-du-ciel/13-le-ciel-au-dessus-de-la-terre.jpg",
@@ -179,7 +191,8 @@
   "license": "Public domain",
   "wikidata": "c-Haemisphaerii%20borealis%20coeli%20et%20terrae%20sphaerica%2",
   "bytes": 1121498,
-  "tbytes": 31250
+  "tbytes": 31250,
+  "title_en": "The Heavens above the Earth"
  },
  {
   "file": "cartes-du-ciel/14-les-phases-de-la-lune.jpg",
@@ -193,7 +206,8 @@
   "license": "Public domain",
   "wikidata": "c-Typus%20selenographicus%20Lunae%20phases%20et%20aspectus%20v",
   "bytes": 987538,
-  "tbytes": 21069
+  "tbytes": 21069,
+  "title_en": "The Phases of the Moon"
  },
  {
   "file": "cartes-du-ciel/15-la-taille-des-astres.jpg",
@@ -207,7 +221,8 @@
   "license": "Public domain",
   "wikidata": "c-Corporum%20coelestium%20magnitudines%20-%20CBT%205869938.jpg",
   "bytes": 866365,
-  "tbytes": 22446
+  "tbytes": 22446,
+  "title_en": "The Sizes of the Celestial Bodies"
  },
  {
   "file": "cartes-du-ciel/16-les-orbites-des-planetes.jpg",
@@ -221,6 +236,7 @@
   "license": "Public domain",
   "wikidata": "c-Orbium%20planetarum%20Terram%20complectentium%20scenographia",
   "bytes": 753132,
-  "tbytes": 27252
+  "tbytes": 27252,
+  "title_en": "The Orbits of the Planets"
  }
 ]

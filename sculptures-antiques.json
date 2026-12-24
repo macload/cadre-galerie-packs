@@ -11,7 +11,10 @@
   "license": "Public domain",
   "photo": "Jastrow",
   "bytes": 269343,
-  "tbytes": 14270
+  "tbytes": 14270,
+  "title_en": "The Mattei Athena",
+  "artist_en": "Ancient Rome, after a Greek model",
+  "year_en": "1st century BC"
  },
  {
   "file": "sculptures-antiques/02-la-venus-de-milo.jpg",
@@ -25,7 +28,10 @@
   "license": "CC0",
   "photo": "Wilfredor",
   "bytes": 196894,
-  "tbytes": 11323
+  "tbytes": 11323,
+  "title_en": "Venus de Milo",
+  "artist_en": "Ancient Greece",
+  "year_en": "c. 120 BC"
  },
  {
   "file": "sculptures-antiques/03-la-victoire-de-samothrace.jpg",
@@ -39,7 +45,10 @@
   "license": "CC0",
   "photo": "Shonagon",
   "bytes": 351075,
-  "tbytes": 12227
+  "tbytes": 12227,
+  "title_en": "Winged Victory of Samothrace",
+  "artist_en": "Ancient Greece",
+  "year_en": "c. 190 BC"
  },
  {
   "file": "sculptures-antiques/04-laocoon-et-ses-fils.jpg",
@@ -53,7 +62,10 @@
   "license": "CC0",
   "photo": "Wilfredor",
   "bytes": 309162,
-  "tbytes": 17017
+  "tbytes": 17017,
+  "title_en": "Laocoön and His Sons",
+  "artist_en": "Ancient Rome",
+  "year_en": "1st century BC"
  },
  {
   "file": "sculptures-antiques/05-l-apollon-du-belvedere.jpg",
@@ -67,7 +79,10 @@
   "license": "CC0",
   "photo": "Demetrios Karatassos",
   "bytes": 337538,
-  "tbytes": 14774
+  "tbytes": 14774,
+  "title_en": "Apollo Belvedere",
+  "artist_en": "Ancient Rome, after a Greek model",
+  "year_en": "c. 130"
  },
  {
   "file": "sculptures-antiques/06-diane-de-versailles.jpg",
@@ -81,7 +96,10 @@
   "license": "CC0",
   "photo": "Shonagon",
   "bytes": 474656,
-  "tbytes": 20637
+  "tbytes": 20637,
+  "title_en": "Diana of Versailles",
+  "artist_en": "Ancient Rome, after a Greek model",
+  "year_en": "c. 150"
  },
  {
   "file": "sculptures-antiques/07-le-discobole.jpg",
@@ -95,7 +113,10 @@
   "license": "CC0",
   "photo": "RickyBennison",
   "bytes": 226171,
-  "tbytes": 12557
+  "tbytes": 12557,
+  "title_en": "The Discobolus",
+  "artist_en": "Ancient Rome, after Myron",
+  "year_en": "2nd century"
  },
  {
   "file": "sculptures-antiques/08-auguste-de-prima-porta.jpg",
@@ -109,7 +130,10 @@
   "license": "CC0",
   "photo": "Daderot",
   "bytes": 590758,
-  "tbytes": 14036
+  "tbytes": 14036,
+  "title_en": "Augustus of Prima Porta",
+  "artist_en": "Ancient Rome",
+  "year_en": "c. 20 BC"
  },
  {
   "file": "sculptures-antiques/09-le-zeus-de-l-artemision.jpg",
@@ -123,7 +147,10 @@
   "license": "CC0",
   "photo": "Jebulon",
   "bytes": 133898,
-  "tbytes": 7362
+  "tbytes": 7362,
+  "title_en": "The Artemision Zeus",
+  "artist_en": "Ancient Greece",
+  "year_en": "c. 460 BC"
  },
  {
   "file": "sculptures-antiques/10-le-jockey-de-l-artemision.jpg",
@@ -137,7 +164,10 @@
   "license": "CC0",
   "photo": "Mustang Joe",
   "bytes": 337819,
-  "tbytes": 14758
+  "tbytes": 14758,
+  "title_en": "The Jockey of Artemision",
+  "artist_en": "Ancient Greece",
+  "year_en": "c. 140 BC"
  },
  {
   "file": "sculptures-antiques/11-l-aurige-de-delphes.jpg",
@@ -151,7 +181,10 @@
   "license": "CC0",
   "photo": "Karmakolle",
   "bytes": 250200,
-  "tbytes": 11360
+  "tbytes": 11360,
+  "title_en": "The Charioteer of Delphi",
+  "artist_en": "Ancient Greece",
+  "year_en": "c. 475 BC"
  },
  {
   "file": "sculptures-antiques/12-le-regard-de-l-aurige.jpg",
@@ -165,7 +198,10 @@
   "license": "CC0",
   "photo": "Karmakolle",
   "bytes": 275647,
-  "tbytes": 13203
+  "tbytes": 13203,
+  "title_en": "The Charioteer’s Gaze",
+  "artist_en": "Ancient Greece",
+  "year_en": "c. 475 BC"
  },
  {
   "file": "sculptures-antiques/13-le-pugiliste-des-thermes.jpg",
@@ -179,7 +215,10 @@
   "license": "Public domain",
   "photo": "Jastrow",
   "bytes": 225892,
-  "tbytes": 11881
+  "tbytes": 11881,
+  "title_en": "The Boxer at Rest",
+  "artist_en": "Ancient Greece",
+  "year_en": "3rd–2nd century BC"
  },
  {
   "file": "sculptures-antiques/14-le-galate-mourant.jpg",
@@ -193,7 +232,10 @@
   "license": "Public domain",
   "photo": "Jastrow",
   "bytes": 173187,
-  "tbytes": 9322
+  "tbytes": 9322,
+  "title_en": "The Dying Gaul",
+  "artist_en": "Ancient Rome, after a Greek model",
+  "year_en": "1st–2nd century"
  },
  {
   "file": "sculptures-antiques/15-le-galate-ludovisi.jpg",
@@ -207,7 +249,10 @@
   "license": "Public domain",
   "photo": "Jastrow",
   "bytes": 233844,
-  "tbytes": 14761
+  "tbytes": 14761,
+  "title_en": "The Ludovisi Gaul",
+  "artist_en": "Ancient Rome, after a Greek model",
+  "year_en": "1st–2nd century"
  },
  {
   "file": "sculptures-antiques/16-la-meduse-rondanini.jpg",
@@ -221,7 +266,10 @@
   "license": "CC0",
   "photo": "Vassil",
   "bytes": 369787,
-  "tbytes": 16240
+  "tbytes": 16240,
+  "title_en": "Medusa Rondanini",
+  "artist_en": "Ancient Rome, after a Greek model",
+  "year_en": "1st–2nd century"
  },
  {
   "file": "sculptures-antiques/17-le-tireur-d-epine.jpg",
@@ -235,7 +283,10 @@
   "license": "CC0",
   "photo": "Wilfredor",
   "bytes": 311711,
-  "tbytes": 13772
+  "tbytes": 13772,
+  "title_en": "Boy with Thorn",
+  "artist_en": "Ancient Rome",
+  "year_en": "1st century BC"
  },
  {
   "file": "sculptures-antiques/18-marc-aurele-a-cheval.jpg",
@@ -249,7 +300,10 @@
   "license": "CC0",
   "photo": "Wilfredor",
   "bytes": 440184,
-  "tbytes": 17570
+  "tbytes": 17570,
+  "title_en": "Marcus Aurelius on Horseback",
+  "artist_en": "Ancient Rome",
+  "year_en": "c. 175"
  },
  {
   "file": "sculptures-antiques/19-la-louve-du-capitole.jpg",
@@ -263,7 +317,10 @@
   "license": "CC0",
   "photo": "Wilfredor",
   "bytes": 284734,
-  "tbytes": 12888
+  "tbytes": 12888,
+  "title_en": "The Capitoline Wolf",
+  "artist_en": "Etruscan or medieval bronze",
+  "year_en": "date disputed"
  },
  {
   "file": "sculptures-antiques/20-le-brutus-du-capitole.jpg",
@@ -277,7 +334,10 @@
   "license": "Public domain",
   "photo": "Jastrow",
   "bytes": 288406,
-  "tbytes": 10302
+  "tbytes": 10302,
+  "title_en": "The Capitoline Brutus",
+  "artist_en": "Ancient Rome",
+  "year_en": "4th–3rd century BC"
  },
  {
   "file": "sculptures-antiques/21-germanicus.jpg",
@@ -291,7 +351,10 @@
   "license": "CC0",
   "photo": "J. Paul Getty Museum",
   "bytes": 204548,
-  "tbytes": 7691
+  "tbytes": 7691,
+  "title_en": "Germanicus",
+  "artist_en": "Ancient Rome",
+  "year_en": "1st century"
  },
  {
   "file": "sculptures-antiques/22-antinous-couronne-de-lierre.jpg",
@@ -305,7 +368,10 @@
   "license": "CC0",
   "photo": "Vassil",
   "bytes": 220338,
-  "tbytes": 9539
+  "tbytes": 9539,
+  "title_en": "Antinous Crowned with Ivy",
+  "artist_en": "Ancient Rome",
+  "year_en": "c. 130–138"
  },
  {
   "file": "sculptures-antiques/23-aphrodite-accroupie.jpg",
@@ -319,7 +385,10 @@
   "license": "Public domain",
   "photo": "Jastrow",
   "bytes": 251608,
-  "tbytes": 10798
+  "tbytes": 10798,
+  "title_en": "Crouching Aphrodite",
+  "artist_en": "Ancient Rome, after a Greek model",
+  "year_en": "1st–2nd century"
  },
  {
   "file": "sculptures-antiques/24-eros-endormi.jpg",
@@ -333,7 +402,10 @@
   "license": "CC0",
   "photo": "The Metropolitan Museum of Art",
   "bytes": 232188,
-  "tbytes": 8032
+  "tbytes": 8032,
+  "title_en": "Sleeping Eros",
+  "artist_en": "Ancient Greece or Rome",
+  "year_en": "3rd century BC – 1st century"
  },
  {
   "file": "sculptures-antiques/25-le-lion.jpg",
@@ -347,7 +419,10 @@
   "license": "CC0",
   "photo": "The Metropolitan Museum of Art",
   "bytes": 234755,
-  "tbytes": 8991
+  "tbytes": 8991,
+  "title_en": "The Lion",
+  "artist_en": "Ancient Greece",
+  "year_en": "c. 400–390 BC"
  },
  {
   "file": "sculptures-antiques/26-le-cheval-de-bronze.jpg",
@@ -361,7 +436,10 @@
   "license": "CC0",
   "photo": "The Metropolitan Museum of Art",
   "bytes": 120829,
-  "tbytes": 6031
+  "tbytes": 6031,
+  "title_en": "The Bronze Horse",
+  "artist_en": "Ancient Greece",
+  "year_en": "2nd–1st century BC"
  },
  {
   "file": "sculptures-antiques/27-le-sphinx-de-spata.jpg",
@@ -375,7 +453,10 @@
   "license": "CC0",
   "photo": "Jebulon",
   "bytes": 368875,
-  "tbytes": 12244
+  "tbytes": 12244,
+  "title_en": "The Sphinx of Spata",
+  "artist_en": "Ancient Greece",
+  "year_en": "c. 570 BC"
  },
  {
   "file": "sculptures-antiques/28-les-cavaliers-du-parthenon.jpg",
@@ -389,7 +470,10 @@
   "license": "Public domain",
   "photo": "Jastrow",
   "bytes": 434504,
-  "tbytes": 21131
+  "tbytes": 21131,
+  "title_en": "Horsemen of the Parthenon",
+  "artist_en": "Ancient Greece",
+  "year_en": "c. 440 BC"
  },
  {
   "file": "sculptures-antiques/29-les-cariatides-de-l-erechtheion.jpg",
@@ -403,7 +487,10 @@
   "license": "CC0",
   "photo": "Gary Todd",
   "bytes": 164216,
-  "tbytes": 8817
+  "tbytes": 8817,
+  "title_en": "The Caryatids of the Erechtheion",
+  "artist_en": "Ancient Greece",
+  "year_en": "c. 415 BC"
  },
  {
   "file": "sculptures-antiques/30-le-joueur-de-harpe.jpg",
@@ -417,7 +504,9 @@
   "license": "CC0",
   "photo": "J. Paul Getty Museum",
   "bytes": 202778,
-  "tbytes": 7592
+  "tbytes": 7592,
+  "title_en": "The Harp Player",
+  "year_en": "c. 2700–2300 BC"
  },
  {
   "file": "sculptures-antiques/31-nefertiti.jpg",
@@ -431,7 +520,10 @@
   "license": "CC0",
   "photo": "Ywpark2003",
   "bytes": 166314,
-  "tbytes": 8937
+  "tbytes": 8937,
+  "title_en": "Nefertiti",
+  "artist_en": "Ancient Egypt",
+  "year_en": "c. 1345 BC"
  },
  {
   "file": "sculptures-antiques/32-le-scribe-accroupi.jpg",
@@ -445,7 +537,10 @@
   "license": "CC0",
   "photo": "Shonagon",
   "bytes": 304570,
-  "tbytes": 11851
+  "tbytes": 11851,
+  "title_en": "The Seated Scribe",
+  "artist_en": "Ancient Egypt",
+  "year_en": "c. 2500 BC"
  },
  {
   "file": "sculptures-antiques/33-le-taureau-aile-de-khorsabad.jpg",
@@ -459,6 +554,9 @@
   "license": "Public domain",
   "photo": "Jastrow",
   "bytes": 580155,
-  "tbytes": 19949
+  "tbytes": 19949,
+  "title_en": "The Winged Bull of Khorsabad",
+  "artist_en": "Assyria",
+  "year_en": "c. 710 BC"
  }
 ]

@@ -10,7 +10,8 @@
   "source": "Image générée par IA pour FrameWall",
   "license": "Propre à FrameWall",
   "bytes": 429493,
-  "tbytes": 15111
+  "tbytes": 15111,
+  "title_en": "Start in the Rain"
  },
  {
   "file": "grand-prix/02-virage-au-bord-de-la-mer.jpg",
@@ -23,7 +24,8 @@
   "source": "Image générée par IA pour FrameWall",
   "license": "Propre à FrameWall",
   "bytes": 502993,
-  "tbytes": 18837
+  "tbytes": 18837,
+  "title_en": "Seaside Corner"
  },
  {
   "file": "grand-prix/03-les-stands-la-nuit.jpg",
@@ -36,7 +38,8 @@
   "source": "Image générée par IA pour FrameWall",
   "license": "Propre à FrameWall",
   "bytes": 509246,
-  "tbytes": 20038
+  "tbytes": 20038,
+  "title_en": "The Pits at Night"
  },
  {
   "file": "grand-prix/04-pleine-vitesse-au-couchant.jpg",
@@ -49,7 +52,8 @@
   "source": "Image générée par IA pour FrameWall",
   "license": "Propre à FrameWall",
   "bytes": 365404,
-  "tbytes": 14138
+  "tbytes": 14138,
+  "title_en": "Full Speed at Sunset"
  },
  {
   "file": "grand-prix/05-duel-dans-la-foret.jpg",
@@ -62,7 +66,8 @@
   "source": "Image générée par IA pour FrameWall",
   "license": "Propre à FrameWall",
   "bytes": 524316,
-  "tbytes": 19808
+  "tbytes": 19808,
+  "title_en": "Duel in the Forest"
  },
  {
   "file": "grand-prix/06-le-garage-avant-la-course.jpg",
@@ -75,7 +80,8 @@
   "source": "Image générée par IA pour FrameWall",
   "license": "Propre à FrameWall",
   "bytes": 466263,
-  "tbytes": 17385
+  "tbytes": 17385,
+  "title_en": "The Garage before the Race"
  },
  {
   "file": "grand-prix/07-le-drapeau-a-damier.jpg",
@@ -88,7 +94,8 @@
   "source": "Image générée par IA pour FrameWall",
   "license": "Propre à FrameWall",
   "bytes": 712344,
-  "tbytes": 43370
+  "tbytes": 43370,
+  "title_en": "The Checkered Flag"
  },
  {
   "file": "grand-prix/08-vue-du-ciel.jpg",
@@ -101,7 +108,8 @@
   "source": "Image générée par IA pour FrameWall",
   "license": "Propre à FrameWall",
   "bytes": 542224,
-  "tbytes": 24293
+  "tbytes": 24293,
+  "title_en": "Seen from Above"
  },
  {
   "file": "grand-prix/09-le-virage-en-epingle.jpg",
@@ -114,7 +122,8 @@
   "source": "Image générée par IA pour FrameWall",
   "license": "Propre à FrameWall",
   "bytes": 666590,
-  "tbytes": 37821
+  "tbytes": 37821,
+  "title_en": "The Hairpin"
  },
  {
   "file": "grand-prix/10-la-roue.jpg",
@@ -127,6 +136,7 @@
   "source": "Image générée par IA pour FrameWall",
   "license": "Propre à FrameWall",
   "bytes": 612033,
-  "tbytes": 36288
+  "tbytes": 36288,
+  "title_en": "The Wheel"
  }
 ]

@@ -18,7 +18,14 @@
    ],
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/hiver-noel-1.zip",
    "zipBytes": 21903675,
-   "zipSha": "406fb91480d4d1658f4fcaeecd5855c765bafc24422e9066413c3bf8bd289daa"
+   "zipSha": "406fb91480d4d1658f4fcaeecd5855c765bafc24422e9066413c3bf8bd289daa",
+   "name_en": "Winter & Christmas",
+   "desc_en": "Hunters in the snow, ice skaters, a glowing Christmas tree, Nativities: winter from Bruegel to Munch, by way of Monet and Hiroshige.",
+   "cats_en": [
+    "Painting",
+    "Nature"
+   ],
+   "rev": 1
   },
   {
    "id": "impressionnistes",
@@ -36,7 +43,13 @@
    ],
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/impressionnistes-1.zip",
    "zipBytes": 17904657,
-   "zipSha": "5e7beb1f3772463c941f355815e9b6a61a85b4500ffd54515546a3a6f1aaabdb"
+   "zipSha": "5e7beb1f3772463c941f355815e9b6a61a85b4500ffd54515546a3a6f1aaabdb",
+   "name_en": "Impressionists",
+   "desc_en": "Monet, Renoir, Degas, Pissarro, Cézanne, Morisot: gardens, regattas, dances and summer light.",
+   "cats_en": [
+    "Painting"
+   ],
+   "rev": 1
   },
   {
    "id": "estampes-japonaises",
@@ -55,7 +68,14 @@
    ],
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/estampes-japonaises-1.zip",
    "zipBytes": 10665618,
-   "zipSha": "575ed3d13035c464c818da9c407eeb2941ff0f335c404c31ad2f2dd23228e63f"
+   "zipSha": "575ed3d13035c464c818da9c407eeb2941ff0f335c404c31ad2f2dd23228e63f",
+   "name_en": "Japanese prints",
+   "desc_en": "Hokusai and Hiroshige: the Great Wave, the Red Fuji, Edo under snow and cherry blossom.",
+   "cats_en": [
+    "Prints",
+    "Nature"
+   ],
+   "rev": 1
   },
   {
    "id": "botanique",
@@ -74,7 +94,14 @@
    ],
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/botanique-1.zip",
    "zipBytes": 9675785,
-   "zipSha": "84099a3c2177ca9e25171a74acddb2dfd032d1a505602796dedb71794b42be30"
+   "zipSha": "84099a3c2177ca9e25171a74acddb2dfd032d1a505602796dedb71794b42be30",
+   "name_en": "Botany & nature",
+   "desc_en": "Redouté’s roses and Ernst Haeckel’s plates: orchids, ferns, jellyfish, hummingbirds.",
+   "cats_en": [
+    "Nature",
+    "Drawing"
+   ],
+   "rev": 1
   },
   {
    "id": "oiseaux-audubon",
@@ -93,7 +120,14 @@
    ],
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/oiseaux-audubon-1.zip",
    "zipBytes": 20583779,
-   "zipSha": "02c8773e274850938f24efd319fec32be0bd2f57350093c07e66e2f10d7d3385"
+   "zipSha": "02c8773e274850938f24efd319fec32be0bd2f57350093c07e66e2f10d7d3385",
+   "name_en": "Audubon’s birds",
+   "desc_en": "Flamingo, snowy owl, puffins, hummingbirds: 46 large plates from The Birds of America, engraved between 1827 and 1838.",
+   "cats_en": [
+    "Nature",
+    "Drawing"
+   ],
+   "rev": 1
   },
   {
    "id": "chats-chiens",
@@ -112,7 +146,14 @@
    ],
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/chats-chiens-1.zip",
    "zipBytes": 24527363,
-   "zipSha": "91af12e5ecaf1b99e93613f716e588d92c50d83f58e17dfb4d4dcc308514cde8"
+   "zipSha": "91af12e5ecaf1b99e93613f716e588d92c50d83f58e17dfb4d4dcc308514cde8",
+   "name_en": "Cats, dogs & company",
+   "desc_en": "Steinlen’s and Kuniyoshi’s cats, Dürer’s hare, Franz Marc’s blue horses, and dogs playing poker.",
+   "cats_en": [
+    "Painting",
+    "Nature"
+   ],
+   "rev": 1
   },
   {
    "id": "leonard-peintre",
@@ -130,7 +171,13 @@
    ],
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/leonard-peintre-1.zip",
    "zipBytes": 8077853,
-   "zipSha": "9a9a4d277c9a997b1528e39b6b387f73df2aad8679692966b3295a0e248cddba"
+   "zipSha": "9a9a4d277c9a997b1528e39b6b387f73df2aad8679692966b3295a0e248cddba",
+   "name_en": "Leonardo da Vinci",
+   "desc_en": "Mona Lisa, The Last Supper, Lady with an Ermine, Virgin of the Rocks: paintings by the Renaissance master.",
+   "cats_en": [
+    "Painting"
+   ],
+   "rev": 1
   },
   {
    "id": "carnets-de-leonard",
@@ -148,7 +195,13 @@
    ],
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/carnets-de-leonard-1.zip",
    "zipBytes": 11533485,
-   "zipSha": "e72d023a362d30af75551c4ec7ffd2e6fcabdda54b96534113f2f88682f302ff"
+   "zipSha": "e72d023a362d30af75551c4ec7ffd2e6fcabdda54b96534113f2f88682f302ff",
+   "name_en": "Leonardo’s notebooks",
+   "desc_en": "Leonardo’s inventions and studies: flying machine, aerial screw, giant crossbow, Vitruvian Man, anatomy, dragons, deluges.",
+   "cats_en": [
+    "Drawing"
+   ],
+   "rev": 1
   },
   {
    "id": "van-gogh",
@@ -166,7 +219,13 @@
    ],
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/van-gogh-1.zip",
    "zipBytes": 19122334,
-   "zipSha": "725b8c828bbf21e070fc8bd3298e202d284a9aa2090ed17114dba082a4b1a06f"
+   "zipSha": "725b8c828bbf21e070fc8bd3298e202d284a9aa2090ed17114dba082a4b1a06f",
+   "name_en": "Van Gogh",
+   "desc_en": "The Starry Night, Sunflowers, The Bedroom, Irises, the cypresses and wheat fields of Provence.",
+   "cats_en": [
+    "Painting"
+   ],
+   "rev": 1
   },
   {
    "id": "art-nouveau",
@@ -185,7 +244,14 @@
    ],
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/art-nouveau-1.zip",
    "zipBytes": 20145739,
-   "zipSha": "764bc4d60fa063ea612578974916258256fed300a59e76aff33d571adc4f5f87"
+   "zipSha": "764bc4d60fa063ea612578974916258256fed300a59e76aff33d571adc4f5f87",
+   "name_en": "Klimt & Mucha",
+   "desc_en": "The Kiss, Klimt’s gold and gardens, Mucha’s posters and flower women: Art Nouveau in Vienna and Paris.",
+   "cats_en": [
+    "Painting",
+    "Posters"
+   ],
+   "rev": 1
   },
   {
    "id": "william-morris",
@@ -204,7 +270,14 @@
    ],
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/william-morris-1.zip",
    "zipBytes": 32310641,
-   "zipSha": "9f708afa4a04ea3e6b2bd765a8d7a0f6f8a6c16963cc9e53cb3893b1e77e7a46"
+   "zipSha": "9f708afa4a04ea3e6b2bd765a8d7a0f6f8a6c16963cc9e53cb3893b1e77e7a46",
+   "name_en": "William Morris",
+   "desc_en": "Strawberry Thief, Willow Bough, Pimpernel: Morris’s wallpapers and fabrics, Walter Crane’s peacocks and William De Morgan’s tiles.",
+   "cats_en": [
+    "Patterns",
+    "Nature"
+   ],
+   "rev": 1
   },
   {
    "id": "maitres-hollandais",
@@ -222,7 +295,13 @@
    ],
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/maitres-hollandais-1.zip",
    "zipBytes": 11855592,
-   "zipSha": "dcc63f9f3514c64fb0c1c6d78a3684537c36b0207cf5b7a337c5cfb4036e6d80"
+   "zipSha": "dcc63f9f3514c64fb0c1c6d78a3684537c36b0207cf5b7a337c5cfb4036e6d80",
+   "name_en": "Dutch masters",
+   "desc_en": "Girl with a Pearl Earring, The Milkmaid, The Night Watch: Vermeer, Rembrandt and Frans Hals, the light of the Golden Age.",
+   "cats_en": [
+    "Painting"
+   ],
+   "rev": 1
   },
   {
    "id": "sculptures-antiques",
@@ -240,7 +319,13 @@
    ],
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/sculptures-antiques-1.zip",
    "zipBytes": 9990047,
-   "zipSha": "e999e6a28ffa75be0ead7843d873001243e0936464604fd17821eadd648bb464"
+   "zipSha": "e999e6a28ffa75be0ead7843d873001243e0936464604fd17821eadd648bb464",
+   "name_en": "Ancient sculpture",
+   "desc_en": "The Venus de Milo, the Winged Victory of Samothrace, the Discobolus, the Charioteer of Delphi, Nefertiti: marbles and bronzes from Greece, Rome and Egypt.",
+   "cats_en": [
+    "Sculpture"
+   ],
+   "rev": 1
   },
   {
    "id": "enluminures",
@@ -259,7 +344,14 @@
    ],
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/enluminures-1.zip",
    "zipBytes": 14524318,
-   "zipSha": "6456c5c24a7b4b2b7767493efff4a1cac2cb759c9c74539446434a5054d47009"
+   "zipSha": "6456c5c24a7b4b2b7767493efff4a1cac2cb759c9c74539446434a5054d47009",
+   "name_en": "Illuminated manuscripts",
+   "desc_en": "The months of the Très Riches Heures, the Book of Kells, dragons and phoenixes from bestiaries, knights and merchants: the finest pages of the Middle Ages.",
+   "cats_en": [
+    "Middle Ages",
+    "Painting"
+   ],
+   "rev": 1
   },
   {
    "id": "renaissance-italienne",
@@ -277,7 +369,13 @@
    ],
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/renaissance-italienne-1.zip",
    "zipBytes": 11498672,
-   "zipSha": "55ed5d6dd63dcc08f24b22d79209fb69e88062de346b6ea242c948a9ca297517"
+   "zipSha": "55ed5d6dd63dcc08f24b22d79209fb69e88062de346b6ea242c948a9ca297517",
+   "name_en": "Italian Renaissance",
+   "desc_en": "The Birth of Venus, Primavera, the Sistine Madonna, The Creation of Adam: Botticelli, Raphael and Michelangelo.",
+   "cats_en": [
+    "Painting"
+   ],
+   "rev": 1
   },
   {
    "id": "paysages-romantiques",
@@ -296,7 +394,14 @@
    ],
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/paysages-romantiques-1.zip",
    "zipBytes": 10956429,
-   "zipSha": "97f937007075f315dbc12ecbe896c4f1063a8345a5ae90e6310146ac0d765be7"
+   "zipSha": "97f937007075f315dbc12ecbe896c4f1063a8345a5ae90e6310146ac0d765be7",
+   "name_en": "Romantic landscapes",
+   "desc_en": "Seas of fog, storms and English countryside: Caspar David Friedrich, William Turner and John Constable.",
+   "cats_en": [
+    "Painting",
+    "Nature"
+   ],
+   "rev": 1
   },
   {
    "id": "belle-epoque",
@@ -314,7 +419,13 @@
    ],
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/belle-epoque-1.zip",
    "zipBytes": 8449725,
-   "zipSha": "775daad5f2255a0c0563eef4fb537b622801336b75694c01a47e2e25c4397252"
+   "zipSha": "775daad5f2255a0c0563eef4fb537b622801336b75694c01a47e2e25c4397252",
+   "name_en": "Belle Époque posters",
+   "desc_en": "The Moulin Rouge, the Chat Noir, the cabarets of Montmartre: Toulouse-Lautrec, Steinlen and Chéret.",
+   "cats_en": [
+    "Posters"
+   ],
+   "rev": 1
   },
   {
    "id": "art-abstrait",
@@ -332,7 +443,13 @@
    ],
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/art-abstrait-1.zip",
    "zipBytes": 11260709,
-   "zipSha": "2bb3595be2561d5ebaa49a712e2d8b22bdb729e770949a75376d3a3ff8b946f8"
+   "zipSha": "2bb3595be2561d5ebaa49a712e2d8b22bdb729e770949a75376d3a3ff8b946f8",
+   "name_en": "Abstract art",
+   "desc_en": "Malevich’s squares, Mondrian’s compositions, Kandinsky’s colors: the beginnings of abstraction (before 1931).",
+   "cats_en": [
+    "Painting"
+   ],
+   "rev": 1
   },
   {
    "id": "hokusai-manga",
@@ -351,7 +468,14 @@
    ],
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/hokusai-manga-1.zip",
    "zipBytes": 10239408,
-   "zipSha": "e5afd694b9b6ba90972512a2191e49098d2601ac0f3fdd069cb9dd099e7e8d43"
+   "zipSha": "e5afd694b9b6ba90972512a2191e49098d2601ac0f3fdd069cb9dd099e7e8d43",
+   "name_en": "Hokusai Manga",
+   "desc_en": "Hokusai’s sketchbooks (1814): wrestlers, archers, tigers, ghosts and scenes of life in Japan.",
+   "cats_en": [
+    "Drawing",
+    "Prints"
+   ],
+   "rev": 1
   },
   {
    "id": "cartes-du-ciel",
@@ -369,7 +493,13 @@
    ],
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/cartes-du-ciel-1.zip",
    "zipBytes": 14281160,
-   "zipSha": "1a9ee1094c6d2bb7532a15f0f99a8670d377757e2a471df1d2f322391e8e94de"
+   "zipSha": "1a9ee1094c6d2bb7532a15f0f99a8670d377757e2a471df1d2f322391e8e94de",
+   "name_en": "Maps of the heavens",
+   "desc_en": "Andreas Cellarius’s celestial atlas (1660): constellations, the systems of Copernicus and Ptolemy, phases of the Moon.",
+   "cats_en": [
+    "Drawing"
+   ],
+   "rev": 1
   },
   {
    "id": "esprit-anime",
@@ -388,7 +518,13 @@
    ],
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/esprit-anime-1.zip",
    "zipBytes": 6157156,
-   "zipSha": "dd26d9e50f9ebd224e9f2c7fdf49e0b22ba17bed4a087ca5d398f584c91db179"
+   "zipSha": "dd26d9e50f9ebd224e9f2c7fdf49e0b22ba17bed4a087ca5d398f584c91db179",
+   "name_en": "Anime spirit",
+   "desc_en": "Rainy alleys, a convenience store at night, trains at sunset, cherry trees: scenery with the mood of Japanese animation, without characters.",
+   "cats_en": [
+    "Illustration"
+   ],
+   "rev": 1
   },
   {
    "id": "affiches-de-films",
@@ -408,7 +544,14 @@
    ],
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/affiches-de-films-1.zip",
    "zipBytes": 6584498,
-   "zipSha": "3a7676ec40a2dfac79979741fbb1dc2efd7065d20fc7fc6b2cff9b211c2ce56d"
+   "zipSha": "3a7676ec40a2dfac79979741fbb1dc2efd7065d20fc7fc6b2cff9b211c2ce56d",
+   "name_en": "Imaginary movie posters",
+   "desc_en": "Film noir, western, giant monster, 1950s sci-fi, giallo, space opera… Retro posters for movies that don’t exist.",
+   "cats_en": [
+    "Posters",
+    "Illustration"
+   ],
+   "rev": 1
   },
   {
    "id": "grand-prix",
@@ -427,7 +570,13 @@
    ],
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/grand-prix-1.zip",
    "zipBytes": 5581149,
-   "zipSha": "d7da982c43c0033b0830a9c2c065395ad5d8ce63ceccfa171a98767e645393b5"
+   "zipSha": "d7da982c43c0033b0830a9c2c065395ad5d8ce63ceccfa171a98767e645393b5",
+   "name_en": "Grand Prix",
+   "desc_en": "Starts in the rain, pits at night, sunny cliff roads: motor racing from the 1950s to today, with invented single-seaters.",
+   "cats_en": [
+    "Illustration"
+   ],
+   "rev": 1
   },
   {
    "id": "murs",
@@ -446,7 +595,13 @@
    ],
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/murs-3.zip",
    "zipBytes": 3850127,
-   "zipSha": "35a93d93dba4e734697a8f5cfba0a8dc88e206bc7c463b35fc27bcba4c3398f6"
+   "zipSha": "35a93d93dba4e734697a8f5cfba0a8dc88e206bc7c463b35fc27bcba4c3398f6",
+   "name_en": "Walls",
+   "desc_en": "Gallery walls for your home and lock screens: plaster, brick, paneling, moldings, wood, a racing pit, an old garage.",
+   "cats_en": [
+    "Realistic"
+   ],
+   "rev": 1
   },
   {
    "id": "papiers-peints",
@@ -464,7 +619,13 @@
    ],
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/papiers-peints-1.zip",
    "zipBytes": 5436146,
-   "zipSha": "f174469de4497b212855041fa62a85334a97774d9a8db2a0bec00838e5f17eae"
+   "zipSha": "f174469de4497b212855041fa62a85334a97774d9a8db2a0bec00838e5f17eae",
+   "name_en": "Wallpapers",
+   "desc_en": "Seven patterns by William Morris and Walter Crane, in high definition, to hang behind your frames.",
+   "cats_en": [
+    "Patterns"
+   ],
+   "rev": 1
   },
   {
    "id": "murs-cartoon",
@@ -483,7 +644,13 @@
    ],
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/murs-cartoon-1.zip",
    "zipBytes": 920076,
-   "zipSha": "ea838eb107db01d9605c5e6201470015ede33cd02cc6cfa89bc9f2d011a9d39a"
+   "zipSha": "ea838eb107db01d9605c5e6201470015ede33cd02cc6cfa89bc9f2d011a9d39a",
+   "name_en": "Cartoon walls",
+   "desc_en": "Walls drawn in flat colors, with outlines and window light: made to match the “Cartoon” material and depth of the frames.",
+   "cats_en": [
+    "Drawn"
+   ],
+   "rev": 1
   },
   {
    "id": "surfaces",
@@ -502,7 +669,13 @@
    ],
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/surfaces-1.zip",
    "zipBytes": 2232410,
-   "zipSha": "d322d1bf37ec29a1f911dbf9b7fb9a9ce6ddca1451e175a49c687efa5309d21c"
+   "zipSha": "d322d1bf37ec29a1f911dbf9b7fb9a9ce6ddca1451e175a49c687efa5309d21c",
+   "name_en": "Cork, slate & fridge",
+   "desc_en": "Surfaces to pin your memories on: light or dark cork, chalkboard, retro fridge door. Perfect with Polaroid frames.",
+   "cats_en": [
+    "Realistic"
+   ],
+   "rev": 1
   }
  ],
  "base": "https://raw.githubusercontent.com/macload/framewall-packs/main/"

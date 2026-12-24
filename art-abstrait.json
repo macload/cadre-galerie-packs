@@ -11,7 +11,9 @@
   "license": "Public domain",
   "wikidata": "Q1170315",
   "bytes": 285726,
-  "tbytes": 16167
+  "tbytes": 16167,
+  "title_en": "Black Square",
+  "artist_en": "Kazimir Malevich"
  },
  {
   "file": "art-abstrait/02-carre-blanc-sur-fond-blanc.jpg",
@@ -25,7 +27,9 @@
   "license": "Public domain",
   "wikidata": "Q579455",
   "bytes": 511453,
-  "tbytes": 9715
+  "tbytes": 9715,
+  "title_en": "White on White",
+  "artist_en": "Kazimir Malevich"
  },
  {
   "file": "art-abstrait/03-carre-rouge.jpg",
@@ -39,7 +43,9 @@
   "license": "Public domain",
   "wikidata": "Q17086791",
   "bytes": 35798,
-  "tbytes": 8547
+  "tbytes": 8547,
+  "title_en": "Red Square",
+  "artist_en": "Kazimir Malevich"
  },
  {
   "file": "art-abstrait/04-composition-suprematiste.jpg",
@@ -53,7 +59,9 @@
   "license": "Public domain",
   "wikidata": "Q1523466",
   "bytes": 327297,
-  "tbytes": 15790
+  "tbytes": 15790,
+  "title_en": "Suprematist Composition",
+  "artist_en": "Kazimir Malevich"
  },
  {
   "file": "art-abstrait/05-croix-noire.jpg",
@@ -67,7 +75,9 @@
   "license": "Public domain",
   "wikidata": "Q18170345",
   "bytes": 56434,
-  "tbytes": 10483
+  "tbytes": 10483,
+  "title_en": "Black Cross",
+  "artist_en": "Kazimir Malevich"
  },
  {
   "file": "art-abstrait/06-cercle-noir.jpg",
@@ -81,7 +91,9 @@
   "license": "Public domain",
   "wikidata": "Q4518897",
   "bytes": 21515,
-  "tbytes": 9962
+  "tbytes": 9962,
+  "title_en": "Black Circle",
+  "artist_en": "Kazimir Malevich"
  },
  {
   "file": "art-abstrait/07-le-remouleur.jpg",
@@ -95,7 +107,9 @@
   "license": "Public domain",
   "wikidata": "Q18112999",
   "bytes": 622814,
-  "tbytes": 26601
+  "tbytes": 26601,
+  "title_en": "The Knife Grinder",
+  "artist_en": "Kazimir Malevich"
  },
  {
   "file": "art-abstrait/08-un-anglais-a-moscou.jpg",
@@ -109,7 +123,9 @@
   "license": "Public domain",
   "wikidata": "Q24057722",
   "bytes": 98760,
-  "tbytes": 19898
+  "tbytes": 19898,
+  "title_en": "An Englishman in Moscow",
+  "artist_en": "Kazimir Malevich"
  },
  {
   "file": "art-abstrait/09-arbre-rouge.jpg",
@@ -123,7 +139,8 @@
   "license": "Public domain",
   "wikidata": "Q3818263",
   "bytes": 777168,
-  "tbytes": 24314
+  "tbytes": 24314,
+  "title_en": "Red Tree"
  },
  {
   "file": "art-abstrait/10-arbre-argente.jpg",
@@ -137,7 +154,8 @@
   "license": "Public domain",
   "wikidata": "Q5598238",
   "bytes": 578527,
-  "tbytes": 22219
+  "tbytes": 22219,
+  "title_en": "Gray Tree"
  },
  {
   "file": "art-abstrait/11-composition-ii-en-rouge-bleu-et-jaune.jpg",
@@ -151,7 +169,8 @@
   "license": "Public domain",
   "wikidata": "Q19609193",
   "bytes": 401087,
-  "tbytes": 9003
+  "tbytes": 9003,
+  "title_en": "Composition II in Red, Blue and Yellow"
  },
  {
   "file": "art-abstrait/12-composition-10-en-noir-et-blanc.jpg",
@@ -165,7 +184,8 @@
   "license": "Public domain",
   "wikidata": "Q19609196",
   "bytes": 445319,
-  "tbytes": 21439
+  "tbytes": 21439,
+  "title_en": "Composition 10 in Black and White"
  },
  {
   "file": "art-abstrait/13-composition-vii.jpg",
@@ -179,7 +199,9 @@
   "license": "Public domain",
   "wikidata": "Q2990634",
   "bytes": 595921,
-  "tbytes": 25038
+  "tbytes": 25038,
+  "title_en": "Composition VII",
+  "artist_en": "Wassily Kandinsky"
  },
  {
   "file": "art-abstrait/14-composition-vi.jpg",
@@ -193,7 +215,9 @@
   "license": "Public domain",
   "wikidata": "Q16543389",
   "bytes": 203829,
-  "tbytes": 24156
+  "tbytes": 24156,
+  "title_en": "Composition VI",
+  "artist_en": "Wassily Kandinsky"
  },
  {
   "file": "art-abstrait/15-composition-iv.jpg",
@@ -207,7 +231,9 @@
   "license": "Public domain",
   "wikidata": "Q8348832",
   "bytes": 363021,
-  "tbytes": 25818
+  "tbytes": 25818,
+  "title_en": "Composition IV",
+  "artist_en": "Wassily Kandinsky"
  },
  {
   "file": "art-abstrait/16-composition-v.jpg",
@@ -221,7 +247,9 @@
   "license": "Public domain",
   "wikidata": "Q18709552",
   "bytes": 428824,
-  "tbytes": 23990
+  "tbytes": 23990,
+  "title_en": "Composition V",
+  "artist_en": "Wassily Kandinsky"
  },
  {
   "file": "art-abstrait/17-le-cavalier-bleu.jpg",
@@ -235,7 +263,9 @@
   "license": "Public domain",
   "wikidata": "Q3793374",
   "bytes": 104253,
-  "tbytes": 31245
+  "tbytes": 31245,
+  "title_en": "The Blue Rider",
+  "artist_en": "Wassily Kandinsky"
  },
  {
   "file": "art-abstrait/18-sur-blanc-ii.jpg",
@@ -249,7 +279,9 @@
   "license": "Public domain",
   "wikidata": "Q18705520",
   "bytes": 510557,
-  "tbytes": 19559
+  "tbytes": 19559,
+  "title_en": "On White II",
+  "artist_en": "Wassily Kandinsky"
  },
  {
   "file": "art-abstrait/19-jaune-rouge-bleu.jpg",
@@ -263,7 +295,9 @@
   "license": "Public domain",
   "wikidata": "Q18705525",
   "bytes": 340724,
-  "tbytes": 18488
+  "tbytes": 18488,
+  "title_en": "Yellow-Red-Blue",
+  "artist_en": "Wassily Kandinsky"
  },
  {
   "file": "art-abstrait/20-la-vie-coloree.jpg",
@@ -277,7 +311,9 @@
   "license": "Public domain",
   "wikidata": "Q3825010",
   "bytes": 274284,
-  "tbytes": 32267
+  "tbytes": 32267,
+  "title_en": "Colorful Life",
+  "artist_en": "Wassily Kandinsky"
  },
  {
   "file": "art-abstrait/21-composition-viii.jpg",
@@ -291,7 +327,9 @@
   "license": "CC0",
   "wikidata": "Q19609199",
   "bytes": 459192,
-  "tbytes": 21804
+  "tbytes": 21804,
+  "title_en": "Composition VIII",
+  "artist_en": "Wassily Kandinsky"
  },
  {
   "file": "art-abstrait/22-quelques-cercles.jpg",
@@ -305,7 +343,9 @@
   "license": "Public domain",
   "wikidata": "Q3609042",
   "bytes": 375259,
-  "tbytes": 16606
+  "tbytes": 16606,
+  "title_en": "Several Circles",
+  "artist_en": "Wassily Kandinsky"
  },
  {
   "file": "art-abstrait/23-dans-le-gris.jpg",
@@ -319,7 +359,9 @@
   "license": "Public domain",
   "wikidata": "Q3874360",
   "bytes": 564684,
-  "tbytes": 23433
+  "tbytes": 23433,
+  "title_en": "In Gray",
+  "artist_en": "Wassily Kandinsky"
  },
  {
   "file": "art-abstrait/24-accent-en-rose.jpg",
@@ -333,7 +375,9 @@
   "license": "Public domain",
   "wikidata": "Q3604080",
   "bytes": 441442,
-  "tbytes": 16768
+  "tbytes": 16768,
+  "title_en": "Accent in Pink",
+  "artist_en": "Wassily Kandinsky"
  },
  {
   "file": "art-abstrait/25-trame-noire.jpg",
@@ -347,7 +391,9 @@
   "license": "Public domain",
   "wikidata": "Q18705518",
   "bytes": 363236,
-  "tbytes": 24370
+  "tbytes": 24370,
+  "title_en": "Black Grid",
+  "artist_en": "Wassily Kandinsky"
  },
  {
   "file": "art-abstrait/26-impression-iii.jpg",
@@ -361,7 +407,9 @@
   "license": "Public domain",
   "wikidata": "Q3797004",
   "bytes": 556711,
-  "tbytes": 21127
+  "tbytes": 21127,
+  "title_en": "Impression III",
+  "artist_en": "Wassily Kandinsky"
  },
  {
   "file": "art-abstrait/27-improvisation-19.jpg",
@@ -375,7 +423,9 @@
   "license": "Public domain",
   "wikidata": "Q3797022",
   "bytes": 572406,
-  "tbytes": 23075
+  "tbytes": 23075,
+  "title_en": "Improvisation 19",
+  "artist_en": "Wassily Kandinsky"
  },
  {
   "file": "art-abstrait/28-tache-rouge-ii.jpg",
@@ -389,6 +439,8 @@
   "license": "Public domain",
   "wikidata": "Q3842006",
   "bytes": 372876,
-  "tbytes": 20968
+  "tbytes": 20968,
+  "title_en": "Red Spot II",
+  "artist_en": "Wassily Kandinsky"
  }
 ]

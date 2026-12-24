@@ -10,7 +10,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_American_Flamingo%2C_1838%2C_NGA_32572.jpg",
   "license": "CC0",
   "bytes": 312576,
-  "tbytes": 11633
+  "tbytes": 11633,
+  "title_en": "American Flamingo"
  },
  {
   "file": "oiseaux-audubon/02-harfang-des-neiges.jpg",
@@ -23,7 +24,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Snowy_Owl%2C_1831%2C_NGA_32262.jpg",
   "license": "CC0",
   "bytes": 486816,
-  "tbytes": 16481
+  "tbytes": 16481,
+  "title_en": "Snowy Owl"
  },
  {
   "file": "oiseaux-audubon/03-conures-de-caroline.jpg",
@@ -36,7 +38,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Carolina_Parrot%2C_1827%2C_NGA_32167.jpg",
   "license": "CC0",
   "bytes": 567680,
-  "tbytes": 24343
+  "tbytes": 24343,
+  "title_en": "Carolina Parakeets"
  },
  {
   "file": "oiseaux-audubon/04-pelican-blanc.jpg",
@@ -49,7 +52,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_American_White_Pelican%2C_1836%2C_NGA_32452.jpg",
   "license": "CC0",
   "bytes": 411943,
-  "tbytes": 13829
+  "tbytes": 13829,
+  "title_en": "American White Pelican"
  },
  {
   "file": "oiseaux-audubon/05-grand-heron.jpg",
@@ -62,7 +66,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Great_blue_Heron%2C_1834%2C_NGA_32352.jpg",
   "license": "CC0",
   "bytes": 473505,
-  "tbytes": 16625
+  "tbytes": 16625,
+  "title_en": "Great Blue Heron"
  },
  {
   "file": "oiseaux-audubon/06-spatule-rosee.jpg",
@@ -75,7 +80,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Roseate_Spoonbill%2C_1836%2C_NGA_32462.jpg",
   "license": "CC0",
   "bytes": 390507,
-  "tbytes": 12336
+  "tbytes": 12336,
+  "title_en": "Roseate Spoonbill"
  },
  {
   "file": "oiseaux-audubon/07-geais-bleus.jpg",
@@ -88,7 +94,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Blue_Jay%2C_1831%2C_NGA_32243.jpg",
   "license": "CC0",
   "bytes": 468671,
-  "tbytes": 18345
+  "tbytes": 18345,
+  "title_en": "Blue Jays"
  },
  {
   "file": "oiseaux-audubon/08-cardinal-rouge.jpg",
@@ -101,7 +108,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Cardinal_Grosbeak%2C_1833%2C_NGA_32300.jpg",
   "license": "CC0",
   "bytes": 242922,
-  "tbytes": 9221
+  "tbytes": 9221,
+  "title_en": "Northern Cardinal"
  },
  {
   "file": "oiseaux-audubon/09-aigrette-neigeuse.jpg",
@@ -114,7 +122,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Snowy_Heron%2C_or_White_Egret%2C_1835%2C_NGA_32380.jpg",
   "license": "CC0",
   "bytes": 542796,
-  "tbytes": 15569
+  "tbytes": 15569,
+  "title_en": "Snowy Egret"
  },
  {
   "file": "oiseaux-audubon/10-colibris-a-gorge-rubis.jpg",
@@ -127,7 +136,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Ruby-throated_Humming_Bird%2C_1828%2C_NGA_32188.jpg",
   "license": "CC0",
   "bytes": 597919,
-  "tbytes": 24026
+  "tbytes": 24026,
+  "title_en": "Ruby-throated Hummingbirds"
  },
  {
   "file": "oiseaux-audubon/11-effraies-des-clochers.jpg",
@@ -140,7 +150,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Barn_Owl%2C_1833%2C_NGA_32312.jpg",
   "license": "CC0",
   "bytes": 425441,
-  "tbytes": 13939
+  "tbytes": 13939,
+  "title_en": "Barn Owls"
  },
  {
   "file": "oiseaux-audubon/12-canards-colverts.jpg",
@@ -153,7 +164,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Mallard_Duck%2C_1834%2C_NGA_32359.jpg",
   "license": "CC0",
   "bytes": 450048,
-  "tbytes": 16848
+  "tbytes": 16848,
+  "title_en": "Mallards"
  },
  {
   "file": "oiseaux-audubon/13-cygne-trompette.jpg",
@@ -166,7 +178,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Trumpeter_Swan%2C_1837%2C_NGA_32517.jpg",
   "license": "CC0",
   "bytes": 404399,
-  "tbytes": 13448
+  "tbytes": 13448,
+  "title_en": "Trumpeter Swan"
  },
  {
   "file": "oiseaux-audubon/14-cygne-siffleur.jpg",
@@ -179,7 +192,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Common_American_Swan%2C_1838%2C_NGA_32552.jpg",
   "license": "CC0",
   "bytes": 330960,
-  "tbytes": 10831
+  "tbytes": 10831,
+  "title_en": "Tundra Swan"
  },
  {
   "file": "oiseaux-audubon/15-macareux-moines.jpg",
@@ -192,7 +206,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Puffin%2C_1834%2C_NGA_32387.jpg",
   "license": "CC0",
   "bytes": 330256,
-  "tbytes": 10269
+  "tbytes": 10269,
+  "title_en": "Atlantic Puffins"
  },
  {
   "file": "oiseaux-audubon/16-orioles-de-baltimore.jpg",
@@ -205,7 +220,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Baltimore_Oriole%2C_1827%2C_NGA_32153.jpg",
   "license": "CC0",
   "bytes": 598978,
-  "tbytes": 21429
+  "tbytes": 21429,
+  "title_en": "Baltimore Orioles"
  },
  {
   "file": "oiseaux-audubon/17-tourtes-voyageuses.jpg",
@@ -218,7 +234,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Passenger_Pigeon%2C_1829%2C_NGA_32203.jpg",
   "license": "CC0",
   "bytes": 396004,
-  "tbytes": 13204
+  "tbytes": 13204,
+  "title_en": "Passenger Pigeons"
  },
  {
   "file": "oiseaux-audubon/18-aigle-royal.jpg",
@@ -231,7 +248,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Golden_Eagle%2C_1833%2C_NGA_32322.jpg",
   "license": "CC0",
   "bytes": 363869,
-  "tbytes": 13009
+  "tbytes": 13009,
+  "title_en": "Golden Eagle"
  },
  {
   "file": "oiseaux-audubon/19-jeune-pygargue-a-tete-blanche.jpg",
@@ -244,7 +262,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_White-Headed_Eagle%2C_1832%2C_NGA_32267.jpg",
   "license": "CC0",
   "bytes": 308099,
-  "tbytes": 11423
+  "tbytes": 11423,
+  "title_en": "Young Bald Eagle"
  },
  {
   "file": "oiseaux-audubon/20-aigrette-roussatre.jpg",
@@ -257,7 +276,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Purple_Heron%2C_1835%2C_NGA_32397.jpg",
   "license": "CC0",
   "bytes": 397007,
-  "tbytes": 12730
+  "tbytes": 12730,
+  "title_en": "Reddish Egret"
  },
  {
   "file": "oiseaux-audubon/21-grue-blanche.jpg",
@@ -270,7 +290,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Hooping_Crane%2C_1834%2C_NGA_32364.jpg",
   "license": "CC0",
   "bytes": 442357,
-  "tbytes": 14319
+  "tbytes": 14319,
+  "title_en": "Whooping Crane"
  },
  {
   "file": "oiseaux-audubon/22-aigrette-tricolore.jpg",
@@ -283,7 +304,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Louisiana_Heron%2C_1834%2C_NGA_32355.jpg",
   "license": "CC0",
   "bytes": 593106,
-  "tbytes": 19465
+  "tbytes": 19465,
+  "title_en": "Tricolored Heron"
  },
  {
   "file": "oiseaux-audubon/23-pie-d-amerique.jpg",
@@ -296,7 +318,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_American_Magpie%2C_1837%2C_NGA_32498.jpg",
   "license": "CC0",
   "bytes": 442560,
-  "tbytes": 15234
+  "tbytes": 15234,
+  "title_en": "Black-billed Magpie"
  },
  {
   "file": "oiseaux-audubon/24-geais-a-face-blanche.jpg",
@@ -309,7 +332,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Columbia_Jay%2C_1830%2C_NGA_32237.jpg",
   "license": "CC0",
   "bytes": 319329,
-  "tbytes": 14911
+  "tbytes": 14911,
+  "title_en": "Black-throated Magpie-Jays"
  },
  {
   "file": "oiseaux-audubon/25-pics-a-bec-ivoire.jpg",
@@ -322,7 +346,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Ivory-billed_Woodpecker%2C_1829%2C_NGA_32207.jpg",
   "license": "CC0",
   "bytes": 397621,
-  "tbytes": 17077
+  "tbytes": 17077,
+  "title_en": "Ivory-billed Woodpeckers"
  },
  {
   "file": "oiseaux-audubon/26-grands-pics.jpg",
@@ -335,7 +360,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Pileated_Woodpecker%2C_1831%2C_NGA_32252.jpg",
   "license": "CC0",
   "bytes": 425997,
-  "tbytes": 19181
+  "tbytes": 19181,
+  "title_en": "Pileated Woodpeckers"
  },
  {
   "file": "oiseaux-audubon/27-grands-ducs-d-amerique.jpg",
@@ -348,7 +374,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Great_Horned_Owl%2C_1829%2C_NGA_32202.jpg",
   "license": "CC0",
   "bytes": 438664,
-  "tbytes": 15034
+  "tbytes": 15034,
+  "title_en": "Great Horned Owls"
  },
  {
   "file": "oiseaux-audubon/28-chouette-lapone.jpg",
@@ -361,7 +388,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Great_Cinereous_Owl%2C_1837%2C_NGA_32492.jpg",
   "license": "CC0",
   "bytes": 356895,
-  "tbytes": 11829
+  "tbytes": 11829,
+  "title_en": "Great Gray Owl"
  },
  {
   "file": "oiseaux-audubon/29-faucons-gerfauts.jpg",
@@ -374,7 +402,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Iceland_or_Jer_Falcon%2C_1837%2C_NGA_32507.jpg",
   "license": "CC0",
   "bytes": 454858,
-  "tbytes": 16654
+  "tbytes": 16654,
+  "title_en": "Gyrfalcons"
  },
  {
   "file": "oiseaux-audubon/30-pelican-brun.jpg",
@@ -387,7 +416,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Brown_Pelican%2C_1835%2C_NGA_32392.jpg",
   "license": "CC0",
   "bytes": 473223,
-  "tbytes": 18116
+  "tbytes": 18116,
+  "title_en": "Brown Pelican"
  },
  {
   "file": "oiseaux-audubon/31-ibis-rouges.jpg",
@@ -400,7 +430,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Scarlet_Ibis%2C_1837%2C_NGA_32538.jpg",
   "license": "CC0",
   "bytes": 371345,
-  "tbytes": 11991
+  "tbytes": 11991,
+  "title_en": "Scarlet Ibises"
  },
  {
   "file": "oiseaux-audubon/32-ibis-blancs.jpg",
@@ -413,7 +444,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_White_Ibis%2C_1834%2C_NGA_32360.jpg",
   "license": "CC0",
   "bytes": 511873,
-  "tbytes": 16778
+  "tbytes": 16778,
+  "title_en": "White Ibises"
  },
  {
   "file": "oiseaux-audubon/33-martins-pecheurs.jpg",
@@ -426,7 +458,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Belted_Kingsfisher%2C_1830%2C_NGA_32218.jpg",
   "license": "CC0",
   "bytes": 488108,
-  "tbytes": 15701
+  "tbytes": 15701,
+  "title_en": "Belted Kingfishers"
  },
  {
   "file": "oiseaux-audubon/34-hirondelles-rustiques.jpg",
@@ -439,7 +472,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Barn_Swallow%2C_1833%2C_NGA_32314.jpg",
   "license": "CC0",
   "bytes": 351484,
-  "tbytes": 10642
+  "tbytes": 10642,
+  "title_en": "Barn Swallows"
  },
  {
   "file": "oiseaux-audubon/35-canards-branchus.jpg",
@@ -452,7 +486,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Summer_or_Wood_Duck%2C_1834%2C_NGA_32347.jpg",
   "license": "CC0",
   "bytes": 432440,
-  "tbytes": 20168
+  "tbytes": 20168,
+  "title_en": "Wood Ducks"
  },
  {
   "file": "oiseaux-audubon/36-bernaches-du-canada.jpg",
@@ -465,7 +500,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Canada_Goose%2C_1834%2C_NGA_32342.jpg",
   "license": "CC0",
   "bytes": 488420,
-  "tbytes": 18565
+  "tbytes": 18565,
+  "title_en": "Canada Geese"
  },
  {
   "file": "oiseaux-audubon/37-milan-a-queue-fourchue.jpg",
@@ -478,7 +514,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Swallow-tailed_Hawk%2C_1829%2C_NGA_32213.jpg",
   "license": "CC0",
   "bytes": 273260,
-  "tbytes": 9309
+  "tbytes": 9309,
+  "title_en": "Swallow-tailed Kite"
  },
  {
   "file": "oiseaux-audubon/38-jaseurs-d-amerique.jpg",
@@ -491,7 +528,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Cedar_Bird%2C_1828%2C_NGA_32184.jpg",
   "license": "CC0",
   "bytes": 462048,
-  "tbytes": 17264
+  "tbytes": 17264,
+  "title_en": "Cedar Waxwings"
  },
  {
   "file": "oiseaux-audubon/39-passerins-nonpareils.jpg",
@@ -504,7 +542,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Painted_Bunting%2C_1829%2C_NGA_32194.jpg",
   "license": "CC0",
   "bytes": 315029,
-  "tbytes": 11918
+  "tbytes": 11918,
+  "title_en": "Painted Buntings"
  },
  {
   "file": "oiseaux-audubon/40-moqueurs-et-serpent.jpg",
@@ -517,7 +556,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_The_Mocking_Bird%2C_1827%2C_NGA_32162.jpg",
   "license": "CC0",
   "bytes": 522569,
-  "tbytes": 22319
+  "tbytes": 22319,
+  "title_en": "Mockingbirds and Rattlesnake"
  },
  {
   "file": "oiseaux-audubon/41-merles-d-amerique.jpg",
@@ -530,7 +570,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_American_Robin%2C_1832%2C_NGA_32272.jpg",
   "license": "CC0",
   "bytes": 406844,
-  "tbytes": 17363
+  "tbytes": 17363,
+  "title_en": "American Robins"
  },
  {
   "file": "oiseaux-audubon/42-pies-et-geais-de-l-ouest.jpg",
@@ -543,7 +584,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Yellow-billed_Magpie%2C_Stellers_Jay%2C_Ultramarine_Jay_and_Clark%27s_Crow%2C_1837%2C_NGA_32503.jpg",
   "license": "CC0",
   "bytes": 582474,
-  "tbytes": 22559
+  "tbytes": 22559,
+  "title_en": "Western Magpies and Jays"
  },
  {
   "file": "oiseaux-audubon/43-pigeons-a-queue-barree.jpg",
@@ -556,7 +598,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Band-tailed_Pigeon%2C_1837%2C_NGA_32508.jpg",
   "license": "CC0",
   "bytes": 505270,
-  "tbytes": 17387
+  "tbytes": 17387,
+  "title_en": "Band-tailed Pigeons"
  },
  {
   "file": "oiseaux-audubon/44-sterne-arctique.jpg",
@@ -569,7 +612,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Arctic_Tern%2C_1835%2C_NGA_32391.jpg",
   "license": "CC0",
   "bytes": 454057,
-  "tbytes": 10141
+  "tbytes": 10141,
+  "title_en": "Arctic Tern"
  },
  {
   "file": "oiseaux-audubon/45-grande-aigrette.jpg",
@@ -582,7 +626,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Great_White_Heron%2C_1835%2C_NGA_32422.jpg",
   "license": "CC0",
   "bytes": 433961,
-  "tbytes": 12815
+  "tbytes": 12815,
+  "title_en": "Great Egret"
  },
  {
   "file": "oiseaux-audubon/46-grand-corbeau.jpg",
@@ -595,6 +640,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon%2C_Raven%2C_1831%2C_NGA_32242.jpg",
   "license": "CC0",
   "bytes": 409818,
-  "tbytes": 18553
+  "tbytes": 18553,
+  "title_en": "Common Raven"
  }
 ]

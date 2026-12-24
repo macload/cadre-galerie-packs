@@ -11,7 +11,8 @@
   "license": "Public domain",
   "wikidata": "Q17026577",
   "bytes": 479409,
-  "tbytes": 19231
+  "tbytes": 19231,
+  "title_en": "Moulin Rouge: La Goulue"
  },
  {
   "file": "belle-epoque/02-divan-japonais.jpg",
@@ -25,7 +26,8 @@
   "license": "Public domain",
   "wikidata": "Q18758800",
   "bytes": 665350,
-  "tbytes": 23372
+  "tbytes": 23372,
+  "title_en": "Divan Japonais"
  },
  {
   "file": "belle-epoque/03-aristide-bruant-aux-ambassadeurs.jpg",
@@ -39,7 +41,8 @@
   "license": "Public domain",
   "wikidata": "Q3622664",
   "bytes": 122103,
-  "tbytes": 15578
+  "tbytes": 15578,
+  "title_en": "Aristide Bruant at the Ambassadeurs"
  },
  {
   "file": "belle-epoque/04-au-moulin-rouge.jpg",
@@ -53,7 +56,8 @@
   "license": "Public domain",
   "wikidata": "Q3607521",
   "bytes": 464447,
-  "tbytes": 15162
+  "tbytes": 15162,
+  "title_en": "At the Moulin Rouge"
  },
  {
   "file": "belle-epoque/05-la-danse-au-moulin-rouge.jpg",
@@ -67,7 +71,8 @@
   "license": "Public domain",
   "wikidata": "Q3633443",
   "bytes": 565635,
-  "tbytes": 19309
+  "tbytes": 19309,
+  "title_en": "The Dance at the Moulin Rouge"
  },
  {
   "file": "belle-epoque/06-la-clownesse-cha-u-kao.jpg",
@@ -81,7 +86,8 @@
   "license": "Public domain",
   "wikidata": "Q951954",
   "bytes": 149868,
-  "tbytes": 16549
+  "tbytes": 16549,
+  "title_en": "The Clowness Cha-U-Kao"
  },
  {
   "file": "belle-epoque/07-au-cirque-fernando-l-ecuyere.jpg",
@@ -95,7 +101,8 @@
   "license": "Public domain",
   "wikidata": "Q3607561",
   "bytes": 435827,
-  "tbytes": 15891
+  "tbytes": 15891,
+  "title_en": "At the Circus Fernando, the Rider"
  },
  {
   "file": "belle-epoque/08-jane-avril-dansant.jpg",
@@ -109,7 +116,8 @@
   "license": "Public domain",
   "wikidata": "Q17491728",
   "bytes": 335224,
-  "tbytes": 12583
+  "tbytes": 12583,
+  "title_en": "Jane Avril Dancing"
  },
  {
   "file": "belle-epoque/09-jane-avril-sortant-du-moulin-rouge.jpg",
@@ -123,7 +131,8 @@
   "license": "Public domain",
   "wikidata": "Q87367872",
   "bytes": 512521,
-  "tbytes": 21331
+  "tbytes": 21331,
+  "title_en": "Jane Avril Leaving the Moulin Rouge"
  },
  {
   "file": "belle-epoque/10-la-modiste.jpg",
@@ -137,7 +146,8 @@
   "license": "Public domain",
   "wikidata": "Q18030970",
   "bytes": 875668,
-  "tbytes": 20720
+  "tbytes": 20720,
+  "title_en": "The Milliner"
  },
  {
   "file": "belle-epoque/11-la-blanchisseuse.jpg",
@@ -151,7 +161,8 @@
   "license": "Public domain",
   "wikidata": "Q17429571",
   "bytes": 381252,
-  "tbytes": 15084
+  "tbytes": 15084,
+  "title_en": "The Laundress"
  },
  {
   "file": "belle-epoque/12-le-lit.jpg",
@@ -165,7 +176,8 @@
   "license": "Public domain",
   "wikidata": "Q12015473",
   "bytes": 463717,
-  "tbytes": 22112
+  "tbytes": 22112,
+  "title_en": "In Bed"
  },
  {
   "file": "belle-epoque/13-deux-femmes-dansant-au-moulin-rouge.jpg",
@@ -179,7 +191,8 @@
   "license": "Public domain",
   "wikidata": "Q5831987",
   "bytes": 630094,
-  "tbytes": 21905
+  "tbytes": 21905,
+  "title_en": "Two Women Dancing at the Moulin Rouge"
  },
  {
   "file": "belle-epoque/14-l-anglais-au-moulin-rouge.jpg",
@@ -193,7 +206,8 @@
   "license": "Public domain",
   "wikidata": "Q19905264",
   "bytes": 514163,
-  "tbytes": 18592
+  "tbytes": 18592,
+  "title_en": "The Englishman at the Moulin Rouge"
  },
  {
   "file": "belle-epoque/15-tournee-du-chat-noir.jpg",
@@ -207,7 +221,8 @@
   "license": "Public domain",
   "wikidata": "Q3535485",
   "bytes": 288252,
-  "tbytes": 17176
+  "tbytes": 17176,
+  "title_en": "Tournée du Chat Noir"
  },
  {
   "file": "belle-epoque/16-chat-sur-un-fauteuil.jpg",
@@ -221,7 +236,8 @@
   "license": "Public domain",
   "wikidata": "Q17491018",
   "bytes": 769718,
-  "tbytes": 15096
+  "tbytes": 15096,
+  "title_en": "Cat on an Armchair"
  },
  {
   "file": "belle-epoque/18-l-apotheose-des-chats-a-montmartre.jpg",
@@ -235,7 +251,8 @@
   "license": "Public domain",
   "wikidata": "Q136306740",
   "bytes": 329559,
-  "tbytes": 14094
+  "tbytes": 14094,
+  "title_en": "The Apotheosis of the Cats at Montmartre"
  },
  {
   "file": "belle-epoque/20-le-domino-jaune.jpg",
@@ -249,6 +266,7 @@
   "license": "Public domain",
   "wikidata": "Q119617329",
   "bytes": 134590,
-  "tbytes": 22533
+  "tbytes": 22533,
+  "title_en": "Le Domino Jaune"
  }
 ]

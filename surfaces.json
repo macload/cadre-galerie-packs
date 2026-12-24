@@ -10,7 +10,8 @@
   "source": "Image générée par IA pour Cadre Galerie",
   "license": "Propre à Cadre Galerie",
   "bytes": 864769,
-  "tbytes": 35372
+  "tbytes": 35372,
+  "title_en": "Cork"
  },
  {
   "file": "surfaces/02-liege-sombre.jpg",
@@ -23,7 +24,8 @@
   "source": "Image générée par IA pour Cadre Galerie",
   "license": "Propre à Cadre Galerie",
   "bytes": 843114,
-  "tbytes": 39203
+  "tbytes": 39203,
+  "title_en": "Dark Cork"
  },
  {
   "file": "surfaces/03-ardoise.jpg",
@@ -36,7 +38,8 @@
   "source": "Image générée par IA pour Cadre Galerie",
   "license": "Propre à Cadre Galerie",
   "bytes": 342901,
-  "tbytes": 16724
+  "tbytes": 16724,
+  "title_en": "Slate"
  },
  {
   "file": "surfaces/04-porte-de-frigo.jpg",
@@ -49,6 +52,7 @@
   "source": "Image générée par IA pour Cadre Galerie",
   "license": "Propre à Cadre Galerie",
   "bytes": 81872,
-  "tbytes": 7361
+  "tbytes": 7361,
+  "title_en": "Fridge Door"
  }
 ]

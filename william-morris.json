@@ -10,7 +10,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Clevelandart_1937.696.jpg",
   "license": "CC0",
   "bytes": 1110366,
-  "tbytes": 47212
+  "tbytes": 47212,
+  "title_en": "Strawberry Thief"
  },
  {
   "file": "william-morris/02-rameaux-de-saule.jpg",
@@ -23,7 +24,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Willow_Bough_MET_DP306734.jpg",
   "license": "CC0",
   "bytes": 554119,
-  "tbytes": 28081
+  "tbytes": 28081,
+  "title_en": "Willow Bough"
  },
  {
   "file": "william-morris/03-pimprenelle.jpg",
@@ -36,7 +38,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:William_Morris_-_%22Pimpernel%22_-_Google_Art_Project.jpg",
   "license": "Public domain",
   "bytes": 481779,
-  "tbytes": 21766
+  "tbytes": 21766,
+  "title_en": "Pimpernel"
  },
  {
   "file": "william-morris/04-le-treillage.jpg",
@@ -49,7 +52,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Trellis_MET_DT255077.jpg",
   "license": "CC0",
   "bytes": 615089,
-  "tbytes": 31266
+  "tbytes": 31266,
+  "title_en": "Trellis"
  },
  {
   "file": "william-morris/05-prunellier.jpg",
@@ -62,7 +66,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Blackthorn_MET_DP306737.jpg",
   "license": "CC0",
   "bytes": 590704,
-  "tbytes": 30248
+  "tbytes": 30248,
+  "title_en": "Blackthorn"
  },
  {
   "file": "william-morris/06-fruits-et-grenades.jpg",
@@ -75,7 +80,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Fruit_or_Pomegranate_MET_DP109416.jpg",
   "license": "CC0",
   "bytes": 425652,
-  "tbytes": 19226
+  "tbytes": 19226,
+  "title_en": "Fruit (Pomegranate)",
+  "year_en": "c. 1866"
  },
  {
   "file": "william-morris/07-fruits-sur-fond-sombre.jpg",
@@ -88,7 +95,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Sidewall%2C_Fruit%2C_1862_%28CH_18340051-2%29.jpg",
   "license": "Public domain",
   "bytes": 730070,
-  "tbytes": 32400
+  "tbytes": 32400,
+  "title_en": "Fruit on a Dark Ground",
+  "year_en": "c. 1866"
  },
  {
   "file": "william-morris/08-jasmin.jpg",
@@ -101,7 +110,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Jasmine_MET_DP162308.jpg",
   "license": "CC0",
   "bytes": 501179,
-  "tbytes": 28525
+  "tbytes": 28525,
+  "title_en": "Jasmine"
  },
  {
   "file": "william-morris/09-souci.jpg",
@@ -114,7 +124,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Marigold_MET_DP306733.jpg",
   "license": "CC0",
   "bytes": 1201501,
-  "tbytes": 44783
+  "tbytes": 44783,
+  "title_en": "Marigold"
  },
  {
   "file": "william-morris/10-les-oiseaux.jpg",
@@ -127,7 +138,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Bird_MET_DP-14636-033.jpg",
   "license": "CC0",
   "bytes": 824401,
-  "tbytes": 24840
+  "tbytes": 24840,
+  "title_en": "Bird"
  },
  {
   "file": "william-morris/11-paon-et-dragon.jpg",
@@ -140,7 +152,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Designed_by_William_Morris_-_Panel_Entitled_%22Peacock_and_Dragon%22_-_Google_Art_Project.jpg",
   "license": "Public domain",
   "bytes": 842455,
-  "tbytes": 24318
+  "tbytes": 24318,
+  "title_en": "Peacock and Dragon"
  },
  {
   "file": "william-morris/12-frere-lapin.jpg",
@@ -153,7 +166,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Designed_by_William_Morris%2C_British_-_Printed_Textile-_Brer_Rabbit_-_Google_Art_Project.jpg",
   "license": "Public domain",
   "bytes": 1155905,
-  "tbytes": 44695
+  "tbytes": 44695,
+  "title_en": "Brer Rabbit"
  },
  {
   "file": "william-morris/13-jardin-de-fleurs.jpg",
@@ -166,7 +180,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:%22Flower_Garden%22_MET_DP-14636-027.jpg",
   "license": "CC0",
   "bytes": 1023709,
-  "tbytes": 21269
+  "tbytes": 21269,
+  "title_en": "Flower Garden"
  },
  {
   "file": "william-morris/14-violette-et-ancolie.jpg",
@@ -179,7 +194,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Violet_and_Columbine_MET_DP-14636-035.jpg",
   "license": "CC0",
   "bytes": 733948,
-  "tbytes": 27107
+  "tbytes": 27107,
+  "title_en": "Violet and Columbine"
  },
  {
   "file": "william-morris/15-rose-et-lys.jpg",
@@ -192,7 +208,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Rose_and_Lily_MET_DP-14636-030.jpg",
   "license": "CC0",
   "bytes": 1028464,
-  "tbytes": 29342
+  "tbytes": 29342,
+  "title_en": "Rose and Lily",
+  "year_en": "c. 1893"
  },
  {
   "file": "william-morris/16-kennet-soie-tissee.jpg",
@@ -205,7 +223,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Kennet_MET_DP-14636-024.jpg",
   "license": "CC0",
   "bytes": 995434,
-  "tbytes": 19186
+  "tbytes": 19186,
+  "title_en": "Kennet, Woven Silk"
  },
  {
   "file": "william-morris/17-fritillaire.jpg",
@@ -218,7 +237,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Clevelandart_1937.695.jpg",
   "license": "CC0",
   "bytes": 1081527,
-  "tbytes": 45949
+  "tbytes": 45949,
+  "title_en": "Snakeshead"
  },
  {
   "file": "william-morris/18-chevrefeuille.jpg",
@@ -231,7 +251,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Clevelandart_1937.697.jpg",
   "license": "CC0",
   "bytes": 1199109,
-  "tbytes": 37935
+  "tbytes": 37935,
+  "title_en": "Honeysuckle"
  },
  {
   "file": "william-morris/19-kennet-coton-imprime.jpg",
@@ -244,7 +265,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Clevelandart_1937.698.jpg",
   "license": "CC0",
   "bytes": 1144825,
-  "tbytes": 49558
+  "tbytes": 49558,
+  "title_en": "Kennet, Printed Cotton"
  },
  {
   "file": "william-morris/20-rose.jpg",
@@ -257,7 +279,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Textile%2C_%27Rose%27_LACMA_M.2003.159.1.jpg",
   "license": "Public domain",
   "bytes": 704933,
-  "tbytes": 37876
+  "tbytes": 37876,
+  "title_en": "Rose"
  },
  {
   "file": "william-morris/21-cray.jpg",
@@ -270,7 +293,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:132_Cray_Yellow_VA.jpg",
   "license": "Public domain",
   "bytes": 685917,
-  "tbytes": 32070
+  "tbytes": 32070,
+  "title_en": "Cray"
  },
  {
   "file": "william-morris/22-evenlode.jpg",
@@ -283,7 +307,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Morris_Evenlode_printed_textile.jpg",
   "license": "Public domain",
   "bytes": 400713,
-  "tbytes": 27063
+  "tbytes": 27063,
+  "title_en": "Evenlode"
  },
  {
   "file": "william-morris/23-jonquille.jpg",
@@ -296,7 +321,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Textile%2C_Daffodil%2C_1891_%28CH_18340085%29.jpg",
   "license": "Public domain",
   "bytes": 825333,
-  "tbytes": 29108
+  "tbytes": 29108,
+  "title_en": "Daffodil",
+  "artist_en": "John Henry Dearle, for Morris & Co."
  },
  {
   "file": "william-morris/24-avon.jpg",
@@ -309,7 +336,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Avon_V%26A_T.598-1919.jpg",
   "license": "Public domain",
   "bytes": 707424,
-  "tbytes": 32109
+  "tbytes": 32109,
+  "title_en": "Avon",
+  "artist_en": "John Henry Dearle, for Morris & Co."
  },
  {
   "file": "william-morris/25-cherwell.jpg",
@@ -322,7 +351,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Cherwell_V%26A_T.62-1946.jpg",
   "license": "Public domain",
   "bytes": 501355,
-  "tbytes": 32918
+  "tbytes": 32918,
+  "title_en": "Cherwell",
+  "artist_en": "John Henry Dearle, for Morris & Co."
  },
  {
   "file": "william-morris/26-la-foret-aux-biches.jpg",
@@ -335,7 +366,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:John_Henry_Dearle_for_Morris_%26_Co._-_Tapestry-_Greenery_-_Google_Art_Project.jpg",
   "license": "Public domain",
   "bytes": 474220,
-  "tbytes": 16193
+  "tbytes": 16193,
+  "title_en": "Greenery",
+  "artist_en": "John Henry Dearle, for Morris & Co."
  },
  {
   "file": "william-morris/27-angeli-ministrantes.jpg",
@@ -348,7 +381,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Dearle%2C_John_Henry_-_Angeli_Ministrantes_-_Google_Art_Project.jpg",
   "license": "Public domain",
   "bytes": 1047228,
-  "tbytes": 33243
+  "tbytes": 33243,
+  "title_en": "Angeli Ministrantes",
+  "artist_en": "Morris & Co., after Burne-Jones"
  },
  {
   "file": "william-morris/28-portiere-a-l-acanthe.jpg",
@@ -361,7 +396,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Morris_%26_COMPANY%2C_London_-_Acanthus_porti%C3%A8re_-_Google_Art_Project.jpg",
   "license": "Public domain",
   "bytes": 773864,
-  "tbytes": 32740
+  "tbytes": 32740,
+  "title_en": "Acanthus Portière",
+  "year_en": "c. 1890"
  },
  {
   "file": "william-morris/29-couronne-de-roses.jpg",
@@ -374,7 +411,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Rose_Wreath_%28Cooper_Hewitt%29.jpg",
   "license": "Public domain",
   "bytes": 1345110,
-  "tbytes": 41937
+  "tbytes": 41937,
+  "title_en": "Rose Wreath",
+  "year_en": "c. 1890"
  },
  {
   "file": "william-morris/30-cygnes-joncs-et-iris.jpg",
@@ -387,7 +426,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Swan_and_Rush_and_Iris_wallpaper_Walter_Crane.jpg",
   "license": "Public domain",
   "bytes": 444375,
-  "tbytes": 25706
+  "tbytes": 25706,
+  "title_en": "Swans, Rushes and Irises"
  },
  {
   "file": "william-morris/31-le-jardin-aux-paons.jpg",
@@ -400,7 +440,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Sidewall%2C_The_Peacock_Garden%2C_1889_%28CH_18496591%29.jpg",
   "license": "Public domain",
   "bytes": 574366,
-  "tbytes": 24903
+  "tbytes": 24903,
+  "title_en": "The Peacock Garden"
  },
  {
   "file": "william-morris/32-les-aras.jpg",
@@ -413,7 +454,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Sidewall%2C_Macaw%2C_1908_%28CH_18562395-2%29.jpg",
   "license": "Public domain",
   "bytes": 618352,
-  "tbytes": 28857
+  "tbytes": 28857,
+  "title_en": "Macaw"
  },
  {
   "file": "william-morris/33-l-oranger.jpg",
@@ -426,7 +468,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Sidewall%2C_The_Orange_Tree%2C_1902_%28CH_18562375-2%29.jpg",
   "license": "Public domain",
   "bytes": 670580,
-  "tbytes": 34052
+  "tbytes": 34052,
+  "title_en": "The Orange Tree"
  },
  {
   "file": "william-morris/34-dragon-bleu.jpg",
@@ -439,7 +482,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:William_De_Morgan_-_Blue_Dragon_-_1872-1904.jpg",
   "license": "Public domain",
   "bytes": 634849,
-  "tbytes": 30698
+  "tbytes": 30698,
+  "title_en": "Blue Dragon",
+  "year_en": "late 19th century"
  },
  {
   "file": "william-morris/35-le-fauve-et-le-serpent.jpg",
@@ -452,7 +497,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:De_Morgan%2C_William_-_tile_-_Google_Art_Project.jpg",
   "license": "Public domain",
   "bytes": 729838,
-  "tbytes": 36590
+  "tbytes": 36590,
+  "title_en": "The Fawn and the Snake",
+  "year_en": "late 19th century"
  },
  {
   "file": "william-morris/36-treillage-de-roses.jpg",
@@ -465,7 +512,10 @@
   "source": "https://commons.wikimedia.org/wiki/File:Rose_Trellis_Tile%2C_1882%E2%80%9388_%28CH_18394175-2%29.jpg",
   "license": "Public domain",
   "bytes": 774875,
-  "tbytes": 31620
+  "tbytes": 31620,
+  "title_en": "Rose Trellis",
+  "artist_en": "Attributed to William De Morgan",
+  "year_en": "c. 1882–1888"
  },
  {
   "file": "william-morris/37-oeillets-et-rinceaux.jpg",
@@ -478,7 +528,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Tile_%28England%29%2C_1898%E2%80%931907_%28CH_18394173-2%29.jpg",
   "license": "Public domain",
   "bytes": 547931,
-  "tbytes": 36659
+  "tbytes": 36659,
+  "title_en": "Carnations and Scrolls",
+  "year_en": "c. 1898–1907"
  },
  {
   "file": "william-morris/38-palmette-persane.jpg",
@@ -491,7 +543,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Tile_%28England%29%2C_1888%E2%80%9398_%28CH_18394169%29.jpg",
   "license": "Public domain",
   "bytes": 448275,
-  "tbytes": 26936
+  "tbytes": 26936,
+  "title_en": "Persian Palmette",
+  "year_en": "c. 1888–1898"
  },
  {
   "file": "william-morris/39-fleur-persane.jpg",
@@ -504,7 +558,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Tile_%28England%29%2C_ca._1888%E2%80%9398_%28CH_18394171%29.jpg",
   "license": "Public domain",
   "bytes": 629890,
-  "tbytes": 34218
+  "tbytes": 34218,
+  "title_en": "Persian Flower",
+  "year_en": "c. 1888–1898"
  },
  {
   "file": "william-morris/40-marguerites.jpg",
@@ -517,7 +573,10 @@
   "source": "https://commons.wikimedia.org/wiki/File:Tile_%28England%29%2C_1888%E2%80%9398_%28CH_18394177-2%29.jpg",
   "license": "Public domain",
   "bytes": 403804,
-  "tbytes": 35529
+  "tbytes": 35529,
+  "title_en": "Daisies",
+  "artist_en": "Attributed to William De Morgan",
+  "year_en": "c. 1888–1898"
  },
  {
   "file": "william-morris/41-le-cheval-et-les-canards.jpg",
@@ -530,7 +589,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Tile_%28England%29%2C_mid-19th%E2%80%93early_20th_century_%28CH_18394167-2%29.jpg",
   "license": "Public domain",
   "bytes": 463051,
-  "tbytes": 21673
+  "tbytes": 21673,
+  "title_en": "The Horse and the Ducks",
+  "year_en": "late 19th century"
  },
  {
   "file": "william-morris/42-panneau-pour-un-paquebot.jpg",
@@ -544,6 +605,8 @@
   "license": "CC0",
   "photo": "14GTR",
   "bytes": 338395,
-  "tbytes": 22269
+  "tbytes": 22269,
+  "title_en": "Panel for an Ocean Liner",
+  "year_en": "c. 1882–1900"
  }
 ]

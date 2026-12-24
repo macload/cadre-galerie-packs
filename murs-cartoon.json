@@ -10,7 +10,8 @@
   "source": "Image générée par IA pour Cadre Galerie",
   "license": "Propre à Cadre Galerie",
   "bytes": 92846,
-  "tbytes": 9290
+  "tbytes": 9290,
+  "title_en": "Cream"
  },
  {
   "file": "murs-cartoon/02-bleu-ciel.jpg",
@@ -23,7 +24,8 @@
   "source": "Image générée par IA pour Cadre Galerie",
   "license": "Propre à Cadre Galerie",
   "bytes": 104121,
-  "tbytes": 11170
+  "tbytes": 11170,
+  "title_en": "Sky Blue"
  },
  {
   "file": "murs-cartoon/03-jaune-pop.jpg",
@@ -36,7 +38,8 @@
   "source": "Image générée par IA pour Cadre Galerie",
   "license": "Propre à Cadre Galerie",
   "bytes": 97067,
-  "tbytes": 12155
+  "tbytes": 12155,
+  "title_en": "Pop Yellow"
  },
  {
   "file": "murs-cartoon/04-pastel.jpg",
@@ -49,7 +52,8 @@
   "source": "Image générée par IA pour Cadre Galerie",
   "license": "Propre à Cadre Galerie",
   "bytes": 72455,
-  "tbytes": 7933
+  "tbytes": 7933,
+  "title_en": "Pastel"
  },
  {
   "file": "murs-cartoon/05-brique.jpg",
@@ -62,7 +66,8 @@
   "source": "Image générée par IA pour Cadre Galerie",
   "license": "Propre à Cadre Galerie",
   "bytes": 373483,
-  "tbytes": 39909
+  "tbytes": 39909,
+  "title_en": "Brick"
  },
  {
   "file": "murs-cartoon/06-nuit.jpg",
@@ -75,6 +80,7 @@
   "source": "Image générée par IA pour Cadre Galerie",
   "license": "Propre à Cadre Galerie",
   "bytes": 88120,
-  "tbytes": 9873
+  "tbytes": 9873,
+  "title_en": "Night"
  }
 ]

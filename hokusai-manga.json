@@ -11,7 +11,8 @@
   "license": "Public domain",
   "wikidata": "c-Archers%20%28Kyujutsu%29%20by%20Katsushika%20Hokusai%201817.",
   "bytes": 594112,
-  "tbytes": 21194
+  "tbytes": 21194,
+  "title_en": "Archers"
  },
  {
   "file": "hokusai-manga/02-les-cascades.jpg",
@@ -25,7 +26,8 @@
   "license": "Public domain",
   "wikidata": "c-Cascades%20Hokusai.jpg",
   "bytes": 391165,
-  "tbytes": 23470
+  "tbytes": 23470,
+  "title_en": "Waterfalls"
  },
  {
   "file": "hokusai-manga/03-les-premiers-fusils.jpg",
@@ -39,7 +41,8 @@
   "license": "Public domain",
   "wikidata": "c-Hokusai%201817%20First%20Guns%20in%20Japan.jpg",
   "bytes": 723021,
-  "tbytes": 21398
+  "tbytes": 21398,
+  "title_en": "The First Guns"
  },
  {
   "file": "hokusai-manga/04-lutteurs.jpg",
@@ -53,7 +56,8 @@
   "license": "Public domain",
   "wikidata": "c-Hokusai%20Manga%2002.jpg",
   "bytes": 308381,
-  "tbytes": 19929
+  "tbytes": 19929,
+  "title_en": "Wrestlers"
  },
  {
   "file": "hokusai-manga/05-gens-bien-en-chair.jpg",
@@ -67,7 +71,8 @@
   "license": "Public domain",
   "wikidata": "c-Hokusai%20Manga%2003.jpg",
   "bytes": 371549,
-  "tbytes": 24143
+  "tbytes": 24143,
+  "title_en": "Plump People"
  },
  {
   "file": "hokusai-manga/06-grimper-a-la-corde.jpg",
@@ -81,7 +86,8 @@
   "license": "Public domain",
   "wikidata": "c-Hokusai%20sketches%20-%20hokusai%20manga%20vol6.jpg",
   "bytes": 402427,
-  "tbytes": 12848
+  "tbytes": 12848,
+  "title_en": "Rope Climbing"
  },
  {
   "file": "hokusai-manga/07-lutteurs-de-sumo.jpg",
@@ -95,7 +101,8 @@
   "license": "Public domain",
   "wikidata": "c-Lutteurs%20de%20s%C3%BBmo%20Hokusai%20Manga.jpg",
   "bytes": 315083,
-  "tbytes": 21034
+  "tbytes": 21034,
+  "title_en": "Sumo Wrestlers"
  },
  {
   "file": "hokusai-manga/08-guerriers.jpg",
@@ -109,7 +116,8 @@
   "license": "CC0",
   "wikidata": "c-MET%20JIB81%2011%20d%20MM13399.jpeg",
   "bytes": 487134,
-  "tbytes": 20115
+  "tbytes": 20115,
+  "title_en": "Warriors"
  },
  {
   "file": "hokusai-manga/09-tigre-dans-la-neige.jpg",
@@ -123,7 +131,8 @@
   "license": "CC0",
   "wikidata": "c-MET%20JIB81%2014%20d2%20MM53876.jpeg",
   "bytes": 458643,
-  "tbytes": 25445
+  "tbytes": 25445,
+  "title_en": "Tiger in the Snow"
  },
  {
   "file": "hokusai-manga/10-tigre.jpg",
@@ -137,7 +146,8 @@
   "license": "CC0",
   "wikidata": "c-MET%20JIB81%2014%20d3%20MM53877.jpeg",
   "bytes": 421258,
-  "tbytes": 19717
+  "tbytes": 19717,
+  "title_en": "Tiger"
  },
  {
   "file": "hokusai-manga/11-la-maison-du-tir-a-l-arc.jpg",
@@ -151,7 +161,8 @@
   "license": "CC0",
   "wikidata": "c-MET%20JIB81%202%20d%20MM13397.jpeg",
   "bytes": 477537,
-  "tbytes": 20684
+  "tbytes": 20684,
+  "title_en": "The Archery House"
  },
  {
   "file": "hokusai-manga/12-cavaliers.jpg",
@@ -165,7 +176,8 @@
   "license": "CC0",
   "wikidata": "c-MET%20JIB81%203%20d%20MM13396.jpeg",
   "bytes": 498070,
-  "tbytes": 21446
+  "tbytes": 21446,
+  "title_en": "Horsemen"
  },
  {
   "file": "hokusai-manga/13-combats-au-sabre.jpg",
@@ -179,7 +191,8 @@
   "license": "CC0",
   "wikidata": "c-MET%20JIB81%206%20d2%20MM13403.jpeg",
   "bytes": 339548,
-  "tbytes": 17160
+  "tbytes": 17160,
+  "title_en": "Sword Fights"
  },
  {
   "file": "hokusai-manga/14-chevaux.jpg",
@@ -193,7 +206,8 @@
   "license": "CC0",
   "wikidata": "c-MET%20JIB81%206%20d6%20MM74047.jpeg",
   "bytes": 370237,
-  "tbytes": 14871
+  "tbytes": 14871,
+  "title_en": "Horses"
  },
  {
   "file": "hokusai-manga/15-abe-no-seimei-et-ashiya-doman.jpg",
@@ -207,7 +221,8 @@
   "license": "Public domain",
   "wikidata": "c-Abe%20Seimei%20and%20Ashiya%20Doman%20Hokusaimanga.jpg",
   "bytes": 572266,
-  "tbytes": 31327
+  "tbytes": 31327,
+  "title_en": "Abe no Seimei and Ashiya Dōman"
  },
  {
   "file": "hokusai-manga/16-coup-de-vent.jpg",
@@ -221,7 +236,8 @@
   "license": "Public domain",
   "wikidata": "c-Gust%20of%20wind.%20Manga..jpg",
   "bytes": 643633,
-  "tbytes": 22601
+  "tbytes": 22601,
+  "title_en": "Gust of Wind"
  },
  {
   "file": "hokusai-manga/17-visages.jpg",
@@ -235,7 +251,8 @@
   "license": "Public domain",
   "wikidata": "c-Hokusai%20Manga%2005.jpg",
   "bytes": 462743,
-  "tbytes": 21117
+  "tbytes": 21117,
+  "title_en": "Faces"
  },
  {
   "file": "hokusai-manga/18-fantomes.jpg",
@@ -249,7 +266,8 @@
   "license": "Public domain",
   "wikidata": "c-Hokusaimangapas.png",
   "bytes": 575640,
-  "tbytes": 24654
+  "tbytes": 24654,
+  "title_en": "Ghosts"
  },
  {
   "file": "hokusai-manga/19-les-grandes-anguilles.jpg",
@@ -263,7 +281,8 @@
   "license": "Public domain",
   "wikidata": "c-Katsushika%20Hokusai%20-%20Big%20Eels%20-%20Google%20Art%20P",
   "bytes": 434528,
-  "tbytes": 17503
+  "tbytes": 17503,
+  "title_en": "Giant Eels"
  },
  {
   "file": "hokusai-manga/20-scenes-de-la-vie.jpg",
@@ -277,7 +296,8 @@
   "license": "CC0",
   "wikidata": "c-MET%20JIB112%20d8%20MM57285.jpeg",
   "bytes": 508944,
-  "tbytes": 27003
+  "tbytes": 27003,
+  "title_en": "Scenes of Life"
  },
  {
   "file": "hokusai-manga/21-creature-sous-la-lune.jpg",
@@ -291,6 +311,7 @@
   "license": "CC0",
   "wikidata": "c-MET%20JIB81%2014%20d1%20MM52473.jpeg",
   "bytes": 432448,
-  "tbytes": 16890
+  "tbytes": 16890,
+  "title_en": "Creature under the Moon"
  }
 ]

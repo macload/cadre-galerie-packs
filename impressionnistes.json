@@ -11,7 +11,8 @@
   "license": "Public domain",
   "wikidata": "Q328523",
   "bytes": 458698,
-  "tbytes": 11496
+  "tbytes": 11496,
+  "title_en": "Impression, Sunrise"
  },
  {
   "file": "impressionnistes/02-terrasse-a-sainte-adresse.jpg",
@@ -25,7 +26,8 @@
   "license": "Public domain",
   "wikidata": "Q432253",
   "bytes": 495570,
-  "tbytes": 19052
+  "tbytes": 19052,
+  "title_en": "Garden at Sainte-Adresse"
  },
  {
   "file": "impressionnistes/03-la-femme-a-l-ombrelle-madame-monet-et-so.jpg",
@@ -39,7 +41,8 @@
   "license": "Public domain",
   "wikidata": "Q2395218",
   "bytes": 634894,
-  "tbytes": 20129
+  "tbytes": 20129,
+  "title_en": "Woman with a Parasol – Madame Monet and Her Son"
  },
  {
   "file": "impressionnistes/04-femmes-au-jardin.jpg",
@@ -53,7 +56,8 @@
   "license": "Public domain",
   "wikidata": "Q2734892",
   "bytes": 488668,
-  "tbytes": 29300
+  "tbytes": 29300,
+  "title_en": "Women in the Garden"
  },
  {
   "file": "impressionnistes/05-la-pie.jpg",
@@ -67,7 +71,8 @@
   "license": "Public domain",
   "wikidata": "Q4429116",
   "bytes": 465185,
-  "tbytes": 17312
+  "tbytes": 17312,
+  "title_en": "The Magpie"
  },
  {
   "file": "impressionnistes/06-la-grenouillere.jpg",
@@ -81,7 +86,8 @@
   "license": "Public domain",
   "wikidata": "Q941549",
   "bytes": 786450,
-  "tbytes": 26705
+  "tbytes": 26705,
+  "title_en": "La Grenouillère"
  },
  {
   "file": "impressionnistes/07-la-japonaise.jpg",
@@ -95,7 +101,8 @@
   "license": "Public domain",
   "wikidata": "Q10322900",
   "bytes": 495355,
-  "tbytes": 19834
+  "tbytes": 19834,
+  "title_en": "La Japonaise"
  },
  {
   "file": "impressionnistes/08-les-regates-a-sainte-adresse.jpg",
@@ -109,7 +116,8 @@
   "license": "Public domain",
   "wikidata": "Q734082",
   "bytes": 493204,
-  "tbytes": 16957
+  "tbytes": 16957,
+  "title_en": "Regatta at Sainte-Adresse"
  },
  {
   "file": "impressionnistes/09-regates-a-argenteuil.jpg",
@@ -123,7 +131,8 @@
   "license": "Public domain",
   "wikidata": "Q3454959",
   "bytes": 491447,
-  "tbytes": 12471
+  "tbytes": 12471,
+  "title_en": "Regatta at Argenteuil"
  },
  {
   "file": "impressionnistes/10-le-jardin-de-l-artiste-a-giverny.jpg",
@@ -137,7 +146,8 @@
   "license": "Public domain",
   "wikidata": "Q3794124",
   "bytes": 308329,
-  "tbytes": 31934
+  "tbytes": 31934,
+  "title_en": "The Artist’s Garden at Giverny"
  },
  {
   "file": "impressionnistes/11-printemps.jpg",
@@ -151,7 +161,8 @@
   "license": "Public domain",
   "wikidata": "Q7581196",
   "bytes": 653738,
-  "tbytes": 19109
+  "tbytes": 19109,
+  "title_en": "Springtime"
  },
  {
   "file": "impressionnistes/12-san-giorgio-maggiore-au-crepuscule.jpg",
@@ -165,7 +176,8 @@
   "license": "Public domain",
   "wikidata": "Q3947218",
   "bytes": 922987,
-  "tbytes": 17898
+  "tbytes": 17898,
+  "title_en": "San Giorgio Maggiore at Dusk"
  },
  {
   "file": "impressionnistes/13-les-coquelicots.jpg",
@@ -179,7 +191,8 @@
   "license": "Public domain",
   "wikidata": "Q3231771",
   "bytes": 532449,
-  "tbytes": 14102
+  "tbytes": 14102,
+  "title_en": "Poppy Field"
  },
  {
   "file": "impressionnistes/14-bal-du-moulin-de-la-galette.jpg",
@@ -193,7 +206,8 @@
   "license": "Public domain",
   "wikidata": "Q683274",
   "bytes": 578647,
-  "tbytes": 25629
+  "tbytes": 25629,
+  "title_en": "Dance at Le Moulin de la Galette"
  },
  {
   "file": "impressionnistes/15-le-dejeuner-des-canotiers.jpg",
@@ -207,7 +221,8 @@
   "license": "Public domain",
   "wikidata": "Q1167907",
   "bytes": 504769,
-  "tbytes": 21926
+  "tbytes": 21926,
+  "title_en": "Luncheon of the Boating Party"
  },
  {
   "file": "impressionnistes/16-la-balancoire.jpg",
@@ -221,7 +236,8 @@
   "license": "CC0",
   "wikidata": "Q1118456",
   "bytes": 686672,
-  "tbytes": 22200
+  "tbytes": 22200,
+  "title_en": "The Swing"
  },
  {
   "file": "impressionnistes/17-jeunes-filles-au-piano.jpg",
@@ -235,7 +251,8 @@
   "license": "Public domain",
   "wikidata": "Q3808227",
   "bytes": 407706,
-  "tbytes": 15343
+  "tbytes": 15343,
+  "title_en": "Girls at the Piano"
  },
  {
   "file": "impressionnistes/18-les-deux-surs.jpg",
@@ -249,7 +266,8 @@
   "license": "Public domain",
   "wikidata": "Q630121",
   "bytes": 711296,
-  "tbytes": 24107
+  "tbytes": 24107,
+  "title_en": "Two Sisters"
  },
  {
   "file": "impressionnistes/19-les-parapluies.jpg",
@@ -263,7 +281,8 @@
   "license": "Public domain",
   "wikidata": "Q1114571",
   "bytes": 363358,
-  "tbytes": 15948
+  "tbytes": 15948,
+  "title_en": "The Umbrellas"
  },
  {
   "file": "impressionnistes/20-lise-a-l-ombrelle.jpg",
@@ -277,7 +296,8 @@
   "license": "Public domain",
   "wikidata": "Q2783729",
   "bytes": 329152,
-  "tbytes": 12633
+  "tbytes": 12633,
+  "title_en": "Lise with a Parasol"
  },
  {
   "file": "impressionnistes/21-la-danse-a-bougival.jpg",
@@ -291,7 +311,8 @@
   "license": "Public domain",
   "wikidata": "Q4451145",
   "bytes": 320467,
-  "tbytes": 12272
+  "tbytes": 12272,
+  "title_en": "Dance at Bougival"
  },
  {
   "file": "impressionnistes/22-la-classe-de-danse.jpg",
@@ -305,7 +326,8 @@
   "license": "Public domain",
   "wikidata": "Q3821820",
   "bytes": 655431,
-  "tbytes": 18171
+  "tbytes": 18171,
+  "title_en": "The Dance Class"
  },
  {
   "file": "impressionnistes/23-repetition-d-un-ballet-sur-la-scene.jpg",
@@ -319,7 +341,8 @@
   "license": "Public domain",
   "wikidata": "Q3924416",
   "bytes": 497186,
-  "tbytes": 16566
+  "tbytes": 16566,
+  "title_en": "Ballet Rehearsal on Stage"
  },
  {
   "file": "impressionnistes/24-fenaison-a-eragny.jpg",
@@ -333,7 +356,8 @@
   "license": "Public domain",
   "wikidata": "Q5407253",
   "bytes": 1023171,
-  "tbytes": 25846
+  "tbytes": 25846,
+  "title_en": "Haymaking, Éragny"
  },
  {
   "file": "impressionnistes/25-boulevard-montmartre-mardi-gras.jpg",
@@ -347,7 +371,8 @@
   "license": "Public domain",
   "wikidata": "Q4949655",
   "bytes": 734718,
-  "tbytes": 20449
+  "tbytes": 20449,
+  "title_en": "Boulevard Montmartre, Mardi Gras"
  },
  {
   "file": "impressionnistes/26-rue-saint-honore-apres-midi-effet-de-plu.jpg",
@@ -361,7 +386,8 @@
   "license": "Public domain",
   "wikidata": "Q21191272",
   "bytes": 638236,
-  "tbytes": 21512
+  "tbytes": 21512,
+  "title_en": "Rue Saint-Honoré, Afternoon, Effect of Rain"
  },
  {
   "file": "impressionnistes/27-la-corbeille-de-pommes.jpg",
@@ -375,7 +401,8 @@
   "license": "Public domain",
   "wikidata": "Q3956440",
   "bytes": 747804,
-  "tbytes": 20347
+  "tbytes": 20347,
+  "title_en": "The Basket of Apples"
  },
  {
   "file": "impressionnistes/28-la-montagne-sainte-victoire-vue-de-belle.jpg",
@@ -389,7 +416,8 @@
   "license": "Public domain",
   "wikidata": "Q3210778",
   "bytes": 658354,
-  "tbytes": 24597
+  "tbytes": 24597,
+  "title_en": "Mont Sainte-Victoire Seen from Bellevue"
  },
  {
   "file": "impressionnistes/29-le-berceau.jpg",
@@ -403,7 +431,8 @@
   "license": "Public domain",
   "wikidata": "Q5966403",
   "bytes": 661795,
-  "tbytes": 15285
+  "tbytes": 15285,
+  "title_en": "The Cradle"
  },
  {
   "file": "impressionnistes/30-jour-d-ete.jpg",
@@ -417,6 +446,7 @@
   "license": "Public domain",
   "wikidata": "Q14942039",
   "bytes": 560723,
-  "tbytes": 18590
+  "tbytes": 18590,
+  "title_en": "Summer’s Day"
  }
 ]

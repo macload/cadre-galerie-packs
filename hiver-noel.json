@@ -10,7 +10,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg",
   "license": "Public domain",
   "bytes": 585329,
-  "tbytes": 25570
+  "tbytes": 25570,
+  "title_en": "The Hunters in the Snow",
+  "artist_en": "Pieter Bruegel the Elder"
  },
  {
   "file": "hiver-noel/02-joyeux-noel.jpg",
@@ -23,7 +25,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Viggo_Johansen_-_Glade_jul_-_1891.jpg",
   "license": "Public domain",
   "bytes": 393255,
-  "tbytes": 12531
+  "tbytes": 12531,
+  "title_en": "Merry Christmas"
  },
  {
   "file": "hiver-noel/03-le-reveillon-de-noel.jpg",
@@ -36,7 +39,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Julaftonen_av_Carl_Larsson_1904.jpg",
   "license": "Public domain",
   "bytes": 718885,
-  "tbytes": 23815
+  "tbytes": 23815,
+  "title_en": "Christmas Eve"
  },
  {
   "file": "hiver-noel/04-nuit-d-hiver-dans-les-montagnes.jpg",
@@ -49,7 +53,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Harald_Sohlberg_-_Winter_Night_in_the_Mountains_-_Google_Art_Project.jpg",
   "license": "Public domain",
   "bytes": 450488,
-  "tbytes": 12701
+  "tbytes": 12701,
+  "title_en": "Winter Night in the Mountains"
  },
  {
   "file": "hiver-noel/05-les-plaisirs-de-la-glace.jpg",
@@ -62,7 +67,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Hendrick_Avercamp_-_Winterlandschap_met_ijsvermaak.jpg",
   "license": "Public domain",
   "bytes": 434612,
-  "tbytes": 15181
+  "tbytes": 15181,
+  "title_en": "The Pleasures of the Ice",
+  "year_en": "c. 1608"
  },
  {
   "file": "hiver-noel/06-neige-a-argenteuil.jpg",
@@ -75,7 +82,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Neige_%C3%A0_Argenteuil_%281874-75%29.jpg",
   "license": "Public domain",
   "bytes": 603935,
-  "tbytes": 18093
+  "tbytes": 18093,
+  "title_en": "Snow at Argenteuil"
  },
  {
   "file": "hiver-noel/07-le-denombrement-de-bethleem.jpg",
@@ -88,7 +96,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Numbering_at_Bethlehem_-_Google_Art_Project.jpg",
   "license": "Public domain",
   "bytes": 497319,
-  "tbytes": 17736
+  "tbytes": 17736,
+  "title_en": "The Census at Bethlehem",
+  "artist_en": "Pieter Bruegel the Elder"
  },
  {
   "file": "hiver-noel/08-la-trappe-aux-oiseaux.jpg",
@@ -101,7 +111,10 @@
   "source": "https://commons.wikimedia.org/wiki/File:Pieter_Brueghel_the_Younger_-_Winter_landscape_with_a_bird_trap_-_Google_Art_Project.jpg",
   "license": "Public domain",
   "bytes": 715220,
-  "tbytes": 19472
+  "tbytes": 19472,
+  "title_en": "Winter Landscape with a Bird Trap",
+  "artist_en": "Pieter Brueghel the Younger",
+  "year_en": "c. 1620"
  },
  {
   "file": "hiver-noel/09-scene-d-hiver-sur-un-canal-gele.jpg",
@@ -114,7 +127,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Hendrick_Avercamp_-_Winter_Scene_on_a_Frozen_Canal_-_Google_Art_Project.jpg",
   "license": "Public domain",
   "bytes": 354664,
-  "tbytes": 13394
+  "tbytes": 13394,
+  "title_en": "Winter Scene on a Frozen Canal",
+  "year_en": "c. 1620"
  },
  {
   "file": "hiver-noel/10-patineurs-au-coucher-du-soleil.jpg",
@@ -127,7 +142,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Aert_van_der_Neer_%28ca._1603_-_1677%29_-_Winter_Landscape_with_Ice_Skaters_at_Sunset_-_842E_-_Gem%C3%A4ldegalerie.jpg",
   "license": "Public domain",
   "bytes": 640726,
-  "tbytes": 14521
+  "tbytes": 14521,
+  "title_en": "Skaters at Sunset",
+  "year_en": "c. 1655"
  },
  {
   "file": "hiver-noel/11-le-reverend-walker-patinant.jpg",
@@ -140,7 +157,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:The_Skating_Minister.jpg",
   "license": "Public domain",
   "bytes": 431901,
-  "tbytes": 10236
+  "tbytes": 10236,
+  "title_en": "The Skating Minister",
+  "year_en": "c. 1795"
  },
  {
   "file": "hiver-noel/12-paysage-d-hiver.jpg",
@@ -153,7 +172,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Winterlandschaft_%28London%29.jpg",
   "license": "Public domain",
   "bytes": 490920,
-  "tbytes": 10543
+  "tbytes": 10543,
+  "title_en": "Winter Landscape"
  },
  {
   "file": "hiver-noel/13-dolmen-sous-la-neige.jpg",
@@ -166,7 +186,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Cairn_in_Snow_-_Google_Art_Project.jpg",
   "license": "Public domain",
   "bytes": 829313,
-  "tbytes": 21473
+  "tbytes": 21473,
+  "title_en": "Dolmen in the Snow"
  },
  {
   "file": "hiver-noel/14-renard-dans-la-neige.jpg",
@@ -179,7 +200,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Fox_In_The_Snow_-_Courbet_%281860%29.JPG",
   "license": "Public domain",
   "bytes": 503505,
-  "tbytes": 17044
+  "tbytes": 17044,
+  "title_en": "Fox in the Snow"
  },
  {
   "file": "hiver-noel/15-effet-de-neige-a-petit-montrouge.jpg",
@@ -192,7 +214,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet_-_Effet_de_neige_%C3%A0_Petit%E2%80%93Montrouge.jpg",
   "license": "Public domain",
   "bytes": 421789,
-  "tbytes": 16639
+  "tbytes": 16639,
+  "title_en": "Effect of Snow at Petit-Montrouge"
  },
  {
   "file": "hiver-noel/16-meules-effet-de-neige-le-matin.jpg",
@@ -205,7 +228,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Meules%2C_Effet_de_Neige%2C_Le_Matin_%281891%29_-_Getty_Center.jpg",
   "license": "Public domain",
   "bytes": 546335,
-  "tbytes": 12532
+  "tbytes": 12532,
+  "title_en": "Haystacks, Snow Effect, Morning"
  },
  {
   "file": "hiver-noel/17-sandvika-sous-la-neige.jpg",
@@ -218,7 +242,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Sandvika_Village_in_the_Snow_%281895%29.jpg",
   "license": "Public domain",
   "bytes": 680946,
-  "tbytes": 17995
+  "tbytes": 17995,
+  "title_en": "Sandvika under Snow"
  },
  {
   "file": "hiver-noel/18-neige-a-louveciennes.jpg",
@@ -231,7 +256,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Alfred_Sisley_-_Snow_at_Louveciennes_-_Google_Art_Project.jpg",
   "license": "Public domain",
   "bytes": 843211,
-  "tbytes": 25188
+  "tbytes": 25188,
+  "title_en": "Snow at Louveciennes"
  },
  {
   "file": "hiver-noel/19-avenue-de-l-opera-effet-de-neige.jpg",
@@ -244,7 +270,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Avenue_de_l%27Op%C3%A9ra%2C_effet_de_neige%2C_le_matin_%28Pushkin_Museum%29.jpg",
   "license": "Public domain",
   "bytes": 767790,
-  "tbytes": 21084
+  "tbytes": 21084,
+  "title_en": "Avenue de l’Opéra, Snow Effect"
  },
  {
   "file": "hiver-noel/20-la-maison-de-la-piette-sous-la-neige.jpg",
@@ -257,7 +284,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_La_Maison_de_la_Piette%2C_Montfoucault%2C_effet_de_neige_%281874%29_-_Fitzwilliam_Museum.jpg",
   "license": "Public domain",
   "bytes": 757686,
-  "tbytes": 19672
+  "tbytes": 19672,
+  "title_en": "The Piette House under Snow"
  },
  {
   "file": "hiver-noel/21-toits-sous-la-neige.jpg",
@@ -270,7 +298,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_Rooftops_in_the_Snow_%28snow_effect%29_-_Google_Art_Project.jpg",
   "license": "Public domain",
   "bytes": 651194,
-  "tbytes": 19472
+  "tbytes": 19472,
+  "title_en": "Rooftops in the Snow"
  },
  {
   "file": "hiver-noel/22-paysage-de-neige.jpg",
@@ -283,7 +312,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Auguste_Renoir_-_Snow-covered_Landscape_-_Google_Art_Project.jpg",
   "license": "Public domain",
   "bytes": 752300,
-  "tbytes": 20185
+  "tbytes": 20185,
+  "title_en": "Snowy Landscape",
+  "year_en": "c. 1875"
  },
  {
   "file": "hiver-noel/23-l-hiver-a-union-square.jpg",
@@ -296,7 +327,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Childe_Hassam%2C_Winter_in_Union_Square.jpg",
   "license": "Public domain",
   "bytes": 929818,
-  "tbytes": 19267
+  "tbytes": 19267,
+  "title_en": "Winter in Union Square",
+  "year_en": "c. 1890"
  },
  {
   "file": "hiver-noel/24-hiver-minuit.jpg",
@@ -309,7 +342,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Childe_Hassam_-_Winter%2C_Midnight_%281894%29.jpg",
   "license": "Public domain",
   "bytes": 481788,
-  "tbytes": 15697
+  "tbytes": 15697,
+  "title_en": "Winter, Midnight"
  },
  {
   "file": "hiver-noel/25-une-rue-de-rros-en-hiver.jpg",
@@ -322,7 +356,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Harald_Sohlberg_-_Street_in_R%C3%B8ros_in_Winter_-_Google_Art_Project.jpg",
   "license": "Public domain",
   "bytes": 507807,
-  "tbytes": 16209
+  "tbytes": 16209,
+  "title_en": "A Street in Røros in Winter"
  },
  {
   "file": "hiver-noel/26-reflets-du-soleil-sur-la-neige.jpg",
@@ -335,7 +370,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Gustaf_Fj%C3%A6stad_-_Sun_reflections_on_a_winter_landscape_1917.jpg",
   "license": "Public domain",
   "bytes": 503856,
-  "tbytes": 16005
+  "tbytes": 16005,
+  "title_en": "Sunlight on the Snow"
  },
  {
   "file": "hiver-noel/27-nuit-d-hiver-sur-la-glace.jpg",
@@ -348,7 +384,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Gustaf_Fj%C3%A6stad%2C_Winter_Night_on_the_Ice.jpg",
   "license": "Public domain",
   "bytes": 686572,
-  "tbytes": 26698
+  "tbytes": 26698,
+  "title_en": "Winter Night on the Ice",
+  "year_en": "c. 1900"
  },
  {
   "file": "hiver-noel/28-neige-fraiche-dans-l-avenue.jpg",
@@ -361,7 +399,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_New_Snow_in_the_Avenue_-_MM.M.00288_-_Munch_Museum.jpg",
   "license": "Public domain",
   "bytes": 398116,
-  "tbytes": 18242
+  "tbytes": 18242,
+  "title_en": "New Snow in the Avenue"
  },
  {
   "file": "hiver-noel/29-chien-couche-dans-la-neige.jpg",
@@ -374,7 +413,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Dog_Lying_in_the_Snow_-_Google_Art_Project.jpg",
   "license": "Public domain",
   "bytes": 651714,
-  "tbytes": 13300
+  "tbytes": 13300,
+  "title_en": "Dog Lying in the Snow"
  },
  {
   "file": "hiver-noel/30-la-lessive-sur-la-glace.jpg",
@@ -387,7 +427,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Pekka_Halonen_-_Washing_on_the_Ice_-_Google_Art_Project.jpg",
   "license": "Public domain",
   "bytes": 407360,
-  "tbytes": 12079
+  "tbytes": 12079,
+  "title_en": "Washing on the Ice"
  },
  {
   "file": "hiver-noel/31-la-fin-d-un-court-jour-d-hiver.jpg",
@@ -400,7 +441,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:The_shortening_winter%27s_day_is_near_a_close_Farquharson.jpg",
   "license": "Public domain",
   "bytes": 339357,
-  "tbytes": 15231
+  "tbytes": 15231,
+  "title_en": "The Shortening Winter’s Day Is Near a Close"
  },
  {
   "file": "hiver-noel/32-la-fille-des-neiges.jpg",
@@ -413,7 +455,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Vasnetsov_Snegurochka.jpg",
   "license": "Public domain",
   "bytes": 405587,
-  "tbytes": 15188
+  "tbytes": 15188,
+  "title_en": "The Snow Maiden"
  },
  {
   "file": "hiver-noel/33-le-sanctuaire-de-gion-sous-la-neige.jpg",
@@ -426,7 +469,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%AC%E9%83%BD%E5%90%8D%E6%89%80%E4%B9%8B%E5%86%85_%E7%A5%87%E5%9C%92%E7%A4%BE%E9%9B%AA%E4%B8%AD-The_Gion_Shrine_in_Snow_MET_DP121470.jpg",
   "license": "CC0",
   "bytes": 556544,
-  "tbytes": 21358
+  "tbytes": 21358,
+  "title_en": "Gion Shrine in Snow",
+  "year_en": "c. 1834"
  },
  {
   "file": "hiver-noel/34-le-pont-bikuni-sous-la-neige.jpg",
@@ -439,7 +484,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Hiroshige%2C_Bikuni_bridge_in_snow%2C_Meisho_Edo_Hyakkei_114.jpg",
   "license": "Public domain",
   "bytes": 502624,
-  "tbytes": 20395
+  "tbytes": 20395,
+  "title_en": "Bikuni Bridge in Snow"
  },
  {
   "file": "hiver-noel/35-une-ferme-americaine-en-hiver.jpg",
@@ -452,7 +498,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:American_homestead_winter_LCCN90708553.jpg",
   "license": "Public domain",
   "bytes": 390451,
-  "tbytes": 19927
+  "tbytes": 19927,
+  "title_en": "A Farm in Winter"
  },
  {
   "file": "hiver-noel/36-la-nativite.jpg",
@@ -465,7 +512,10 @@
   "source": "https://commons.wikimedia.org/wiki/File:Fra_Angelico_-_Nativity_-_2014.89_-_Indianapolis_Museum_of_Art.jpg",
   "license": "Public domain",
   "bytes": 322035,
-  "tbytes": 10151
+  "tbytes": 10151,
+  "title_en": "The Nativity",
+  "artist_en": "Fra Angelico and workshop",
+  "year_en": "15th century"
  },
  {
   "file": "hiver-noel/37-la-nativite.jpg",
@@ -478,7 +528,9 @@
   "source": "https://commons.wikimedia.org/wiki/File:Lorenzo_Monaco_-_The_Nativity_%28ca._1406-1410%29.jpg",
   "license": "CC0",
   "bytes": 581064,
-  "tbytes": 19799
+  "tbytes": 19799,
+  "title_en": "The Nativity",
+  "year_en": "c. 1406–1410"
  },
  {
   "file": "hiver-noel/38-la-sainte-nuit.jpg",
@@ -491,7 +543,10 @@
   "source": "https://commons.wikimedia.org/wiki/File:Correggio_-_The_Holy_Night_-_Google_Art_Project.jpg",
   "license": "Public domain",
   "bytes": 251783,
-  "tbytes": 15050
+  "tbytes": 15050,
+  "title_en": "The Holy Night",
+  "artist_en": "Correggio",
+  "year_en": "c. 1530"
  },
  {
   "file": "hiver-noel/39-l-adoration-des-bergers.jpg",
@@ -504,6 +559,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Gerard_van_Honthorst_-_Adoration_of_the_Shepherds_%281622%29.jpg",
   "license": "Public domain",
   "bytes": 230980,
-  "tbytes": 12263
+  "tbytes": 12263,
+  "title_en": "Adoration of the Shepherds"
  }
 ]

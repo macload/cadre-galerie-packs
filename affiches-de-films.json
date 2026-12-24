@@ -10,7 +10,8 @@
   "source": "Image générée par IA pour Cadre Galerie",
   "license": "Propre à Cadre Galerie",
   "bytes": 593542,
-  "tbytes": 37984
+  "tbytes": 37984,
+  "title_en": "Midnight on the Pier"
  },
  {
   "file": "affiches-de-films/02-le-dernier-train-pour-silver-creek.jpg",
@@ -23,7 +24,8 @@
   "source": "Image générée par IA pour Cadre Galerie",
   "license": "Propre à Cadre Galerie",
   "bytes": 631948,
-  "tbytes": 44077
+  "tbytes": 44077,
+  "title_en": "The Last Train to Silver Creek"
  },
  {
   "file": "affiches-de-films/03-gorgon.jpg",
@@ -36,7 +38,9 @@
   "source": "Image générée par IA pour Cadre Galerie",
   "license": "Propre à Cadre Galerie",
   "bytes": 786898,
-  "tbytes": 53803
+  "tbytes": 53803,
+  "title_en": "Gorgôn",
+  "artist_en": "Monster movie"
  },
  {
   "file": "affiches-de-films/04-les-envahisseurs-de-venus.jpg",
@@ -49,7 +53,9 @@
   "source": "Image générée par IA pour Cadre Galerie",
   "license": "Propre à Cadre Galerie",
   "bytes": 753084,
-  "tbytes": 49514
+  "tbytes": 49514,
+  "title_en": "The Invaders from Venus",
+  "artist_en": "Science fiction"
  },
  {
   "file": "affiches-de-films/05-le-parfum-de-l-orchidee-noire.jpg",
@@ -62,7 +68,8 @@
   "source": "Image générée par IA pour Cadre Galerie",
   "license": "Propre à Cadre Galerie",
   "bytes": 649967,
-  "tbytes": 42987
+  "tbytes": 42987,
+  "title_en": "The Scent of the Black Orchid"
  },
  {
   "file": "affiches-de-films/06-l-ile-aux-mille-tresors.jpg",
@@ -75,7 +82,9 @@
   "source": "Image générée par IA pour Cadre Galerie",
   "license": "Propre à Cadre Galerie",
   "bytes": 731027,
-  "tbytes": 47217
+  "tbytes": 47217,
+  "title_en": "The Island of a Thousand Treasures",
+  "artist_en": "Adventure"
  },
  {
   "file": "affiches-de-films/07-la-nuit-du-manoir.jpg",
@@ -88,7 +97,9 @@
   "source": "Image générée par IA pour Cadre Galerie",
   "license": "Propre à Cadre Galerie",
   "bytes": 636544,
-  "tbytes": 42668
+  "tbytes": 42668,
+  "title_en": "Night at the Manor",
+  "artist_en": "Horror"
  },
  {
   "file": "affiches-de-films/08-le-chat-de-minuit.jpg",
@@ -101,7 +112,8 @@
   "source": "Image générée par IA pour Cadre Galerie",
   "license": "Propre à Cadre Galerie",
   "bytes": 484604,
-  "tbytes": 38145
+  "tbytes": 38145,
+  "title_en": "The Midnight Cat"
  },
  {
   "file": "affiches-de-films/09-mission-andromede.jpg",
@@ -114,7 +126,8 @@
   "source": "Image générée par IA pour Cadre Galerie",
   "license": "Propre à Cadre Galerie",
   "bytes": 633050,
-  "tbytes": 43484
+  "tbytes": 43484,
+  "title_en": "Mission Andromeda"
  },
  {
   "file": "affiches-de-films/10-un-ete-a-paris.jpg",
@@ -127,6 +140,8 @@
   "source": "Image générée par IA pour Cadre Galerie",
   "license": "Propre à Cadre Galerie",
   "bytes": 250392,
-  "tbytes": 30081
+  "tbytes": 30081,
+  "title_en": "A Summer in Paris",
+  "artist_en": "Comedy"
  }
 ]

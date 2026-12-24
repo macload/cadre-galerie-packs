@@ -11,7 +11,8 @@
   "license": "Public domain",
   "wikidata": "Q151047",
   "bytes": 531830,
-  "tbytes": 20919
+  "tbytes": 20919,
+  "title_en": "The Birth of Venus"
  },
  {
   "file": "renaissance-italienne/02-le-printemps.jpg",
@@ -25,7 +26,8 @@
   "license": "Public domain",
   "wikidata": "Q549847",
   "bytes": 719241,
-  "tbytes": 24170
+  "tbytes": 24170,
+  "title_en": "Primavera"
  },
  {
   "file": "renaissance-italienne/03-venus-et-mars.jpg",
@@ -39,7 +41,8 @@
   "license": "Public domain",
   "wikidata": "Q2293953",
   "bytes": 254298,
-  "tbytes": 10605
+  "tbytes": 10605,
+  "title_en": "Venus and Mars"
  },
  {
   "file": "renaissance-italienne/04-la-madone-du-magnificat.jpg",
@@ -53,7 +56,8 @@
   "license": "Public domain",
   "wikidata": "Q2551625",
   "bytes": 460457,
-  "tbytes": 24112
+  "tbytes": 24112,
+  "title_en": "Madonna of the Magnificat"
  },
  {
   "file": "renaissance-italienne/05-portrait-ideal-d-une-jeune-femme.jpg",
@@ -67,7 +71,8 @@
   "license": "Public domain",
   "wikidata": "Q4373363",
   "bytes": 379357,
-  "tbytes": 16007
+  "tbytes": 16007,
+  "title_en": "Idealized Portrait of a Lady"
  },
  {
   "file": "renaissance-italienne/06-pallas-et-le-centaure.jpg",
@@ -81,7 +86,8 @@
   "license": "Public domain",
   "wikidata": "Q2426058",
   "bytes": 546617,
-  "tbytes": 20385
+  "tbytes": 20385,
+  "title_en": "Pallas and the Centaur"
  },
  {
   "file": "renaissance-italienne/07-la-nativite-mystique.jpg",
@@ -95,7 +101,8 @@
   "license": "Public domain",
   "wikidata": "Q974674",
   "bytes": 570060,
-  "tbytes": 20879
+  "tbytes": 20879,
+  "title_en": "The Mystical Nativity"
  },
  {
   "file": "renaissance-italienne/08-l-adoration-des-mages.jpg",
@@ -109,7 +116,8 @@
   "license": "Public domain",
   "wikidata": "Q488825",
   "bytes": 478786,
-  "tbytes": 18813
+  "tbytes": 18813,
+  "title_en": "Adoration of the Magi"
  },
  {
   "file": "renaissance-italienne/09-la-madone-sixtine.jpg",
@@ -123,7 +131,9 @@
   "license": "Public domain",
   "wikidata": "Q328079",
   "bytes": 438779,
-  "tbytes": 17238
+  "tbytes": 17238,
+  "title_en": "Sistine Madonna",
+  "artist_en": "Raphael"
  },
  {
   "file": "renaissance-italienne/10-la-fornarina.jpg",
@@ -137,7 +147,9 @@
   "license": "Public domain",
   "wikidata": "Q153441",
   "bytes": 279751,
-  "tbytes": 10900
+  "tbytes": 10900,
+  "title_en": "La Fornarina",
+  "artist_en": "Raphael"
  },
  {
   "file": "renaissance-italienne/11-la-vierge-au-chardonneret.jpg",
@@ -151,7 +163,9 @@
   "license": "Public domain",
   "wikidata": "Q2344505",
   "bytes": 386159,
-  "tbytes": 16352
+  "tbytes": 16352,
+  "title_en": "Madonna of the Goldfinch",
+  "artist_en": "Raphael"
  },
  {
   "file": "renaissance-italienne/12-le-mariage-de-la-vierge.jpg",
@@ -165,7 +179,9 @@
   "license": "Public domain",
   "wikidata": "Q2030685",
   "bytes": 335567,
-  "tbytes": 17081
+  "tbytes": 17081,
+  "title_en": "The Marriage of the Virgin",
+  "artist_en": "Raphael"
  },
  {
   "file": "renaissance-italienne/13-les-trois-graces.jpg",
@@ -179,7 +195,9 @@
   "license": "Public domain",
   "wikidata": "Q2360329",
   "bytes": 926828,
-  "tbytes": 21975
+  "tbytes": 21975,
+  "title_en": "The Three Graces",
+  "artist_en": "Raphael"
  },
  {
   "file": "renaissance-italienne/14-la-donna-velata.jpg",
@@ -193,7 +211,9 @@
   "license": "Public domain",
   "wikidata": "Q948034",
   "bytes": 389021,
-  "tbytes": 14797
+  "tbytes": 14797,
+  "title_en": "La donna velata",
+  "artist_en": "Raphael"
  },
  {
   "file": "renaissance-italienne/15-la-madone-d-alba.jpg",
@@ -207,7 +227,9 @@
   "license": "CC0",
   "wikidata": "Q254923",
   "bytes": 407153,
-  "tbytes": 18303
+  "tbytes": 18303,
+  "title_en": "The Alba Madonna",
+  "artist_en": "Raphael"
  },
  {
   "file": "renaissance-italienne/16-la-vierge-a-la-chaise.jpg",
@@ -221,7 +243,9 @@
   "license": "Public domain",
   "wikidata": "Q966681",
   "bytes": 431118,
-  "tbytes": 20853
+  "tbytes": 20853,
+  "title_en": "Madonna della Seggiola",
+  "artist_en": "Raphael"
  },
  {
   "file": "renaissance-italienne/17-la-belle-jardiniere.jpg",
@@ -235,7 +259,9 @@
   "license": "Public domain",
   "wikidata": "Q2343778",
   "bytes": 355590,
-  "tbytes": 15207
+  "tbytes": 15207,
+  "title_en": "La Belle Jardinière",
+  "artist_en": "Raphael"
  },
  {
   "file": "renaissance-italienne/18-le-songe-du-chevalier.jpg",
@@ -249,7 +275,9 @@
   "license": "Public domain",
   "wikidata": "Q552040",
   "bytes": 609161,
-  "tbytes": 20111
+  "tbytes": 20111,
+  "title_en": "Vision of a Knight",
+  "artist_en": "Raphael"
  },
  {
   "file": "renaissance-italienne/19-la-dame-a-la-licorne.jpg",
@@ -263,7 +291,9 @@
   "license": "Public domain",
   "wikidata": "Q2344396",
   "bytes": 394105,
-  "tbytes": 12639
+  "tbytes": 12639,
+  "title_en": "Young Woman with Unicorn",
+  "artist_en": "Raphael"
  },
  {
   "file": "renaissance-italienne/20-autoportrait-de-raphael.jpg",
@@ -277,7 +307,9 @@
   "license": "Public domain",
   "wikidata": "Q555821",
   "bytes": 333210,
-  "tbytes": 8412
+  "tbytes": 8412,
+  "title_en": "Self-Portrait of Raphael",
+  "artist_en": "Raphael"
  },
  {
   "file": "renaissance-italienne/21-portrait-de-baldassare-castiglione.jpg",
@@ -291,7 +323,9 @@
   "license": "Public domain",
   "wikidata": "Q546977",
   "bytes": 584796,
-  "tbytes": 14075
+  "tbytes": 14075,
+  "title_en": "Portrait of Baldassare Castiglione",
+  "artist_en": "Raphael"
  },
  {
   "file": "renaissance-italienne/22-tondo-doni.jpg",
@@ -305,7 +339,9 @@
   "license": "Public domain",
   "wikidata": "Q1473546",
   "bytes": 412306,
-  "tbytes": 26568
+  "tbytes": 26568,
+  "title_en": "Doni Tondo",
+  "artist_en": "Michelangelo"
  },
  {
   "file": "renaissance-italienne/23-le-tourment-de-saint-antoine.jpg",
@@ -319,7 +355,9 @@
   "license": "Public domain",
   "wikidata": "Q2327759",
   "bytes": 524726,
-  "tbytes": 17641
+  "tbytes": 17641,
+  "title_en": "The Torment of Saint Anthony",
+  "artist_en": "Michelangelo"
  },
  {
   "file": "renaissance-italienne/24-la-creation-d-adam.jpg",
@@ -333,6 +371,8 @@
   "license": "Public domain",
   "wikidata": "c-Michelangelo%20-%20Creation%20of%20Adam%20%28cropped%29.jpg",
   "bytes": 320873,
-  "tbytes": 12127
+  "tbytes": 12127,
+  "title_en": "The Creation of Adam",
+  "artist_en": "Michelangelo"
  }
 ]
