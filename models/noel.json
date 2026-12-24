@@ -1,5 +1,5 @@
 {
- "name": "Noël",
+ "name": "Noël", "name_en": "Christmas",
  "wall": "murs/06-bleu-nuit.jpg",
  "blocks": [
   {
@@ -92,7 +92,7 @@
       "scale": 230,
       "events": [
        {
-        "name": "Noël",
+        "name": "Noël", "name_en": "Christmas",
         "date": "2026-12-25",
         "yearly": true,
         "dayText": "Joyeux Noël !"
