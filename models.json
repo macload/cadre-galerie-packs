@@ -50,7 +50,7 @@
    "name_en": "The Menagerie",
    "desc_en": "Dogs playing poker, and three animal portraits in gilded medallions, on a paneled wall.",
    "packs_en": "Cats, dogs & company · Walls",
-   "free": true
+   "free": false
   },
   {
    "id": "musee-impressionniste",
@@ -76,7 +76,7 @@
    "name_en": "Retro cinema",
    "desc_en": "Posters of invented movies in gold frames, on a charcoal wall, like the lobby of an old movie theater.",
    "packs_en": "Imaginary movie posters · Walls",
-   "free": false
+   "free": true
   },
   {
    "id": "esprit-anime",
@@ -89,7 +89,7 @@
    "name_en": "Anime spirit",
    "desc_en": "One large scene and two smaller ones, thin white frames, on a wall drawn at night.",
    "packs_en": "Anime spirit · Cartoon walls",
-   "free": false
+   "free": true
   },
   {
    "id": "japon",
@@ -102,7 +102,7 @@
    "name_en": "Japan",
    "desc_en": "Hokusai and Hiroshige: a triptych of tall prints and a honeycomb of landscapes, walnut frames.",
    "packs_en": "Japanese prints · Walls",
-   "free": true
+   "free": false
   },
   {
    "id": "nuit-etoilee",
@@ -115,7 +115,7 @@
    "name_en": "Starry night",
    "desc_en": "A collage and a honeycomb of Van Goghs in gold frames on a midnight blue wall: sunflowers, irises, cafés and starry nights.",
    "packs_en": "Van Gogh · Walls",
-   "free": false
+   "free": true
   },
   {
    "id": "minimal-abstrait",
@@ -167,7 +167,7 @@
    "name_en": "Grand Prix",
    "desc_en": "A triptych and a large racing picture in white frames, on the charcoal wall of a pit.",
    "packs_en": "Grand Prix · Walls",
-   "free": false
+   "free": true
   },
   {
    "id": "vieux-garage",
