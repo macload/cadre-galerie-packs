@@ -10,7 +10,8 @@
    "version": 1,
    "name_en": "Christmas",
    "desc_en": "A large winter painting, three round frames like Christmas baubles, and the number of days until December 25, on a midnight blue wall.",
-   "packs_en": "Winter & Christmas · Walls"
+   "packs_en": "Winter & Christmas · Walls",
+   "free": false
   },
   {
    "id": "jardin-anglais",
@@ -22,7 +23,8 @@
    "version": 1,
    "name_en": "English garden",
    "desc_en": "A blue dragon and six ceramic tiles in walnut frames, on a floral wallpaper by William Morris.",
-   "packs_en": "William Morris · Wallpapers"
+   "packs_en": "William Morris · Wallpapers",
+   "free": false
   },
   {
    "id": "voliere",
@@ -34,7 +36,8 @@
    "version": 1,
    "name_en": "Aviary",
    "desc_en": "Four large plates of Audubon’s birds in an oak frame, on a sage green wall.",
-   "packs_en": "Audubon’s birds · Walls"
+   "packs_en": "Audubon’s birds · Walls",
+   "free": false
   },
   {
    "id": "menagerie",
@@ -46,7 +49,8 @@
    "version": 1,
    "name_en": "The Menagerie",
    "desc_en": "Dogs playing poker, and three animal portraits in gilded medallions, on a paneled wall.",
-   "packs_en": "Cats, dogs & company · Walls"
+   "packs_en": "Cats, dogs & company · Walls",
+   "free": true
   },
   {
    "id": "musee-impressionniste",
@@ -58,7 +62,8 @@
    "version": 3,
    "name_en": "Impressionist museum",
    "desc_en": "A triptych and a honeycomb on a sunlit white wall: Monet, Renoir, Degas, Pissarro, Cézanne.",
-   "packs_en": "Impressionists · Walls"
+   "packs_en": "Impressionists · Walls",
+   "free": true
   },
   {
    "id": "cinema-retro",
@@ -70,7 +75,8 @@
    "version": 2,
    "name_en": "Retro cinema",
    "desc_en": "Posters of invented movies in gold frames, on a charcoal wall, like the lobby of an old movie theater.",
-   "packs_en": "Imaginary movie posters · Walls"
+   "packs_en": "Imaginary movie posters · Walls",
+   "free": false
   },
   {
    "id": "esprit-anime",
@@ -82,7 +88,8 @@
    "version": 2,
    "name_en": "Anime spirit",
    "desc_en": "One large scene and two smaller ones, thin white frames, on a wall drawn at night.",
-   "packs_en": "Anime spirit · Cartoon walls"
+   "packs_en": "Anime spirit · Cartoon walls",
+   "free": false
   },
   {
    "id": "japon",
@@ -94,7 +101,8 @@
    "version": 2,
    "name_en": "Japan",
    "desc_en": "Hokusai and Hiroshige: a triptych of tall prints and a honeycomb of landscapes, walnut frames.",
-   "packs_en": "Japanese prints · Walls"
+   "packs_en": "Japanese prints · Walls",
+   "free": true
   },
   {
    "id": "nuit-etoilee",
@@ -106,7 +114,8 @@
    "version": 2,
    "name_en": "Starry night",
    "desc_en": "A collage and a honeycomb of Van Goghs in gold frames on a midnight blue wall: sunflowers, irises, cafés and starry nights.",
-   "packs_en": "Van Gogh · Walls"
+   "packs_en": "Van Gogh · Walls",
+   "free": false
   },
   {
    "id": "minimal-abstrait",
@@ -118,7 +127,8 @@
    "version": 2,
    "name_en": "Minimal",
    "desc_en": "Malevich, Mondrian and Kandinsky in thin black frames on a white brick wall.",
-   "packs_en": "Abstract art · Walls"
+   "packs_en": "Abstract art · Walls",
+   "free": false
   },
   {
    "id": "cabinet-de-curiosites",
@@ -130,7 +140,8 @@
    "version": 2,
    "name_en": "Cabinet of curiosities",
    "desc_en": "Leonardo’s drawings in a large gold frame, and Cellarius’s maps of the heavens in round frames, on a walnut wall.",
-   "packs_en": "Leonardo’s notebooks · Maps of the heavens · Walls"
+   "packs_en": "Leonardo’s notebooks · Maps of the heavens · Walls",
+   "free": false
   },
   {
    "id": "l-or-de-klimt",
@@ -142,7 +153,8 @@
    "version": 2,
    "name_en": "Klimt’s gold",
    "desc_en": "A large Klimt in a gold frame with three Mucha posters below, on a charcoal wall.",
-   "packs_en": "Klimt & Mucha · Walls"
+   "packs_en": "Klimt & Mucha · Walls",
+   "free": false
   },
   {
    "id": "grand-prix",
@@ -154,7 +166,8 @@
    "version": 2,
    "name_en": "Grand Prix",
    "desc_en": "A triptych and a large racing picture in white frames, on the charcoal wall of a pit.",
-   "packs_en": "Grand Prix · Walls"
+   "packs_en": "Grand Prix · Walls",
+   "free": false
   },
   {
    "id": "vieux-garage",
@@ -166,7 +179,8 @@
    "version": 2,
    "name_en": "Old garage",
    "desc_en": "Races from the 1950s to the 1970s in walnut frames, on the painted bricks of an old garage.",
-   "packs_en": "Grand Prix · Walls"
+   "packs_en": "Grand Prix · Walls",
+   "free": false
   },
   {
    "id": "moyen-age",
@@ -178,7 +192,8 @@
    "version": 1,
    "name_en": "Middle Ages",
    "desc_en": "Three months from the Très Riches Heures in golden arches, and a bestiary in quatrefoils, on a terracotta wall.",
-   "packs_en": "Illuminated manuscripts · Walls"
+   "packs_en": "Illuminated manuscripts · Walls",
+   "free": false
   },
   {
    "id": "musee-antique",
@@ -190,7 +205,8 @@
    "version": 1,
    "name_en": "Museum of antiquities",
    "desc_en": "Three statues in arched niches and a large marble below, bronze frames on a charcoal wall, like a museum room.",
-   "packs_en": "Ancient sculpture · Walls"
+   "packs_en": "Ancient sculpture · Walls",
+   "free": false
   }
  ]
 }
